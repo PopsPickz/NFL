@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:57:34.917Z",
+  "updatedAt": "2026-11-29T23:01:07.542Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -282,8 +282,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
         "color": "d3bc8d",
         "alternateColor": "000000",
-        "record": "3-7",
-        "score": 0,
+        "record": "3-8",
+        "score": 9,
         "winner": false
       },
       "homeTeam": {
@@ -297,19 +297,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
         "color": "fb4f14",
         "alternateColor": "000000",
-        "record": "7-3",
-        "score": 6,
-        "winner": false
+        "record": "8-3",
+        "score": 19,
+        "winner": true
       },
       "venue": "Paycor Stadium",
       "city": "Cincinnati",
       "state": "OH",
       "network": "CBS",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "5:15 - 2nd Quarter",
-        "shortDetail": "5:15 - 2nd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -333,9 +333,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
         "color": "003c7f",
         "alternateColor": "c9243f",
-        "record": "6-3-1",
-        "score": 13,
-        "winner": false
+        "record": "7-3-1",
+        "score": 34,
+        "winner": true
       },
       "homeTeam": {
         "id": "11",
@@ -348,8 +348,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
         "color": "003b75",
         "alternateColor": "ffffff",
-        "record": "3-8",
-        "score": 10,
+        "record": "3-9",
+        "score": 30,
         "winner": false
       },
       "venue": "Lucas Oil Stadium",
@@ -357,10 +357,10 @@
       "state": "IN",
       "network": "Fox",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "10:27 - 2nd Quarter",
-        "shortDetail": "10:27 - 2nd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -384,9 +384,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
         "color": "115740",
         "alternateColor": "ffffff",
-        "record": "3-8",
-        "score": 3,
-        "winner": false
+        "record": "4-8",
+        "score": 23,
+        "winner": true
       },
       "homeTeam": {
         "id": "15",
@@ -399,8 +399,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
         "color": "008e97",
         "alternateColor": "fc4c02",
-        "record": "1-9",
-        "score": 0,
+        "record": "1-10",
+        "score": 12,
         "winner": false
       },
       "venue": "Hard Rock Stadium",
@@ -408,10 +408,10 @@
       "state": "FL",
       "network": "CBS",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "13:03 - 2nd Quarter",
-        "shortDetail": "13:03 - 2nd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -435,8 +435,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
         "color": "a71930",
         "alternateColor": "000000",
-        "record": "3-7",
-        "score": 7,
+        "record": "3-8",
+        "score": 14,
         "winner": false
       },
       "homeTeam": {
@@ -450,19 +450,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
         "color": "4f2683",
         "alternateColor": "ffc62f",
-        "record": "7-3",
-        "score": 14,
-        "winner": false
+        "record": "8-3",
+        "score": 28,
+        "winner": true
       },
       "venue": "U.S. Bank Stadium",
       "city": "Minneapolis",
       "state": "MN",
       "network": "Fox",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "8:23 - 2nd Quarter",
-        "shortDetail": "8:23 - 2nd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -486,8 +486,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
         "color": "4495d2",
         "alternateColor": "001532",
-        "record": "1-9",
-        "score": 7,
+        "record": "1-10",
+        "score": 20,
         "winner": false
       },
       "homeTeam": {
@@ -501,19 +501,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
         "color": "007487",
         "alternateColor": "d7a22a",
-        "record": "7-3",
-        "score": 14,
-        "winner": false
+        "record": "8-3",
+        "score": 37,
+        "winner": true
       },
       "venue": "EverBank Stadium",
       "city": "Jacksonville",
       "state": "FL",
       "network": "Fox",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "8:54 - 2nd Quarter",
-        "shortDetail": "8:54 - 2nd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -537,8 +537,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
         "color": "29126f",
         "alternateColor": "000000",
-        "record": "4-7",
-        "score": 7,
+        "record": "4-8",
+        "score": 23,
         "winner": false
       },
       "homeTeam": {
@@ -552,19 +552,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
         "color": "021018",
         "alternateColor": "eb0028",
-        "record": "4-6",
-        "score": 3,
-        "winner": false
+        "record": "5-6",
+        "score": 26,
+        "winner": true
       },
       "venue": "Reliant Stadium",
       "city": "Houston",
       "state": "TX",
       "network": "CBS",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "11:39 - 2nd Quarter",
-        "shortDetail": "11:39 - 2nd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final/OT",
+        "shortDetail": "Final/OT"
       }
     },
     {
@@ -589,7 +589,7 @@
         "color": "002a5c",
         "alternateColor": "c60c30",
         "record": "5-5",
-        "score": 0,
+        "score": 28,
         "winner": false
       },
       "homeTeam": {
@@ -604,7 +604,7 @@
         "color": "0080c6",
         "alternateColor": "ffc20e",
         "record": "1-9",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
       "venue": "SoFi Stadium",
@@ -612,10 +612,10 @@
       "state": "CA",
       "network": "CBS",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Sun, November 29th at 4:05 PM EST",
-        "shortDetail": "11/29 - 4:05 PM EST"
+        "detail": "10:35 - 3rd Quarter",
+        "shortDetail": "10:35 - 3rd"
       }
     },
     {
@@ -640,7 +640,7 @@
         "color": "5a1414",
         "alternateColor": "ffb612",
         "record": "4-5-1",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
       "homeTeam": {
@@ -655,7 +655,7 @@
         "color": "a40227",
         "alternateColor": "ffffff",
         "record": "3-8",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
       "venue": "State Farm Stadium",
@@ -663,10 +663,10 @@
       "state": "AZ",
       "network": "Fox",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Sun, November 29th at 4:25 PM EST",
-        "shortDetail": "11/29 - 4:25 PM EST"
+        "detail": "13:20 - 3rd Quarter",
+        "shortDetail": "13:20 - 3rd"
       }
     },
     {
@@ -691,7 +691,7 @@
         "color": "002a5c",
         "alternateColor": "69be28",
         "record": "6-4",
-        "score": 0,
+        "score": 17,
         "winner": false
       },
       "homeTeam": {
@@ -706,7 +706,7 @@
         "color": "aa0000",
         "alternateColor": "b3995d",
         "record": "9-1",
-        "score": 0,
+        "score": 3,
         "winner": false
       },
       "venue": "Levi's Stadium",
@@ -714,10 +714,10 @@
       "state": "CA",
       "network": "Fox",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Sun, November 29th at 4:25 PM EST",
-        "shortDetail": "11/29 - 4:25 PM EST"
+        "detail": "Halftime",
+        "shortDetail": "Halftime"
       }
     },
     {
