@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:58:40.108Z",
+  "updatedAt": "2026-11-30T23:51:29.760Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -18,25 +18,25 @@
       "abbreviation": "CIN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 90.7,
+      "gamesPlayed": 11,
+      "rating": 92.1,
       "tier": "Elite",
       "stars": 5,
       "metrics": {
-        "passingYardsPerGame": 297.1,
-        "quarterbackRating": 116.7,
-        "completionPercentage": 74.2,
-        "passingTouchdownsPerGame": 2.9,
+        "passingYardsPerGame": 282.4,
+        "quarterbackRating": 115.9,
+        "completionPercentage": 73.4,
+        "passingTouchdownsPerGame": 2.73,
         "yardsPerAttempt": 8.1,
-        "sacksAllowedPerGame": 2.9
+        "sacksAllowedPerGame": 2.82
       },
       "breakdown": {
         "yardsPerGame": 25,
-        "quarterbackRating": 24.29,
+        "quarterbackRating": 25,
         "completionPercentage": 15,
         "touchdownsPerGame": 15,
-        "yardsPerAttempt": 7.35,
-        "protection": 4.09
+        "yardsPerAttempt": 7.74,
+        "protection": 4.35
       },
       "reasons": [
         "Top-level passing yard production",
@@ -51,64 +51,32 @@
       "abbreviation": "SF",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 86.4,
+      "gamesPlayed": 11,
+      "rating": 83,
       "tier": "Excellent",
       "stars": 4,
       "metrics": {
-        "passingYardsPerGame": 255.5,
-        "quarterbackRating": 118.2,
-        "completionPercentage": 71.1,
-        "passingTouchdownsPerGame": 2.3,
-        "yardsPerAttempt": 9,
-        "sacksAllowedPerGame": 1.7
+        "passingYardsPerGame": 252,
+        "quarterbackRating": 114,
+        "completionPercentage": 69,
+        "passingTouchdownsPerGame": 2.27,
+        "yardsPerAttempt": 8.8,
+        "sacksAllowedPerGame": 2.36
       },
       "breakdown": {
-        "yardsPerGame": 18.25,
-        "quarterbackRating": 25,
-        "completionPercentage": 12.54,
-        "touchdownsPerGame": 11.02,
+        "yardsPerGame": 19.54,
+        "quarterbackRating": 24.06,
+        "completionPercentage": 11.02,
+        "touchdownsPerGame": 11.82,
         "yardsPerAttempt": 10,
-        "protection": 9.55
+        "protection": 6.52
       },
       "reasons": [
+        "Top-level passing yard production",
         "Strong quarterback efficiency",
-        "High completion percentage",
-        "Creates explosive passing plays"
+        "Strong passing touchdown rate"
       ],
       "rank": 2
-    },
-    {
-      "teamId": "30",
-      "team": "Jacksonville Jaguars",
-      "abbreviation": "JAX",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-      "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 69.5,
-      "tier": "Above Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 244.7,
-        "quarterbackRating": 104.5,
-        "completionPercentage": 63.8,
-        "passingTouchdownsPerGame": 2.2,
-        "yardsPerAttempt": 8.4,
-        "sacksAllowedPerGame": 1.8
-      },
-      "breakdown": {
-        "yardsPerGame": 16.49,
-        "quarterbackRating": 18.53,
-        "completionPercentage": 6.75,
-        "touchdownsPerGame": 10.36,
-        "yardsPerAttempt": 8.24,
-        "protection": 9.09
-      },
-      "reasons": [
-        "Creates explosive passing plays",
-        "Good quarterback protection"
-      ],
-      "rank": 3
     },
     {
       "teamId": "12",
@@ -117,9 +85,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 69.3,
-      "tier": "Above Average",
-      "stars": 3,
+      "rating": 73.1,
+      "tier": "Strong",
+      "stars": 4,
       "metrics": {
         "passingYardsPerGame": 254,
         "quarterbackRating": 105.2,
@@ -129,15 +97,49 @@
         "sacksAllowedPerGame": 2
       },
       "breakdown": {
-        "yardsPerGame": 18,
-        "quarterbackRating": 18.86,
-        "completionPercentage": 8.41,
-        "touchdownsPerGame": 9.04,
-        "yardsPerAttempt": 6.76,
-        "protection": 8.18
+        "yardsPerGame": 19.9,
+        "quarterbackRating": 19.72,
+        "completionPercentage": 8.22,
+        "touchdownsPerGame": 9.91,
+        "yardsPerAttempt": 7.1,
+        "protection": 8.26
+      },
+      "reasons": [
+        "Top-level passing yard production",
+        "Strong quarterback efficiency",
+        "Good quarterback protection"
+      ],
+      "rank": 3
+    },
+    {
+      "teamId": "30",
+      "team": "Jacksonville Jaguars",
+      "abbreviation": "JAX",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+      "season": 2026,
+      "gamesPlayed": 11,
+      "rating": 72.7,
+      "tier": "Strong",
+      "stars": 4,
+      "metrics": {
+        "passingYardsPerGame": 245.4,
+        "quarterbackRating": 104.4,
+        "completionPercentage": 65.3,
+        "passingTouchdownsPerGame": 2,
+        "yardsPerAttempt": 8.4,
+        "sacksAllowedPerGame": 1.91
+      },
+      "breakdown": {
+        "yardsPerGame": 18.36,
+        "quarterbackRating": 19.33,
+        "completionPercentage": 7.68,
+        "touchdownsPerGame": 9.91,
+        "yardsPerAttempt": 8.71,
+        "protection": 8.69
       },
       "reasons": [
         "Strong quarterback efficiency",
+        "Creates explosive passing plays",
         "Good quarterback protection"
       ],
       "rank": 4
@@ -149,9 +151,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 67.6,
-      "tier": "Above Average",
-      "stars": 3,
+      "rating": 71.5,
+      "tier": "Strong",
+      "stars": 4,
       "metrics": {
         "passingYardsPerGame": 270.4,
         "quarterbackRating": 101.6,
@@ -161,15 +163,16 @@
         "sacksAllowedPerGame": 2.67
       },
       "breakdown": {
-        "yardsPerGame": 20.67,
-        "quarterbackRating": 17.16,
-        "completionPercentage": 8.33,
-        "touchdownsPerGame": 10.69,
-        "yardsPerAttempt": 5.59,
-        "protection": 5.15
+        "yardsPerGame": 22.85,
+        "quarterbackRating": 17.95,
+        "completionPercentage": 8.13,
+        "touchdownsPerGame": 11.66,
+        "yardsPerAttempt": 5.81,
+        "protection": 5.07
       },
       "reasons": [
-        "Top-level passing yard production"
+        "Top-level passing yard production",
+        "Strong passing touchdown rate"
       ],
       "rank": 5
     },
@@ -180,7 +183,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 66,
+      "rating": 69.9,
       "tier": "Above Average",
       "stars": 3,
       "metrics": {
@@ -192,12 +195,12 @@
         "sacksAllowedPerGame": 3.64
       },
       "breakdown": {
-        "yardsPerGame": 19.55,
-        "quarterbackRating": 19.42,
-        "completionPercentage": 10.16,
-        "touchdownsPerGame": 8.43,
-        "yardsPerAttempt": 7.65,
-        "protection": 0.75
+        "yardsPerGame": 21.61,
+        "quarterbackRating": 20.32,
+        "completionPercentage": 10.21,
+        "touchdownsPerGame": 9.28,
+        "yardsPerAttempt": 8.06,
+        "protection": 0.44
       },
       "reasons": [
         "Top-level passing yard production",
@@ -212,28 +215,28 @@
       "abbreviation": "HOU",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 60.2,
+      "gamesPlayed": 11,
+      "rating": 65.9,
       "tier": "Above Average",
       "stars": 3,
       "metrics": {
-        "passingYardsPerGame": 254.4,
-        "quarterbackRating": 103.1,
-        "completionPercentage": 63.7,
-        "passingTouchdownsPerGame": 2.2,
-        "yardsPerAttempt": 7.6,
-        "sacksAllowedPerGame": 3.5
+        "passingYardsPerGame": 259.5,
+        "quarterbackRating": 103.2,
+        "completionPercentage": 63.5,
+        "passingTouchdownsPerGame": 2.18,
+        "yardsPerAttempt": 7.7,
+        "sacksAllowedPerGame": 3.18
       },
       "breakdown": {
-        "yardsPerGame": 18.07,
-        "quarterbackRating": 17.86,
-        "completionPercentage": 6.67,
-        "touchdownsPerGame": 10.36,
-        "yardsPerAttempt": 5.88,
-        "protection": 1.36
+        "yardsPerGame": 20.89,
+        "quarterbackRating": 18.74,
+        "completionPercentage": 6.05,
+        "touchdownsPerGame": 11.19,
+        "yardsPerAttempt": 6.45,
+        "protection": 2.61
       },
       "reasons": [
-        "Balanced passing profile"
+        "Top-level passing yard production"
       ],
       "rank": 7
     },
@@ -244,8 +247,8 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 57.8,
-      "tier": "Average",
+      "rating": 61,
+      "tier": "Above Average",
       "stars": 3,
       "metrics": {
         "passingYardsPerGame": 260.9,
@@ -256,48 +259,17 @@
         "sacksAllowedPerGame": 2.73
       },
       "breakdown": {
-        "yardsPerGame": 19.12,
-        "quarterbackRating": 13.66,
-        "completionPercentage": 5.87,
-        "touchdownsPerGame": 8.43,
-        "yardsPerAttempt": 5.88,
-        "protection": 4.88
+        "yardsPerGame": 21.14,
+        "quarterbackRating": 14.3,
+        "completionPercentage": 5.33,
+        "touchdownsPerGame": 9.28,
+        "yardsPerAttempt": 6.13,
+        "protection": 4.78
       },
       "reasons": [
         "Top-level passing yard production"
       ],
       "rank": 8
-    },
-    {
-      "teamId": "13",
-      "team": "Las Vegas Raiders",
-      "abbreviation": "LV",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 57.7,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 242,
-        "quarterbackRating": 94.3,
-        "completionPercentage": 62.6,
-        "passingTouchdownsPerGame": 2.09,
-        "yardsPerAttempt": 7.2,
-        "sacksAllowedPerGame": 2.09
-      },
-      "breakdown": {
-        "yardsPerGame": 16.06,
-        "quarterbackRating": 13.71,
-        "completionPercentage": 5.79,
-        "touchdownsPerGame": 9.64,
-        "yardsPerAttempt": 4.71,
-        "protection": 7.77
-      },
-      "reasons": [
-        "Good quarterback protection"
-      ],
-      "rank": 9
     },
     {
       "teamId": "14",
@@ -306,8 +278,8 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 56.9,
-      "tier": "Average",
+      "rating": 60,
+      "tier": "Above Average",
       "stars": 3,
       "metrics": {
         "passingYardsPerGame": 241.5,
@@ -318,17 +290,79 @@
         "sacksAllowedPerGame": 2
       },
       "breakdown": {
-        "yardsPerGame": 15.97,
-        "quarterbackRating": 12.24,
-        "completionPercentage": 9.13,
-        "touchdownsPerGame": 7.23,
-        "yardsPerAttempt": 4.12,
-        "protection": 8.18
+        "yardsPerGame": 17.66,
+        "quarterbackRating": 12.82,
+        "completionPercentage": 9.04,
+        "touchdownsPerGame": 8,
+        "yardsPerAttempt": 4.19,
+        "protection": 8.26
       },
       "reasons": [
         "Good quarterback protection"
       ],
+      "rank": 9
+    },
+    {
+      "teamId": "13",
+      "team": "Las Vegas Raiders",
+      "abbreviation": "LV",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 59.9,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 234.3,
+        "quarterbackRating": 95.8,
+        "completionPercentage": 63,
+        "passingTouchdownsPerGame": 2,
+        "yardsPerAttempt": 7.4,
+        "sacksAllowedPerGame": 2.17
+      },
+      "breakdown": {
+        "yardsPerGame": 16.37,
+        "quarterbackRating": 15.09,
+        "completionPercentage": 5.6,
+        "touchdownsPerGame": 9.91,
+        "yardsPerAttempt": 5.48,
+        "protection": 7.46
+      },
+      "reasons": [
+        "Balanced passing profile"
+      ],
       "rank": 10
+    },
+    {
+      "teamId": "17",
+      "team": "New England Patriots",
+      "abbreviation": "NE",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "season": 2026,
+      "gamesPlayed": 11,
+      "rating": 59.4,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 228.2,
+        "quarterbackRating": 94.6,
+        "completionPercentage": 65,
+        "passingTouchdownsPerGame": 1.91,
+        "yardsPerAttempt": 8.1,
+        "sacksAllowedPerGame": 2.64
+      },
+      "breakdown": {
+        "yardsPerGame": 15.27,
+        "quarterbackRating": 14.5,
+        "completionPercentage": 7.41,
+        "touchdownsPerGame": 9.28,
+        "yardsPerAttempt": 7.74,
+        "protection": 5.22
+      },
+      "reasons": [
+        "Creates explosive passing plays"
+      ],
+      "rank": 11
     },
     {
       "teamId": "29",
@@ -337,7 +371,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
       "season": 2026,
       "gamesPlayed": 10,
-      "rating": 56.4,
+      "rating": 59.1,
       "tier": "Average",
       "stars": 3,
       "metrics": {
@@ -349,46 +383,16 @@
         "sacksAllowedPerGame": 1.7
       },
       "breakdown": {
-        "yardsPerGame": 17.45,
-        "quarterbackRating": 12.33,
-        "completionPercentage": 4.6,
-        "touchdownsPerGame": 7.71,
-        "yardsPerAttempt": 4.71,
-        "protection": 9.55
+        "yardsPerGame": 19.29,
+        "quarterbackRating": 12.92,
+        "completionPercentage": 3.89,
+        "touchdownsPerGame": 8.51,
+        "yardsPerAttempt": 4.84,
+        "protection": 9.69
       },
       "reasons": [
+        "Top-level passing yard production",
         "Good quarterback protection"
-      ],
-      "rank": 11
-    },
-    {
-      "teamId": "17",
-      "team": "New England Patriots",
-      "abbreviation": "NE",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-      "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 55.3,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 233.6,
-        "quarterbackRating": 93.2,
-        "completionPercentage": 64.1,
-        "passingTouchdownsPerGame": 1.9,
-        "yardsPerAttempt": 8,
-        "sacksAllowedPerGame": 2.7
-      },
-      "breakdown": {
-        "yardsPerGame": 14.69,
-        "quarterbackRating": 13.19,
-        "completionPercentage": 6.98,
-        "touchdownsPerGame": 8.37,
-        "yardsPerAttempt": 7.06,
-        "protection": 5
-      },
-      "reasons": [
-        "Balanced passing profile"
       ],
       "rank": 12
     },
@@ -398,25 +402,25 @@
       "abbreviation": "NYJ",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
       "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 52.4,
+      "gamesPlayed": 12,
+      "rating": 55.1,
       "tier": "Average",
       "stars": 3,
       "metrics": {
-        "passingYardsPerGame": 207.7,
-        "quarterbackRating": 99.9,
-        "completionPercentage": 67.3,
-        "passingTouchdownsPerGame": 1.36,
-        "yardsPerAttempt": 7.6,
-        "sacksAllowedPerGame": 2.64
+        "passingYardsPerGame": 209.6,
+        "quarterbackRating": 100.9,
+        "completionPercentage": 67,
+        "passingTouchdownsPerGame": 1.33,
+        "yardsPerAttempt": 7.8,
+        "sacksAllowedPerGame": 2.83
       },
       "breakdown": {
-        "yardsPerGame": 10.49,
-        "quarterbackRating": 16.35,
-        "completionPercentage": 9.52,
-        "touchdownsPerGame": 4.82,
-        "yardsPerAttempt": 5.88,
-        "protection": 5.29
+        "yardsPerGame": 11.93,
+        "quarterbackRating": 17.6,
+        "completionPercentage": 9.22,
+        "touchdownsPerGame": 5.25,
+        "yardsPerAttempt": 6.77,
+        "protection": 4.28
       },
       "reasons": [
         "Balanced passing profile"
@@ -430,7 +434,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 51,
+      "rating": 53.9,
       "tier": "Average",
       "stars": 3,
       "metrics": {
@@ -442,12 +446,12 @@
         "sacksAllowedPerGame": 3
       },
       "breakdown": {
-        "yardsPerGame": 15.81,
-        "quarterbackRating": 12.1,
-        "completionPercentage": 9.68,
-        "touchdownsPerGame": 4.22,
-        "yardsPerAttempt": 5.59,
-        "protection": 3.64
+        "yardsPerGame": 17.48,
+        "quarterbackRating": 12.67,
+        "completionPercentage": 9.67,
+        "touchdownsPerGame": 4.83,
+        "yardsPerAttempt": 5.81,
+        "protection": 3.48
       },
       "reasons": [
         "Balanced passing profile"
@@ -460,25 +464,25 @@
       "abbreviation": "SEA",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 50.7,
+      "gamesPlayed": 11,
+      "rating": 52.8,
       "tier": "Average",
       "stars": 3,
       "metrics": {
-        "passingYardsPerGame": 218.5,
-        "quarterbackRating": 93.7,
-        "completionPercentage": 64.3,
-        "passingTouchdownsPerGame": 1.7,
+        "passingYardsPerGame": 211.8,
+        "quarterbackRating": 92.9,
+        "completionPercentage": 64.6,
+        "passingTouchdownsPerGame": 1.73,
         "yardsPerAttempt": 7.6,
-        "sacksAllowedPerGame": 2.7
+        "sacksAllowedPerGame": 2.55
       },
       "breakdown": {
-        "yardsPerGame": 12.24,
-        "quarterbackRating": 13.42,
-        "completionPercentage": 7.14,
-        "touchdownsPerGame": 7.05,
-        "yardsPerAttempt": 5.88,
-        "protection": 5
+        "yardsPerGame": 12.33,
+        "quarterbackRating": 13.66,
+        "completionPercentage": 7.05,
+        "touchdownsPerGame": 8,
+        "yardsPerAttempt": 6.13,
+        "protection": 5.65
       },
       "reasons": [
         "Balanced passing profile"
@@ -492,9 +496,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 49.9,
-      "tier": "Below Average",
-      "stars": 2,
+      "rating": 52.4,
+      "tier": "Average",
+      "stars": 3,
       "metrics": {
         "passingYardsPerGame": 225.5,
         "quarterbackRating": 89,
@@ -504,15 +508,15 @@
         "sacksAllowedPerGame": 2.18
       },
       "breakdown": {
-        "yardsPerGame": 13.38,
-        "quarterbackRating": 11.2,
-        "completionPercentage": 6.35,
-        "touchdownsPerGame": 4.22,
-        "yardsPerAttempt": 7.35,
-        "protection": 7.35
+        "yardsPerGame": 14.79,
+        "quarterbackRating": 11.74,
+        "completionPercentage": 5.87,
+        "touchdownsPerGame": 4.83,
+        "yardsPerAttempt": 7.74,
+        "protection": 7.39
       },
       "reasons": [
-        "Balanced passing profile"
+        "Creates explosive passing plays"
       ],
       "rank": 16
     },
@@ -522,25 +526,25 @@
       "abbreviation": "WSH",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 49.2,
+      "gamesPlayed": 11,
+      "rating": 49,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "passingYardsPerGame": 217,
-        "quarterbackRating": 94.6,
-        "completionPercentage": 62.9,
-        "passingTouchdownsPerGame": 1.5,
-        "yardsPerAttempt": 6.9,
-        "sacksAllowedPerGame": 2.1
+        "passingYardsPerGame": 211.3,
+        "quarterbackRating": 92.4,
+        "completionPercentage": 63.5,
+        "passingTouchdownsPerGame": 1.36,
+        "yardsPerAttempt": 6.8,
+        "sacksAllowedPerGame": 2
       },
       "breakdown": {
-        "yardsPerGame": 12,
-        "quarterbackRating": 13.85,
-        "completionPercentage": 6.03,
-        "touchdownsPerGame": 5.72,
-        "yardsPerAttempt": 3.82,
-        "protection": 7.73
+        "yardsPerGame": 12.24,
+        "quarterbackRating": 13.41,
+        "completionPercentage": 6.05,
+        "touchdownsPerGame": 5.46,
+        "yardsPerAttempt": 3.55,
+        "protection": 8.26
       },
       "reasons": [
         "Good quarterback protection"
@@ -548,30 +552,30 @@
       "rank": 17
     },
     {
-      "teamId": "33",
-      "team": "Baltimore Ravens",
-      "abbreviation": "BAL",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+      "teamId": "19",
+      "team": "New York Giants",
+      "abbreviation": "NYG",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 47.5,
+      "rating": 47.3,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "passingYardsPerGame": 208.3,
-        "quarterbackRating": 90.6,
-        "completionPercentage": 66.7,
-        "passingTouchdownsPerGame": 1,
-        "yardsPerAttempt": 7.4,
-        "sacksAllowedPerGame": 2
+        "passingYardsPerGame": 223.4,
+        "quarterbackRating": 86.7,
+        "completionPercentage": 60,
+        "passingTouchdownsPerGame": 1.36,
+        "yardsPerAttempt": 7.2,
+        "sacksAllowedPerGame": 1.82
       },
       "breakdown": {
-        "yardsPerGame": 10.58,
-        "quarterbackRating": 11.96,
-        "completionPercentage": 9.05,
-        "touchdownsPerGame": 2.41,
-        "yardsPerAttempt": 5.29,
-        "protection": 8.18
+        "yardsPerGame": 14.41,
+        "quarterbackRating": 10.6,
+        "completionPercentage": 2.89,
+        "touchdownsPerGame": 5.46,
+        "yardsPerAttempt": 4.84,
+        "protection": 9.13
       },
       "reasons": [
         "Good quarterback protection"
@@ -579,30 +583,30 @@
       "rank": 18
     },
     {
-      "teamId": "5",
-      "team": "Cleveland Browns",
-      "abbreviation": "CLE",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+      "teamId": "33",
+      "team": "Baltimore Ravens",
+      "abbreviation": "BAL",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 44.5,
+      "gamesPlayed": 12,
+      "rating": 47.2,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "passingYardsPerGame": 217.4,
-        "quarterbackRating": 91.6,
-        "completionPercentage": 65,
-        "passingTouchdownsPerGame": 0.9,
+        "passingYardsPerGame": 211.8,
+        "quarterbackRating": 90.8,
+        "completionPercentage": 65.3,
+        "passingTouchdownsPerGame": 1,
         "yardsPerAttempt": 7.5,
-        "sacksAllowedPerGame": 2.7
+        "sacksAllowedPerGame": 2.5
       },
       "breakdown": {
-        "yardsPerGame": 12.06,
-        "quarterbackRating": 12.43,
-        "completionPercentage": 7.7,
-        "touchdownsPerGame": 1.75,
-        "yardsPerAttempt": 5.59,
-        "protection": 5
+        "yardsPerGame": 12.33,
+        "quarterbackRating": 12.62,
+        "completionPercentage": 7.68,
+        "touchdownsPerGame": 2.92,
+        "yardsPerAttempt": 5.81,
+        "protection": 5.87
       },
       "reasons": [
         "Balanced passing profile"
@@ -610,30 +614,30 @@
       "rank": 19
     },
     {
-      "teamId": "18",
-      "team": "New Orleans Saints",
-      "abbreviation": "NO",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+      "teamId": "5",
+      "team": "Cleveland Browns",
+      "abbreviation": "CLE",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 44.3,
+      "gamesPlayed": 11,
+      "rating": 45.4,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "passingYardsPerGame": 220.4,
-        "quarterbackRating": 88,
-        "completionPercentage": 65.8,
-        "passingTouchdownsPerGame": 1.6,
-        "yardsPerAttempt": 6.2,
-        "sacksAllowedPerGame": 2.8
+        "passingYardsPerGame": 220.2,
+        "quarterbackRating": 91.7,
+        "completionPercentage": 64.8,
+        "passingTouchdownsPerGame": 0.91,
+        "yardsPerAttempt": 7.4,
+        "sacksAllowedPerGame": 3
       },
       "breakdown": {
-        "yardsPerGame": 12.55,
-        "quarterbackRating": 10.73,
-        "completionPercentage": 8.33,
-        "touchdownsPerGame": 6.39,
-        "yardsPerAttempt": 1.76,
-        "protection": 4.55
+        "yardsPerGame": 13.84,
+        "quarterbackRating": 13.07,
+        "completionPercentage": 7.23,
+        "touchdownsPerGame": 2.28,
+        "yardsPerAttempt": 5.48,
+        "protection": 3.48
       },
       "reasons": [
         "Balanced passing profile"
@@ -641,66 +645,35 @@
       "rank": 20
     },
     {
-      "teamId": "19",
-      "team": "New York Giants",
-      "abbreviation": "NYG",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+      "teamId": "18",
+      "team": "New Orleans Saints",
+      "abbreviation": "NO",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 43.3,
+      "gamesPlayed": 11,
+      "rating": 44.4,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "passingYardsPerGame": 221.2,
-        "quarterbackRating": 86,
-        "completionPercentage": 60.1,
-        "passingTouchdownsPerGame": 1.4,
-        "yardsPerAttempt": 6.9,
-        "sacksAllowedPerGame": 2
+        "passingYardsPerGame": 220.9,
+        "quarterbackRating": 86.1,
+        "completionPercentage": 64.5,
+        "passingTouchdownsPerGame": 1.55,
+        "yardsPerAttempt": 6.2,
+        "sacksAllowedPerGame": 2.73
       },
       "breakdown": {
-        "yardsPerGame": 12.68,
-        "quarterbackRating": 9.78,
-        "completionPercentage": 3.81,
-        "touchdownsPerGame": 5.06,
-        "yardsPerAttempt": 3.82,
-        "protection": 8.18
+        "yardsPerGame": 13.96,
+        "quarterbackRating": 10.31,
+        "completionPercentage": 6.96,
+        "touchdownsPerGame": 6.73,
+        "yardsPerAttempt": 1.61,
+        "protection": 4.78
       },
       "reasons": [
-        "Good quarterback protection"
+        "Balanced passing profile"
       ],
       "rank": 21
-    },
-    {
-      "teamId": "22",
-      "team": "Arizona Cardinals",
-      "abbreviation": "ARI",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 35.9,
-      "tier": "Weak",
-      "stars": 1,
-      "metrics": {
-        "passingYardsPerGame": 196.1,
-        "quarterbackRating": 81.6,
-        "completionPercentage": 64,
-        "passingTouchdownsPerGame": 1.27,
-        "yardsPerAttempt": 5.7,
-        "sacksAllowedPerGame": 2
-      },
-      "breakdown": {
-        "yardsPerGame": 8.6,
-        "quarterbackRating": 7.7,
-        "completionPercentage": 6.9,
-        "touchdownsPerGame": 4.22,
-        "yardsPerAttempt": 0.29,
-        "protection": 8.18
-      },
-      "reasons": [
-        "Good quarterback protection"
-      ],
-      "rank": 22
     },
     {
       "teamId": "10",
@@ -708,25 +681,56 @@
       "abbreviation": "TEN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 34.4,
+      "gamesPlayed": 11,
+      "rating": 39.2,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "passingYardsPerGame": 182.6,
-        "quarterbackRating": 84.1,
-        "completionPercentage": 64.4,
+        "passingYardsPerGame": 187.9,
+        "quarterbackRating": 86.1,
+        "completionPercentage": 65.4,
         "passingTouchdownsPerGame": 1,
-        "yardsPerAttempt": 6.2,
-        "sacksAllowedPerGame": 2.1
+        "yardsPerAttempt": 6.3,
+        "sacksAllowedPerGame": 2
       },
       "breakdown": {
-        "yardsPerGame": 6.41,
-        "quarterbackRating": 8.88,
-        "completionPercentage": 7.22,
-        "touchdownsPerGame": 2.41,
-        "yardsPerAttempt": 1.76,
-        "protection": 7.73
+        "yardsPerGame": 8.04,
+        "quarterbackRating": 10.31,
+        "completionPercentage": 7.77,
+        "touchdownsPerGame": 2.92,
+        "yardsPerAttempt": 1.94,
+        "protection": 8.26
+      },
+      "reasons": [
+        "Good quarterback protection"
+      ],
+      "rank": 22
+    },
+    {
+      "teamId": "22",
+      "team": "Arizona Cardinals",
+      "abbreviation": "ARI",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 35.9,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "passingYardsPerGame": 193.4,
+        "quarterbackRating": 78.8,
+        "completionPercentage": 63.4,
+        "passingTouchdownsPerGame": 1.33,
+        "yardsPerAttempt": 5.8,
+        "sacksAllowedPerGame": 1.92
+      },
+      "breakdown": {
+        "yardsPerGame": 9.03,
+        "quarterbackRating": 6.71,
+        "completionPercentage": 5.96,
+        "touchdownsPerGame": 5.25,
+        "yardsPerAttempt": 0.32,
+        "protection": 8.66
       },
       "reasons": [
         "Good quarterback protection"
@@ -740,7 +744,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 33.9,
+      "rating": 34.9,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -752,12 +756,12 @@
         "sacksAllowedPerGame": 3
       },
       "breakdown": {
-        "yardsPerGame": 8,
-        "quarterbackRating": 10.16,
-        "completionPercentage": 4.05,
-        "touchdownsPerGame": 6.02,
-        "yardsPerAttempt": 2.06,
-        "protection": 3.64
+        "yardsPerGame": 8.85,
+        "quarterbackRating": 10.65,
+        "completionPercentage": 3.25,
+        "touchdownsPerGame": 6.73,
+        "yardsPerAttempt": 1.94,
+        "protection": 3.48
       },
       "reasons": [
         "Balanced passing profile"
@@ -770,25 +774,25 @@
       "abbreviation": "ATL",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 31,
+      "gamesPlayed": 11,
+      "rating": 30.4,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "passingYardsPerGame": 193.9,
-        "quarterbackRating": 74.7,
-        "completionPercentage": 59.9,
-        "passingTouchdownsPerGame": 1.1,
-        "yardsPerAttempt": 6.9,
-        "sacksAllowedPerGame": 2.1
+        "passingYardsPerGame": 190.4,
+        "quarterbackRating": 72,
+        "completionPercentage": 60.3,
+        "passingTouchdownsPerGame": 1,
+        "yardsPerAttempt": 7,
+        "sacksAllowedPerGame": 2
       },
       "breakdown": {
-        "yardsPerGame": 8.25,
-        "quarterbackRating": 4.44,
-        "completionPercentage": 3.65,
-        "touchdownsPerGame": 3.07,
-        "yardsPerAttempt": 3.82,
-        "protection": 7.73
+        "yardsPerGame": 8.49,
+        "quarterbackRating": 3.35,
+        "completionPercentage": 3.16,
+        "touchdownsPerGame": 2.92,
+        "yardsPerAttempt": 4.19,
+        "protection": 8.26
       },
       "reasons": [
         "Good quarterback protection"
@@ -802,7 +806,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 29.5,
+      "rating": 30.1,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -814,48 +818,17 @@
         "sacksAllowedPerGame": 2.18
       },
       "breakdown": {
-        "yardsPerGame": 5.83,
-        "quarterbackRating": 7.7,
-        "completionPercentage": 3.25,
-        "touchdownsPerGame": 3.62,
-        "yardsPerAttempt": 1.76,
-        "protection": 7.35
+        "yardsPerGame": 6.44,
+        "quarterbackRating": 8.09,
+        "completionPercentage": 2.35,
+        "touchdownsPerGame": 4.19,
+        "yardsPerAttempt": 1.61,
+        "protection": 7.39
       },
       "reasons": [
         "Balanced passing profile"
       ],
       "rank": 26
-    },
-    {
-      "teamId": "24",
-      "team": "Los Angeles Chargers",
-      "abbreviation": "LAC",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-      "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 27.7,
-      "tier": "Weak",
-      "stars": 1,
-      "metrics": {
-        "passingYardsPerGame": 164.7,
-        "quarterbackRating": 75.3,
-        "completionPercentage": 61.3,
-        "passingTouchdownsPerGame": 0.9,
-        "yardsPerAttempt": 6.6,
-        "sacksAllowedPerGame": 1.6
-      },
-      "breakdown": {
-        "yardsPerGame": 3.51,
-        "quarterbackRating": 4.73,
-        "completionPercentage": 4.76,
-        "touchdownsPerGame": 1.75,
-        "yardsPerAttempt": 2.94,
-        "protection": 10
-      },
-      "reasons": [
-        "Good quarterback protection"
-      ],
-      "rank": 27
     },
     {
       "teamId": "7",
@@ -864,7 +837,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 24.3,
+      "rating": 24.6,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -876,17 +849,17 @@
         "sacksAllowedPerGame": 2.91
       },
       "breakdown": {
-        "yardsPerGame": 6.62,
-        "quarterbackRating": 6.47,
-        "completionPercentage": 3.25,
-        "touchdownsPerGame": 3.01,
-        "yardsPerAttempt": 0.88,
-        "protection": 4.05
+        "yardsPerGame": 7.32,
+        "quarterbackRating": 6.8,
+        "completionPercentage": 2.35,
+        "touchdownsPerGame": 3.55,
+        "yardsPerAttempt": 0.65,
+        "protection": 3.91
       },
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 28
+      "rank": 27
     },
     {
       "teamId": "16",
@@ -894,28 +867,59 @@
       "abbreviation": "MIN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 23.2,
+      "gamesPlayed": 11,
+      "rating": 24.3,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "passingYardsPerGame": 172.4,
-        "quarterbackRating": 82.2,
-        "completionPercentage": 62.5,
+        "passingYardsPerGame": 173.5,
+        "quarterbackRating": 82,
+        "completionPercentage": 62.8,
         "passingTouchdownsPerGame": 1,
         "yardsPerAttempt": 6.4,
-        "sacksAllowedPerGame": 3.8
+        "sacksAllowedPerGame": 3.73
       },
       "breakdown": {
-        "yardsPerGame": 4.76,
-        "quarterbackRating": 7.99,
-        "completionPercentage": 5.71,
-        "touchdownsPerGame": 2.41,
-        "yardsPerAttempt": 2.35,
+        "yardsPerGame": 5.46,
+        "quarterbackRating": 8.28,
+        "completionPercentage": 5.42,
+        "touchdownsPerGame": 2.92,
+        "yardsPerAttempt": 2.26,
         "protection": 0
       },
       "reasons": [
         "Balanced passing profile"
+      ],
+      "rank": 28
+    },
+    {
+      "teamId": "24",
+      "team": "Los Angeles Chargers",
+      "abbreviation": "LAC",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "season": 2026,
+      "gamesPlayed": 11,
+      "rating": 24.2,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "passingYardsPerGame": 165.3,
+        "quarterbackRating": 72.4,
+        "completionPercentage": 59.5,
+        "passingTouchdownsPerGame": 0.82,
+        "yardsPerAttempt": 6.5,
+        "sacksAllowedPerGame": 1.64
+      },
+      "breakdown": {
+        "yardsPerGame": 3.98,
+        "quarterbackRating": 3.55,
+        "completionPercentage": 2.44,
+        "touchdownsPerGame": 1.64,
+        "yardsPerAttempt": 2.58,
+        "protection": 10
+      },
+      "reasons": [
+        "Good quarterback protection"
       ],
       "rank": 29
     },
@@ -925,24 +929,24 @@
       "abbreviation": "MIA",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 19.8,
+      "gamesPlayed": 11,
+      "rating": 20.6,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "passingYardsPerGame": 161.9,
-        "quarterbackRating": 73.1,
-        "completionPercentage": 55.3,
-        "passingTouchdownsPerGame": 0.7,
-        "yardsPerAttempt": 6.5,
-        "sacksAllowedPerGame": 1.6
+        "passingYardsPerGame": 164,
+        "quarterbackRating": 72.5,
+        "completionPercentage": 56.8,
+        "passingTouchdownsPerGame": 0.73,
+        "yardsPerAttempt": 6.4,
+        "sacksAllowedPerGame": 1.64
       },
       "breakdown": {
-        "yardsPerGame": 3.05,
-        "quarterbackRating": 3.69,
+        "yardsPerGame": 3.75,
+        "quarterbackRating": 3.6,
         "completionPercentage": 0,
-        "touchdownsPerGame": 0.42,
-        "yardsPerAttempt": 2.65,
+        "touchdownsPerGame": 1.01,
+        "yardsPerAttempt": 2.26,
         "protection": 10
       },
       "reasons": [
@@ -957,7 +961,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
       "season": 2026,
       "gamesPlayed": 10,
-      "rating": 19.3,
+      "rating": 19,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -970,11 +974,11 @@
       },
       "breakdown": {
         "yardsPerGame": 0,
-        "quarterbackRating": 3.83,
-        "completionPercentage": 4.37,
-        "touchdownsPerGame": 1.09,
-        "yardsPerAttempt": 0.88,
-        "protection": 9.09
+        "quarterbackRating": 4.04,
+        "completionPercentage": 3.61,
+        "touchdownsPerGame": 1.52,
+        "yardsPerAttempt": 0.65,
+        "protection": 9.22
       },
       "reasons": [
         "Good quarterback protection"
@@ -987,28 +991,28 @@
       "abbreviation": "IND",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
       "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 13.4,
+      "gamesPlayed": 12,
+      "rating": 12.5,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "passingYardsPerGame": 163.3,
-        "quarterbackRating": 65.3,
-        "completionPercentage": 58.3,
-        "passingTouchdownsPerGame": 0.64,
-        "yardsPerAttempt": 5.6,
-        "sacksAllowedPerGame": 2.09
+        "passingYardsPerGame": 166.2,
+        "quarterbackRating": 65.2,
+        "completionPercentage": 58.2,
+        "passingTouchdownsPerGame": 0.58,
+        "yardsPerAttempt": 5.7,
+        "sacksAllowedPerGame": 2.25
       },
       "breakdown": {
-        "yardsPerGame": 3.28,
+        "yardsPerGame": 4.15,
         "quarterbackRating": 0,
-        "completionPercentage": 2.38,
+        "completionPercentage": 1.27,
         "touchdownsPerGame": 0,
         "yardsPerAttempt": 0,
-        "protection": 7.77
+        "protection": 7.06
       },
       "reasons": [
-        "Good quarterback protection"
+        "Balanced passing profile"
       ],
       "rank": 32
     }

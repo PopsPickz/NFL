@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:58:40.138Z",
+  "updatedAt": "2026-11-30T23:51:29.801Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -18,9 +18,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 89.9,
-      "tier": "Excellent",
-      "stars": 4,
+      "rating": 90.3,
+      "tier": "Elite",
+      "stars": 5,
       "metrics": {
         "rushingYardsPerGame": 148.6,
         "yardsPerCarry": 4.5,
@@ -30,15 +30,15 @@
       },
       "breakdown": {
         "yardsPerGame": 26.51,
-        "yardsPerCarry": 18.42,
+        "yardsPerCarry": 18.75,
         "touchdownsPerGame": 20,
         "firstDownsPerGame": 15,
         "rushingVolume": 10
       },
       "reasons": [
         "High rushing yard production",
-        "Strong rushing touchdown rate",
-        "Consistently moves the chains"
+        "Strong rushing efficiency",
+        "Strong rushing touchdown rate"
       ],
       "rank": 1
     },
@@ -49,7 +49,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
       "season": 2026,
       "gamesPlayed": 10,
-      "rating": 86.9,
+      "rating": 87.1,
       "tier": "Excellent",
       "stars": 4,
       "metrics": {
@@ -62,9 +62,9 @@
       "breakdown": {
         "yardsPerGame": 30,
         "yardsPerCarry": 25,
-        "touchdownsPerGame": 10.22,
+        "touchdownsPerGame": 10.4,
         "firstDownsPerGame": 12.33,
-        "rushingVolume": 9.33
+        "rushingVolume": 9.32
       },
       "reasons": [
         "High rushing yard production",
@@ -80,7 +80,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 81.2,
+      "rating": 81.4,
       "tier": "Excellent",
       "stars": 4,
       "metrics": {
@@ -92,10 +92,10 @@
       },
       "breakdown": {
         "yardsPerGame": 24.55,
-        "yardsPerCarry": 22.37,
-        "touchdownsPerGame": 14.44,
+        "yardsPerCarry": 22.5,
+        "touchdownsPerGame": 14.54,
         "firstDownsPerGame": 12.86,
-        "rushingVolume": 7.02
+        "rushingVolume": 7
       },
       "reasons": [
         "High rushing yard production",
@@ -105,44 +105,13 @@
       "rank": 3
     },
     {
-      "teamId": "25",
-      "team": "San Francisco 49ers",
-      "abbreviation": "SF",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 77.8,
-      "tier": "Strong",
-      "stars": 4,
-      "metrics": {
-        "rushingYardsPerGame": 138.6,
-        "yardsPerCarry": 4.8,
-        "rushingTouchdownsPerGame": 1.6,
-        "rushingFirstDownsPerGame": 8.1,
-        "rushingAttemptsPerGame": 28.8
-      },
-      "breakdown": {
-        "yardsPerGame": 23.3,
-        "yardsPerCarry": 22.37,
-        "touchdownsPerGame": 15.11,
-        "firstDownsPerGame": 10.5,
-        "rushingVolume": 6.47
-      },
-      "reasons": [
-        "High rushing yard production",
-        "Strong rushing efficiency",
-        "Strong rushing touchdown rate"
-      ],
-      "rank": 4
-    },
-    {
       "teamId": "3",
       "team": "Chicago Bears",
       "abbreviation": "CHI",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 77.6,
+      "rating": 78,
       "tier": "Strong",
       "stars": 4,
       "metrics": {
@@ -154,8 +123,8 @@
       },
       "breakdown": {
         "yardsPerGame": 24.62,
-        "yardsPerCarry": 17.11,
-        "touchdownsPerGame": 17.78,
+        "yardsPerCarry": 17.5,
+        "touchdownsPerGame": 17.82,
         "firstDownsPerGame": 8.33,
         "rushingVolume": 9.77
       },
@@ -164,7 +133,7 @@
         "Strong rushing touchdown rate",
         "High rushing volume"
       ],
-      "rank": 5
+      "rank": 4
     },
     {
       "teamId": "14",
@@ -173,7 +142,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 76.1,
+      "rating": 76.5,
       "tier": "Strong",
       "stars": 4,
       "metrics": {
@@ -185,15 +154,44 @@
       },
       "breakdown": {
         "yardsPerGame": 24.65,
-        "yardsPerCarry": 21.05,
-        "touchdownsPerGame": 11.11,
+        "yardsPerCarry": 21.25,
+        "touchdownsPerGame": 11.28,
         "firstDownsPerGame": 11.43,
-        "rushingVolume": 7.86
+        "rushingVolume": 7.85
       },
       "reasons": [
         "High rushing yard production",
         "Strong rushing efficiency",
         "Consistently moves the chains"
+      ],
+      "rank": 5
+    },
+    {
+      "teamId": "25",
+      "team": "San Francisco 49ers",
+      "abbreviation": "SF",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "season": 2026,
+      "gamesPlayed": 11,
+      "rating": 74,
+      "tier": "Strong",
+      "stars": 4,
+      "metrics": {
+        "rushingYardsPerGame": 135.2,
+        "yardsPerCarry": 4.7,
+        "rushingTouchdownsPerGame": 1.46,
+        "rushingFirstDownsPerGame": 8.18,
+        "rushingAttemptsPerGame": 28.64
+      },
+      "breakdown": {
+        "yardsPerGame": 22.21,
+        "yardsPerCarry": 21.25,
+        "touchdownsPerGame": 13.46,
+        "firstDownsPerGame": 10.72,
+        "rushingVolume": 6.31
+      },
+      "reasons": [
+        "Strong rushing efficiency"
       ],
       "rank": 6
     },
@@ -203,57 +201,29 @@
       "abbreviation": "ATL",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 66.6,
-      "tier": "Above Average",
-      "stars": 3,
+      "gamesPlayed": 11,
+      "rating": 72.2,
+      "tier": "Strong",
+      "stars": 4,
       "metrics": {
-        "rushingYardsPerGame": 133.5,
+        "rushingYardsPerGame": 139.3,
         "yardsPerCarry": 4.8,
-        "rushingTouchdownsPerGame": 1,
-        "rushingFirstDownsPerGame": 7.6,
-        "rushingAttemptsPerGame": 27.8
+        "rushingTouchdownsPerGame": 1.09,
+        "rushingFirstDownsPerGame": 8.18,
+        "rushingAttemptsPerGame": 28.73
       },
       "breakdown": {
-        "yardsPerGame": 21.67,
-        "yardsPerCarry": 22.37,
-        "touchdownsPerGame": 7.78,
-        "firstDownsPerGame": 9.19,
-        "rushingVolume": 5.63
+        "yardsPerGame": 23.53,
+        "yardsPerCarry": 22.5,
+        "touchdownsPerGame": 9.09,
+        "firstDownsPerGame": 10.72,
+        "rushingVolume": 6.38
       },
       "reasons": [
+        "High rushing yard production",
         "Strong rushing efficiency"
       ],
       "rank": 7
-    },
-    {
-      "teamId": "33",
-      "team": "Baltimore Ravens",
-      "abbreviation": "BAL",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 65.1,
-      "tier": "Above Average",
-      "stars": 3,
-      "metrics": {
-        "rushingYardsPerGame": 128.5,
-        "yardsPerCarry": 4.7,
-        "rushingTouchdownsPerGame": 1.36,
-        "rushingFirstDownsPerGame": 6.55,
-        "rushingAttemptsPerGame": 27.46
-      },
-      "breakdown": {
-        "yardsPerGame": 20.06,
-        "yardsPerCarry": 21.05,
-        "touchdownsPerGame": 12.22,
-        "firstDownsPerGame": 6.43,
-        "rushingVolume": 5.34
-      },
-      "reasons": [
-        "Strong rushing efficiency"
-      ],
-      "rank": 8
     },
     {
       "teamId": "12",
@@ -262,7 +232,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 64.5,
+      "rating": 64.8,
       "tier": "Above Average",
       "stars": 3,
       "metrics": {
@@ -274,15 +244,73 @@
       },
       "breakdown": {
         "yardsPerGame": 20.13,
-        "yardsPerCarry": 22.37,
-        "touchdownsPerGame": 8.89,
+        "yardsPerCarry": 22.5,
+        "touchdownsPerGame": 9.09,
         "firstDownsPerGame": 8.33,
-        "rushingVolume": 4.81
+        "rushingVolume": 4.77
+      },
+      "reasons": [
+        "Strong rushing efficiency"
+      ],
+      "rank": 8
+    },
+    {
+      "teamId": "33",
+      "team": "Baltimore Ravens",
+      "abbreviation": "BAL",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 64.8,
+      "tier": "Above Average",
+      "stars": 3,
+      "metrics": {
+        "rushingYardsPerGame": 128.4,
+        "yardsPerCarry": 4.6,
+        "rushingTouchdownsPerGame": 1.33,
+        "rushingFirstDownsPerGame": 6.75,
+        "rushingAttemptsPerGame": 28
+      },
+      "breakdown": {
+        "yardsPerGame": 20.03,
+        "yardsPerCarry": 20,
+        "touchdownsPerGame": 12,
+        "firstDownsPerGame": 6.96,
+        "rushingVolume": 5.77
       },
       "reasons": [
         "Strong rushing efficiency"
       ],
       "rank": 9
+    },
+    {
+      "teamId": "11",
+      "team": "Indianapolis Colts",
+      "abbreviation": "IND",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 58.7,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "rushingYardsPerGame": 119.6,
+        "yardsPerCarry": 4.3,
+        "rushingTouchdownsPerGame": 1.25,
+        "rushingFirstDownsPerGame": 7.33,
+        "rushingAttemptsPerGame": 27.92
+      },
+      "breakdown": {
+        "yardsPerGame": 17.21,
+        "yardsPerCarry": 16.25,
+        "touchdownsPerGame": 11,
+        "firstDownsPerGame": 8.49,
+        "rushingVolume": 5.7
+      },
+      "reasons": [
+        "Balanced rushing profile"
+      ],
+      "rank": 10
     },
     {
       "teamId": "6",
@@ -291,7 +319,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 52.5,
+      "rating": 53.2,
       "tier": "Average",
       "stars": 3,
       "metrics": {
@@ -303,39 +331,10 @@
       },
       "breakdown": {
         "yardsPerGame": 14.52,
-        "yardsPerCarry": 13.16,
-        "touchdownsPerGame": 12.87,
+        "yardsPerCarry": 13.75,
+        "touchdownsPerGame": 13.01,
         "firstDownsPerGame": 6.96,
-        "rushingVolume": 4.96
-      },
-      "reasons": [
-        "Balanced rushing profile"
-      ],
-      "rank": 10
-    },
-    {
-      "teamId": "11",
-      "team": "Indianapolis Colts",
-      "abbreviation": "IND",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 52.3,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "rushingYardsPerGame": 113.4,
-        "yardsPerCarry": 4.2,
-        "rushingTouchdownsPerGame": 1.09,
-        "rushingFirstDownsPerGame": 7.36,
-        "rushingAttemptsPerGame": 27.27
-      },
-      "breakdown": {
-        "yardsPerGame": 15.22,
-        "yardsPerCarry": 14.47,
-        "touchdownsPerGame": 8.89,
-        "firstDownsPerGame": 8.57,
-        "rushingVolume": 5.19
+        "rushingVolume": 4.92
       },
       "reasons": [
         "Balanced rushing profile"
@@ -343,28 +342,28 @@
       "rank": 11
     },
     {
-      "teamId": "28",
-      "team": "Washington Commanders",
-      "abbreviation": "WSH",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+      "teamId": "17",
+      "team": "New England Patriots",
+      "abbreviation": "NE",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 49.1,
-      "tier": "Below Average",
-      "stars": 2,
+      "gamesPlayed": 11,
+      "rating": 52.8,
+      "tier": "Average",
+      "stars": 3,
       "metrics": {
-        "rushingYardsPerGame": 120.1,
-        "yardsPerCarry": 4.5,
-        "rushingTouchdownsPerGame": 0.6,
-        "rushingFirstDownsPerGame": 6.2,
-        "rushingAttemptsPerGame": 26.9
+        "rushingYardsPerGame": 117.5,
+        "yardsPerCarry": 4.2,
+        "rushingTouchdownsPerGame": 0.91,
+        "rushingFirstDownsPerGame": 7.27,
+        "rushingAttemptsPerGame": 28.27
       },
       "breakdown": {
-        "yardsPerGame": 17.37,
-        "yardsPerCarry": 18.42,
-        "touchdownsPerGame": 2.89,
-        "firstDownsPerGame": 5.52,
-        "rushingVolume": 4.87
+        "yardsPerGame": 16.54,
+        "yardsPerCarry": 15,
+        "touchdownsPerGame": 6.91,
+        "firstDownsPerGame": 8.33,
+        "rushingVolume": 6
       },
       "reasons": [
         "Balanced rushing profile"
@@ -377,23 +376,23 @@
       "abbreviation": "LAC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 48.8,
-      "tier": "Below Average",
-      "stars": 2,
+      "gamesPlayed": 11,
+      "rating": 51,
+      "tier": "Average",
+      "stars": 3,
       "metrics": {
-        "rushingYardsPerGame": 123.4,
+        "rushingYardsPerGame": 125,
         "yardsPerCarry": 4.3,
-        "rushingTouchdownsPerGame": 0.7,
-        "rushingFirstDownsPerGame": 5.6,
-        "rushingAttemptsPerGame": 28.8
+        "rushingTouchdownsPerGame": 0.73,
+        "rushingFirstDownsPerGame": 5.73,
+        "rushingAttemptsPerGame": 29.18
       },
       "breakdown": {
-        "yardsPerGame": 18.43,
-        "yardsPerCarry": 15.79,
-        "touchdownsPerGame": 4.11,
-        "firstDownsPerGame": 3.95,
-        "rushingVolume": 6.47
+        "yardsPerGame": 18.94,
+        "yardsPerCarry": 16.25,
+        "touchdownsPerGame": 4.73,
+        "firstDownsPerGame": 4.28,
+        "rushingVolume": 6.77
       },
       "reasons": [
         "Balanced rushing profile"
@@ -406,23 +405,23 @@
       "abbreviation": "JAX",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 46.2,
+      "gamesPlayed": 11,
+      "rating": 49.6,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "rushingYardsPerGame": 113.7,
+        "rushingYardsPerGame": 111.7,
         "yardsPerCarry": 4,
-        "rushingTouchdownsPerGame": 0.9,
-        "rushingFirstDownsPerGame": 6.5,
-        "rushingAttemptsPerGame": 28.4
+        "rushingTouchdownsPerGame": 1.18,
+        "rushingFirstDownsPerGame": 6.55,
+        "rushingAttemptsPerGame": 28
       },
       "breakdown": {
-        "yardsPerGame": 15.32,
-        "yardsPerCarry": 11.84,
-        "touchdownsPerGame": 6.55,
-        "firstDownsPerGame": 6.31,
-        "rushingVolume": 6.13
+        "yardsPerGame": 14.68,
+        "yardsPerCarry": 12.5,
+        "touchdownsPerGame": 10.19,
+        "firstDownsPerGame": 6.43,
+        "rushingVolume": 5.77
       },
       "reasons": [
         "Balanced rushing profile"
@@ -430,28 +429,28 @@
       "rank": 14
     },
     {
-      "teamId": "17",
-      "team": "New England Patriots",
-      "abbreviation": "NE",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "teamId": "28",
+      "team": "Washington Commanders",
+      "abbreviation": "WSH",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 46.2,
+      "gamesPlayed": 11,
+      "rating": 47.8,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "rushingYardsPerGame": 114,
-        "yardsPerCarry": 4.1,
-        "rushingTouchdownsPerGame": 0.7,
-        "rushingFirstDownsPerGame": 7.1,
-        "rushingAttemptsPerGame": 27.8
+        "rushingYardsPerGame": 116.5,
+        "yardsPerCarry": 4.3,
+        "rushingTouchdownsPerGame": 0.73,
+        "rushingFirstDownsPerGame": 6.18,
+        "rushingAttemptsPerGame": 27.18
       },
       "breakdown": {
-        "yardsPerGame": 15.42,
-        "yardsPerCarry": 13.16,
-        "touchdownsPerGame": 4.11,
-        "firstDownsPerGame": 7.88,
-        "rushingVolume": 5.63
+        "yardsPerGame": 16.22,
+        "yardsPerCarry": 16.25,
+        "touchdownsPerGame": 4.73,
+        "firstDownsPerGame": 5.48,
+        "rushingVolume": 5.08
       },
       "reasons": [
         "Balanced rushing profile"
@@ -459,28 +458,28 @@
       "rank": 15
     },
     {
-      "teamId": "15",
-      "team": "Miami Dolphins",
-      "abbreviation": "MIA",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+      "teamId": "19",
+      "team": "New York Giants",
+      "abbreviation": "NYG",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 45,
+      "gamesPlayed": 11,
+      "rating": 47.1,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "rushingYardsPerGame": 111.7,
-        "yardsPerCarry": 4.3,
-        "rushingTouchdownsPerGame": 0.8,
-        "rushingFirstDownsPerGame": 6,
-        "rushingAttemptsPerGame": 26.1
+        "rushingYardsPerGame": 111.5,
+        "yardsPerCarry": 3.9,
+        "rushingTouchdownsPerGame": 1,
+        "rushingFirstDownsPerGame": 6.82,
+        "rushingAttemptsPerGame": 28.36
       },
       "breakdown": {
-        "yardsPerGame": 14.68,
-        "yardsPerCarry": 15.79,
-        "touchdownsPerGame": 5.33,
-        "firstDownsPerGame": 5,
-        "rushingVolume": 4.2
+        "yardsPerGame": 14.62,
+        "yardsPerCarry": 11.25,
+        "touchdownsPerGame": 8,
+        "firstDownsPerGame": 7.14,
+        "rushingVolume": 6.08
       },
       "reasons": [
         "Balanced rushing profile"
@@ -494,7 +493,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 44.9,
+      "rating": 45.5,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
@@ -506,10 +505,10 @@
       },
       "breakdown": {
         "yardsPerGame": 14.87,
-        "yardsPerCarry": 19.74,
-        "touchdownsPerGame": 0,
+        "yardsPerCarry": 20,
+        "touchdownsPerGame": 0.37,
         "firstDownsPerGame": 7.62,
-        "rushingVolume": 2.67
+        "rushingVolume": 2.62
       },
       "reasons": [
         "Strong rushing efficiency"
@@ -523,7 +522,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
       "season": 2026,
       "gamesPlayed": 10,
-      "rating": 44.7,
+      "rating": 45.4,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
@@ -535,10 +534,10 @@
       },
       "breakdown": {
         "yardsPerGame": 12.66,
-        "yardsPerCarry": 13.16,
-        "touchdownsPerGame": 9,
+        "yardsPerCarry": 13.75,
+        "touchdownsPerGame": 9.2,
         "firstDownsPerGame": 6.05,
-        "rushingVolume": 3.78
+        "rushingVolume": 3.74
       },
       "reasons": [
         "Balanced rushing profile"
@@ -546,28 +545,28 @@
       "rank": 18
     },
     {
-      "teamId": "26",
-      "team": "Seattle Seahawks",
-      "abbreviation": "SEA",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "teamId": "10",
+      "team": "Tennessee Titans",
+      "abbreviation": "TEN",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 43.7,
+      "gamesPlayed": 11,
+      "rating": 45,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "rushingYardsPerGame": 114.7,
-        "yardsPerCarry": 3.9,
-        "rushingTouchdownsPerGame": 0.8,
-        "rushingFirstDownsPerGame": 6.1,
-        "rushingAttemptsPerGame": 29.3
+        "rushingYardsPerGame": 104.5,
+        "yardsPerCarry": 4.4,
+        "rushingTouchdownsPerGame": 0.91,
+        "rushingFirstDownsPerGame": 6.36,
+        "rushingAttemptsPerGame": 23.91
       },
       "breakdown": {
-        "yardsPerGame": 15.64,
-        "yardsPerCarry": 10.53,
-        "touchdownsPerGame": 5.33,
-        "firstDownsPerGame": 5.26,
-        "rushingVolume": 6.89
+        "yardsPerGame": 12.37,
+        "yardsPerCarry": 17.5,
+        "touchdownsPerGame": 6.91,
+        "firstDownsPerGame": 5.95,
+        "rushingVolume": 2.31
       },
       "reasons": [
         "Balanced rushing profile"
@@ -575,28 +574,28 @@
       "rank": 19
     },
     {
-      "teamId": "20",
-      "team": "New York Jets",
-      "abbreviation": "NYJ",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+      "teamId": "26",
+      "team": "Seattle Seahawks",
+      "abbreviation": "SEA",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 43.6,
+      "rating": 44.1,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "rushingYardsPerGame": 111,
-        "yardsPerCarry": 4.2,
-        "rushingTouchdownsPerGame": 0.46,
-        "rushingFirstDownsPerGame": 7.55,
-        "rushingAttemptsPerGame": 26.46
+        "rushingYardsPerGame": 114.4,
+        "yardsPerCarry": 4,
+        "rushingTouchdownsPerGame": 0.73,
+        "rushingFirstDownsPerGame": 5.91,
+        "rushingAttemptsPerGame": 28.91
       },
       "breakdown": {
-        "yardsPerGame": 14.46,
-        "yardsPerCarry": 14.47,
-        "touchdownsPerGame": 1.11,
-        "firstDownsPerGame": 9.05,
-        "rushingVolume": 4.5
+        "yardsPerGame": 15.54,
+        "yardsPerCarry": 12.5,
+        "touchdownsPerGame": 4.73,
+        "firstDownsPerGame": 4.76,
+        "rushingVolume": 6.54
       },
       "reasons": [
         "Balanced rushing profile"
@@ -604,28 +603,28 @@
       "rank": 20
     },
     {
-      "teamId": "19",
-      "team": "New York Giants",
-      "abbreviation": "NYG",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+      "teamId": "15",
+      "team": "Miami Dolphins",
+      "abbreviation": "MIA",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 43.1,
+      "gamesPlayed": 11,
+      "rating": 41.4,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "rushingYardsPerGame": 109,
-        "yardsPerCarry": 3.8,
-        "rushingTouchdownsPerGame": 0.9,
-        "rushingFirstDownsPerGame": 6.9,
-        "rushingAttemptsPerGame": 28.4
+        "rushingYardsPerGame": 108.5,
+        "yardsPerCarry": 4.2,
+        "rushingTouchdownsPerGame": 0.73,
+        "rushingFirstDownsPerGame": 5.73,
+        "rushingAttemptsPerGame": 25.64
       },
       "breakdown": {
-        "yardsPerGame": 13.81,
-        "yardsPerCarry": 9.21,
-        "touchdownsPerGame": 6.55,
-        "firstDownsPerGame": 7.36,
-        "rushingVolume": 6.13
+        "yardsPerGame": 13.65,
+        "yardsPerCarry": 15,
+        "touchdownsPerGame": 4.73,
+        "firstDownsPerGame": 4.28,
+        "rushingVolume": 3.77
       },
       "reasons": [
         "Balanced rushing profile"
@@ -633,33 +632,62 @@
       "rank": 21
     },
     {
-      "teamId": "10",
-      "team": "Tennessee Titans",
-      "abbreviation": "TEN",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+      "teamId": "20",
+      "team": "New York Jets",
+      "abbreviation": "NYJ",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 42.4,
+      "gamesPlayed": 12,
+      "rating": 40.9,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
-        "rushingYardsPerGame": 102.7,
-        "yardsPerCarry": 4.4,
-        "rushingTouchdownsPerGame": 0.9,
-        "rushingFirstDownsPerGame": 6,
-        "rushingAttemptsPerGame": 23.4
+        "rushingYardsPerGame": 108,
+        "yardsPerCarry": 4,
+        "rushingTouchdownsPerGame": 0.5,
+        "rushingFirstDownsPerGame": 7.25,
+        "rushingAttemptsPerGame": 26.67
       },
       "breakdown": {
-        "yardsPerGame": 11.79,
-        "yardsPerCarry": 17.11,
-        "touchdownsPerGame": 6.55,
-        "firstDownsPerGame": 5,
-        "rushingVolume": 1.93
+        "yardsPerGame": 13.49,
+        "yardsPerCarry": 12.5,
+        "touchdownsPerGame": 2,
+        "firstDownsPerGame": 8.27,
+        "rushingVolume": 4.64
       },
       "reasons": [
         "Balanced rushing profile"
       ],
       "rank": 22
+    },
+    {
+      "teamId": "16",
+      "team": "Minnesota Vikings",
+      "abbreviation": "MIN",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "season": 2026,
+      "gamesPlayed": 11,
+      "rating": 36.3,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "rushingYardsPerGame": 104.8,
+        "yardsPerCarry": 4,
+        "rushingTouchdownsPerGame": 0.64,
+        "rushingFirstDownsPerGame": 5.36,
+        "rushingAttemptsPerGame": 26.36
+      },
+      "breakdown": {
+        "yardsPerGame": 12.47,
+        "yardsPerCarry": 12.5,
+        "touchdownsPerGame": 3.64,
+        "firstDownsPerGame": 3.33,
+        "rushingVolume": 4.38
+      },
+      "reasons": [
+        "Balanced rushing profile"
+      ],
+      "rank": 23
     },
     {
       "teamId": "7",
@@ -668,7 +696,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 33.7,
+      "rating": 34.8,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -680,39 +708,10 @@
       },
       "breakdown": {
         "yardsPerGame": 8.85,
-        "yardsPerCarry": 6.58,
-        "touchdownsPerGame": 8.89,
+        "yardsPerCarry": 7.5,
+        "touchdownsPerGame": 9.09,
         "firstDownsPerGame": 5.48,
-        "rushingVolume": 3.89
-      },
-      "reasons": [
-        "Balanced rushing profile"
-      ],
-      "rank": 23
-    },
-    {
-      "teamId": "16",
-      "team": "Minnesota Vikings",
-      "abbreviation": "MIN",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-      "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 32.7,
-      "tier": "Weak",
-      "stars": 1,
-      "metrics": {
-        "rushingYardsPerGame": 104.6,
-        "yardsPerCarry": 4,
-        "rushingTouchdownsPerGame": 0.5,
-        "rushingFirstDownsPerGame": 5,
-        "rushingAttemptsPerGame": 26.3
-      },
-      "breakdown": {
-        "yardsPerGame": 12.4,
-        "yardsPerCarry": 11.84,
-        "touchdownsPerGame": 1.66,
-        "firstDownsPerGame": 2.38,
-        "rushingVolume": 4.37
+        "rushingVolume": 3.85
       },
       "reasons": [
         "Balanced rushing profile"
@@ -725,23 +724,23 @@
       "abbreviation": "CLE",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 32.1,
+      "gamesPlayed": 11,
+      "rating": 30.9,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "rushingYardsPerGame": 97.5,
+        "rushingYardsPerGame": 95.6,
         "yardsPerCarry": 3.8,
-        "rushingTouchdownsPerGame": 0.9,
-        "rushingFirstDownsPerGame": 5,
-        "rushingAttemptsPerGame": 25.6
+        "rushingTouchdownsPerGame": 0.82,
+        "rushingFirstDownsPerGame": 4.91,
+        "rushingAttemptsPerGame": 25.18
       },
       "breakdown": {
-        "yardsPerGame": 10.13,
-        "yardsPerCarry": 9.21,
-        "touchdownsPerGame": 6.55,
-        "firstDownsPerGame": 2.38,
-        "rushingVolume": 3.78
+        "yardsPerGame": 9.52,
+        "yardsPerCarry": 10,
+        "touchdownsPerGame": 5.82,
+        "firstDownsPerGame": 2.14,
+        "rushingVolume": 3.38
       },
       "reasons": [
         "Balanced rushing profile"
@@ -749,28 +748,28 @@
       "rank": 25
     },
     {
-      "teamId": "18",
-      "team": "New Orleans Saints",
-      "abbreviation": "NO",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+      "teamId": "22",
+      "team": "Arizona Cardinals",
+      "abbreviation": "ARI",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 30.3,
+      "gamesPlayed": 12,
+      "rating": 30.6,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "rushingYardsPerGame": 93.1,
-        "yardsPerCarry": 3.8,
-        "rushingTouchdownsPerGame": 0.8,
-        "rushingFirstDownsPerGame": 5.6,
-        "rushingAttemptsPerGame": 24.8
+        "rushingYardsPerGame": 98.7,
+        "yardsPerCarry": 4.1,
+        "rushingTouchdownsPerGame": 0.33,
+        "rushingFirstDownsPerGame": 5.5,
+        "rushingAttemptsPerGame": 24.33
       },
       "breakdown": {
-        "yardsPerGame": 8.72,
-        "yardsPerCarry": 9.21,
-        "touchdownsPerGame": 5.33,
-        "firstDownsPerGame": 3.95,
-        "rushingVolume": 3.11
+        "yardsPerGame": 10.51,
+        "yardsPerCarry": 13.75,
+        "touchdownsPerGame": 0,
+        "firstDownsPerGame": 3.69,
+        "rushingVolume": 2.67
       },
       "reasons": [
         "Balanced rushing profile"
@@ -778,28 +777,28 @@
       "rank": 26
     },
     {
-      "teamId": "34",
-      "team": "Houston Texans",
-      "abbreviation": "HOU",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "teamId": "18",
+      "team": "New Orleans Saints",
+      "abbreviation": "NO",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 27.4,
+      "gamesPlayed": 11,
+      "rating": 29,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "rushingYardsPerGame": 95.2,
+        "rushingYardsPerGame": 92.5,
         "yardsPerCarry": 3.7,
-        "rushingTouchdownsPerGame": 0.6,
-        "rushingFirstDownsPerGame": 5.4,
-        "rushingAttemptsPerGame": 25.6
+        "rushingTouchdownsPerGame": 0.73,
+        "rushingFirstDownsPerGame": 5.55,
+        "rushingAttemptsPerGame": 24.91
       },
       "breakdown": {
-        "yardsPerGame": 9.39,
-        "yardsPerCarry": 7.89,
-        "touchdownsPerGame": 2.89,
-        "firstDownsPerGame": 3.43,
-        "rushingVolume": 3.78
+        "yardsPerGame": 8.53,
+        "yardsPerCarry": 8.75,
+        "touchdownsPerGame": 4.73,
+        "firstDownsPerGame": 3.81,
+        "rushingVolume": 3.15
       },
       "reasons": [
         "Balanced rushing profile"
@@ -807,28 +806,28 @@
       "rank": 27
     },
     {
-      "teamId": "22",
-      "team": "Arizona Cardinals",
-      "abbreviation": "ARI",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "teamId": "34",
+      "team": "Houston Texans",
+      "abbreviation": "HOU",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 25.4,
+      "rating": 25.7,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "rushingYardsPerGame": 93.9,
-        "yardsPerCarry": 4,
-        "rushingTouchdownsPerGame": 0.36,
-        "rushingFirstDownsPerGame": 5.09,
-        "rushingAttemptsPerGame": 23.46
+        "rushingYardsPerGame": 93.4,
+        "yardsPerCarry": 3.6,
+        "rushingTouchdownsPerGame": 0.55,
+        "rushingFirstDownsPerGame": 5.27,
+        "rushingAttemptsPerGame": 25.64
       },
       "breakdown": {
-        "yardsPerGame": 8.97,
-        "yardsPerCarry": 11.84,
-        "touchdownsPerGame": 0,
-        "firstDownsPerGame": 2.62,
-        "rushingVolume": 1.98
+        "yardsPerGame": 8.81,
+        "yardsPerCarry": 7.5,
+        "touchdownsPerGame": 2.54,
+        "firstDownsPerGame": 3.1,
+        "rushingVolume": 3.77
       },
       "reasons": [
         "Balanced rushing profile"
@@ -842,7 +841,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 23.9,
+      "rating": 25,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -854,10 +853,10 @@
       },
       "breakdown": {
         "yardsPerGame": 6.73,
-        "yardsPerCarry": 7.89,
-        "touchdownsPerGame": 6.66,
+        "yardsPerCarry": 8.75,
+        "touchdownsPerGame": 6.91,
         "firstDownsPerGame": 0.72,
-        "rushingVolume": 1.9
+        "rushingVolume": 1.85
       },
       "reasons": [
         "Balanced rushing profile"
@@ -870,23 +869,23 @@
       "abbreviation": "CIN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
       "season": 2026,
-      "gamesPlayed": 10,
-      "rating": 20.1,
+      "gamesPlayed": 11,
+      "rating": 24.3,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "rushingYardsPerGame": 79.4,
+        "rushingYardsPerGame": 83.6,
         "yardsPerCarry": 3.8,
-        "rushingTouchdownsPerGame": 0.6,
-        "rushingFirstDownsPerGame": 5.5,
-        "rushingAttemptsPerGame": 21.1
+        "rushingTouchdownsPerGame": 0.64,
+        "rushingFirstDownsPerGame": 5.64,
+        "rushingAttemptsPerGame": 22.27
       },
       "breakdown": {
-        "yardsPerGame": 4.33,
-        "yardsPerCarry": 9.21,
-        "touchdownsPerGame": 2.89,
-        "firstDownsPerGame": 3.69,
-        "rushingVolume": 0
+        "yardsPerGame": 5.67,
+        "yardsPerCarry": 10,
+        "touchdownsPerGame": 3.64,
+        "firstDownsPerGame": 4.05,
+        "rushingVolume": 0.92
       },
       "reasons": [
         "Balanced rushing profile"
@@ -899,23 +898,23 @@
       "abbreviation": "LV",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
       "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 9.2,
+      "gamesPlayed": 12,
+      "rating": 9.6,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "rushingYardsPerGame": 77.3,
-        "yardsPerCarry": 3.1,
-        "rushingTouchdownsPerGame": 0.55,
-        "rushingFirstDownsPerGame": 4.27,
-        "rushingAttemptsPerGame": 24.55
+        "rushingYardsPerGame": 76.9,
+        "yardsPerCarry": 3,
+        "rushingTouchdownsPerGame": 0.5,
+        "rushingFirstDownsPerGame": 4.33,
+        "rushingAttemptsPerGame": 25.25
       },
       "breakdown": {
-        "yardsPerGame": 3.65,
+        "yardsPerGame": 3.53,
         "yardsPerCarry": 0,
-        "touchdownsPerGame": 2.21,
-        "firstDownsPerGame": 0.48,
-        "rushingVolume": 2.89
+        "touchdownsPerGame": 2,
+        "firstDownsPerGame": 0.63,
+        "rushingVolume": 3.44
       },
       "reasons": [
         "Balanced rushing profile"
@@ -929,7 +928,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "season": 2026,
       "gamesPlayed": 11,
-      "rating": 2.3,
+      "rating": 3.8,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -941,10 +940,10 @@
       },
       "breakdown": {
         "yardsPerGame": 0,
-        "yardsPerCarry": 0,
-        "touchdownsPerGame": 2.21,
+        "yardsPerCarry": 1.25,
+        "touchdownsPerGame": 2.54,
         "firstDownsPerGame": 0,
-        "rushingVolume": 0.07
+        "rushingVolume": 0
       },
       "reasons": [
         "Balanced rushing profile"
