@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:59:24.878Z",
+  "updatedAt": "2026-12-04T11:26:55.820Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -79,39 +79,6 @@
       "rank": 2
     },
     {
-      "teamId": "12",
-      "team": "Kansas City Chiefs",
-      "abbreviation": "KC",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 71.4,
-      "tier": "Strong",
-      "stars": 4,
-      "metrics": {
-        "passingYardsPerGame": 254,
-        "quarterbackRating": 105.2,
-        "completionPercentage": 65.9,
-        "passingTouchdownsPerGame": 2,
-        "yardsPerAttempt": 7.9,
-        "sacksAllowedPerGame": 2
-      },
-      "breakdown": {
-        "yardsPerGame": 19.42,
-        "quarterbackRating": 18.91,
-        "completionPercentage": 8.22,
-        "touchdownsPerGame": 9.55,
-        "yardsPerAttempt": 7,
-        "protection": 8.26
-      },
-      "reasons": [
-        "Top-level passing yard production",
-        "Strong quarterback efficiency",
-        "Good quarterback protection"
-      ],
-      "rank": 3
-    },
-    {
       "teamId": "30",
       "team": "Jacksonville Jaguars",
       "abbreviation": "JAX",
@@ -141,7 +108,7 @@
         "Creates explosive passing plays",
         "Good quarterback protection"
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "teamId": "6",
@@ -173,7 +140,7 @@
         "Top-level passing yard production",
         "Strong passing touchdown rate"
       ],
-      "rank": 5
+      "rank": 4
     },
     {
       "teamId": "8",
@@ -205,6 +172,38 @@
         "Top-level passing yard production",
         "Strong quarterback efficiency",
         "Creates explosive passing plays"
+      ],
+      "rank": 5
+    },
+    {
+      "teamId": "12",
+      "team": "Kansas City Chiefs",
+      "abbreviation": "KC",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 68.2,
+      "tier": "Above Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 259.1,
+        "quarterbackRating": 101.3,
+        "completionPercentage": 65.9,
+        "passingTouchdownsPerGame": 1.83,
+        "yardsPerAttempt": 7.8,
+        "sacksAllowedPerGame": 2.08
+      },
+      "breakdown": {
+        "yardsPerGame": 20.42,
+        "quarterbackRating": 16.69,
+        "completionPercentage": 8.22,
+        "touchdownsPerGame": 8.3,
+        "yardsPerAttempt": 6.67,
+        "protection": 7.86
+      },
+      "reasons": [
+        "Top-level passing yard production",
+        "Good quarterback protection"
       ],
       "rank": 6
     },
@@ -303,37 +302,6 @@
       "rank": 9
     },
     {
-      "teamId": "14",
-      "team": "Los Angeles Rams",
-      "abbreviation": "LAR",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 56.7,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 241.5,
-        "quarterbackRating": 91.2,
-        "completionPercentage": 66.8,
-        "passingTouchdownsPerGame": 1.73,
-        "yardsPerAttempt": 7,
-        "sacksAllowedPerGame": 2
-      },
-      "breakdown": {
-        "yardsPerGame": 16.97,
-        "quarterbackRating": 10.93,
-        "completionPercentage": 9.04,
-        "touchdownsPerGame": 7.5,
-        "yardsPerAttempt": 4,
-        "protection": 8.26
-      },
-      "reasons": [
-        "Good quarterback protection"
-      ],
-      "rank": 10
-    },
-    {
       "teamId": "17",
       "team": "New England Patriots",
       "abbreviation": "NE",
@@ -361,6 +329,37 @@
       },
       "reasons": [
         "Creates explosive passing plays"
+      ],
+      "rank": 10
+    },
+    {
+      "teamId": "14",
+      "team": "Los Angeles Rams",
+      "abbreviation": "LAR",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 54.5,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 229.8,
+        "quarterbackRating": 91.4,
+        "completionPercentage": 66.7,
+        "passingTouchdownsPerGame": 1.67,
+        "yardsPerAttempt": 6.9,
+        "sacksAllowedPerGame": 1.83
+      },
+      "breakdown": {
+        "yardsPerGame": 14.67,
+        "quarterbackRating": 11.05,
+        "completionPercentage": 8.95,
+        "touchdownsPerGame": 7.05,
+        "yardsPerAttempt": 3.67,
+        "protection": 9.06
+      },
+      "reasons": [
+        "Good quarterback protection"
       ],
       "rank": 11
     },
