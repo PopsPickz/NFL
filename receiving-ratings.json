@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:14:15.643Z",
+  "updatedAt": "2026-12-08T05:34:31.487Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -9,7 +9,7 @@
     "receptionsPerGame": 15,
     "efficiencyBalance": 10
   },
-  "teamCount": 28,
+  "teamCount": 30,
   "teams": [
     {
       "teamId": "4",
@@ -18,7 +18,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 86.4,
+      "rating": 86.5,
       "tier": "Excellent",
       "stars": 4,
       "metrics": {
@@ -33,7 +33,7 @@
         "yardsPerReception": 12.5,
         "touchdownsPerGame": 20,
         "receptionsPerGame": 15,
-        "efficiencyBalance": 8.9
+        "efficiencyBalance": 9.01
       },
       "reasons": [
         "High receiving yard production",
@@ -43,44 +43,13 @@
       "rank": 1
     },
     {
-      "teamId": "25",
-      "team": "San Francisco 49ers",
-      "abbreviation": "SF",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-      "season": 2026,
-      "gamesPlayed": 12,
-      "rating": 80.6,
-      "tier": "Excellent",
-      "stars": 4,
-      "metrics": {
-        "receivingYardsPerGame": 263.5,
-        "yardsPerReception": 12.6,
-        "receivingTouchdownsPerGame": 2.42,
-        "receptionsPerGame": 20.83,
-        "efficiencyBalance": 30.45
-      },
-      "breakdown": {
-        "yardsPerGame": 21.35,
-        "yardsPerReception": 23.44,
-        "touchdownsPerGame": 19.05,
-        "receptionsPerGame": 6.77,
-        "efficiencyBalance": 10
-      },
-      "reasons": [
-        "Strong big-play receiving efficiency",
-        "Strong receiving touchdown rate",
-        "Balanced production and efficiency"
-      ],
-      "rank": 2
-    },
-    {
       "teamId": "9",
       "team": "Green Bay Packers",
       "abbreviation": "GB",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 80.5,
+      "rating": 81.3,
       "tier": "Excellent",
       "stars": 4,
       "metrics": {
@@ -93,47 +62,47 @@
       "breakdown": {
         "yardsPerGame": 26.09,
         "yardsPerReception": 23.44,
-        "touchdownsPerGame": 14.29,
+        "touchdownsPerGame": 14.78,
         "receptionsPerGame": 9.07,
-        "efficiencyBalance": 7.64
+        "efficiencyBalance": 7.87
       },
       "reasons": [
         "High receiving yard production",
         "Strong big-play receiving efficiency",
         "Balanced production and efficiency"
       ],
-      "rank": 3
+      "rank": 2
     },
     {
-      "teamId": "6",
-      "team": "Dallas Cowboys",
-      "abbreviation": "DAL",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+      "teamId": "25",
+      "team": "San Francisco 49ers",
+      "abbreviation": "SF",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 75.5,
-      "tier": "Strong",
+      "rating": 80.7,
+      "tier": "Excellent",
       "stars": 4,
       "metrics": {
-        "receivingYardsPerGame": 278.3,
-        "yardsPerReception": 11.3,
-        "receivingTouchdownsPerGame": 2.25,
-        "receptionsPerGame": 24.58,
-        "efficiencyBalance": 25.43
+        "receivingYardsPerGame": 263.5,
+        "yardsPerReception": 12.6,
+        "receivingTouchdownsPerGame": 2.42,
+        "receptionsPerGame": 20.83,
+        "efficiencyBalance": 30.45
       },
       "breakdown": {
-        "yardsPerGame": 25.16,
-        "yardsPerReception": 13.28,
-        "touchdownsPerGame": 17.14,
-        "receptionsPerGame": 12.22,
-        "efficiencyBalance": 7.74
+        "yardsPerGame": 21.35,
+        "yardsPerReception": 23.44,
+        "touchdownsPerGame": 19.13,
+        "receptionsPerGame": 6.77,
+        "efficiencyBalance": 10
       },
       "reasons": [
-        "High receiving yard production",
+        "Strong big-play receiving efficiency",
         "Strong receiving touchdown rate",
-        "High-volume receiving attack"
+        "Balanced production and efficiency"
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "teamId": "34",
@@ -142,7 +111,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 73.5,
+      "rating": 74.2,
       "tier": "Strong",
       "stars": 4,
       "metrics": {
@@ -155,15 +124,16 @@
       "breakdown": {
         "yardsPerGame": 23.18,
         "yardsPerReception": 17.97,
-        "touchdownsPerGame": 15.23,
+        "touchdownsPerGame": 15.65,
         "receptionsPerGame": 9.68,
-        "efficiencyBalance": 7.46
+        "efficiencyBalance": 7.7
       },
       "reasons": [
         "High receiving yard production",
-        "Strong receiving touchdown rate"
+        "Strong receiving touchdown rate",
+        "Balanced production and efficiency"
       ],
-      "rank": 5
+      "rank": 4
     },
     {
       "teamId": "8",
@@ -172,7 +142,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 72.8,
+      "rating": 73.8,
       "tier": "Strong",
       "stars": 4,
       "metrics": {
@@ -185,15 +155,15 @@
       "breakdown": {
         "yardsPerGame": 24.41,
         "yardsPerReception": 20.31,
-        "touchdownsPerGame": 12.38,
+        "touchdownsPerGame": 13.04,
         "receptionsPerGame": 9.31,
-        "efficiencyBalance": 6.37
+        "efficiencyBalance": 6.72
       },
       "reasons": [
         "High receiving yard production",
         "Strong big-play receiving efficiency"
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "teamId": "29",
@@ -202,9 +172,9 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 69.4,
-      "tier": "Above Average",
-      "stars": 3,
+      "rating": 70.4,
+      "tier": "Strong",
+      "stars": 4,
       "metrics": {
         "receivingYardsPerGame": 271.4,
         "yardsPerReception": 11.9,
@@ -215,14 +185,14 @@
       "breakdown": {
         "yardsPerGame": 23.38,
         "yardsPerReception": 17.97,
-        "touchdownsPerGame": 12.38,
+        "touchdownsPerGame": 13.04,
         "receptionsPerGame": 9.56,
-        "efficiencyBalance": 6.12
+        "efficiencyBalance": 6.5
       },
       "reasons": [
         "High receiving yard production"
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "teamId": "12",
@@ -231,7 +201,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 66.9,
+      "rating": 68,
       "tier": "Above Average",
       "stars": 3,
       "metrics": {
@@ -244,14 +214,14 @@
       "breakdown": {
         "yardsPerGame": 22.12,
         "yardsPerReception": 17.19,
-        "touchdownsPerGame": 12.38,
+        "touchdownsPerGame": 13.04,
         "receptionsPerGame": 9.19,
-        "efficiencyBalance": 6.04
+        "efficiencyBalance": 6.42
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "teamId": "30",
@@ -260,7 +230,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 65.1,
+      "rating": 66.1,
       "tier": "Above Average",
       "stars": 3,
       "metrics": {
@@ -273,14 +243,14 @@
       "breakdown": {
         "yardsPerGame": 17.87,
         "yardsPerReception": 22.66,
-        "touchdownsPerGame": 12.38,
+        "touchdownsPerGame": 13.04,
         "receptionsPerGame": 5.56,
-        "efficiencyBalance": 6.61
+        "efficiencyBalance": 6.94
       },
       "reasons": [
         "Strong big-play receiving efficiency"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "teamId": "17",
@@ -289,7 +259,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 64.3,
+      "rating": 65.2,
       "tier": "Above Average",
       "stars": 3,
       "metrics": {
@@ -302,12 +272,41 @@
       "breakdown": {
         "yardsPerGame": 16.4,
         "yardsPerReception": 22.66,
-        "touchdownsPerGame": 13.34,
+        "touchdownsPerGame": 13.92,
         "receptionsPerGame": 4.84,
-        "efficiencyBalance": 7.09
+        "efficiencyBalance": 7.37
       },
       "reasons": [
         "Strong big-play receiving efficiency"
+      ],
+      "rank": 9
+    },
+    {
+      "teamId": "13",
+      "team": "Las Vegas Raiders",
+      "abbreviation": "LV",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 63.3,
+      "tier": "Above Average",
+      "stars": 3,
+      "metrics": {
+        "receivingYardsPerGame": 248.8,
+        "yardsPerReception": 11.7,
+        "receivingTouchdownsPerGame": 2,
+        "receptionsPerGame": 21.25,
+        "efficiencyBalance": 23.4
+      },
+      "breakdown": {
+        "yardsPerGame": 17.56,
+        "yardsPerReception": 16.41,
+        "touchdownsPerGame": 14.78,
+        "receptionsPerGame": 7.38,
+        "efficiencyBalance": 7.14
+      },
+      "reasons": [
+        "Balanced receiving profile"
       ],
       "rank": 10
     },
@@ -318,7 +317,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 53.9,
+      "rating": 55.7,
       "tier": "Average",
       "stars": 3,
       "metrics": {
@@ -331,9 +330,9 @@
       "breakdown": {
         "yardsPerGame": 14.76,
         "yardsPerReception": 25,
-        "touchdownsPerGame": 6.66,
+        "touchdownsPerGame": 7.82,
         "receptionsPerGame": 3.51,
-        "efficiencyBalance": 3.99
+        "efficiencyBalance": 4.57
       },
       "reasons": [
         "Strong big-play receiving efficiency"
@@ -347,7 +346,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 52.5,
+      "rating": 54.2,
       "tier": "Average",
       "stars": 3,
       "metrics": {
@@ -360,43 +359,14 @@
       "breakdown": {
         "yardsPerGame": 19.36,
         "yardsPerReception": 12.5,
-        "touchdownsPerGame": 7.62,
+        "touchdownsPerGame": 8.7,
         "receptionsPerGame": 9.56,
-        "efficiencyBalance": 3.45
+        "efficiencyBalance": 4.09
       },
       "reasons": [
         "Balanced receiving profile"
       ],
       "rank": 12
-    },
-    {
-      "teamId": "26",
-      "team": "Seattle Seahawks",
-      "abbreviation": "SEA",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 51.7,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "receivingYardsPerGame": 230.9,
-        "yardsPerReception": 11.8,
-        "receivingTouchdownsPerGame": 1.73,
-        "receptionsPerGame": 19.55,
-        "efficiencyBalance": 20.38
-      },
-      "breakdown": {
-        "yardsPerGame": 12.95,
-        "yardsPerReception": 17.19,
-        "touchdownsPerGame": 11.17,
-        "receptionsPerGame": 4.9,
-        "efficiencyBalance": 5.48
-      },
-      "reasons": [
-        "Balanced receiving profile"
-      ],
-      "rank": 13
     },
     {
       "teamId": "19",
@@ -405,7 +375,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 51.6,
+      "rating": 53.3,
       "tier": "Average",
       "stars": 3,
       "metrics": {
@@ -418,12 +388,41 @@
       "breakdown": {
         "yardsPerGame": 15.12,
         "yardsPerReception": 19.53,
-        "touchdownsPerGame": 7.62,
+        "touchdownsPerGame": 8.7,
         "receptionsPerGame": 5.32,
-        "efficiencyBalance": 4.03
+        "efficiencyBalance": 4.61
       },
       "reasons": [
         "Strong big-play receiving efficiency"
+      ],
+      "rank": 13
+    },
+    {
+      "teamId": "26",
+      "team": "Seattle Seahawks",
+      "abbreviation": "SEA",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "season": 2026,
+      "gamesPlayed": 11,
+      "rating": 52.9,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "receivingYardsPerGame": 230.9,
+        "yardsPerReception": 11.8,
+        "receivingTouchdownsPerGame": 1.73,
+        "receptionsPerGame": 19.55,
+        "efficiencyBalance": 20.38
+      },
+      "breakdown": {
+        "yardsPerGame": 12.95,
+        "yardsPerReception": 17.19,
+        "touchdownsPerGame": 11.94,
+        "receptionsPerGame": 4.9,
+        "efficiencyBalance": 5.92
+      },
+      "reasons": [
+        "Balanced receiving profile"
       ],
       "rank": 14
     },
@@ -434,7 +433,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 47,
+      "rating": 48.4,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
@@ -447,14 +446,43 @@
       "breakdown": {
         "yardsPerGame": 15.76,
         "yardsPerReception": 6.25,
-        "touchdownsPerGame": 10.48,
+        "touchdownsPerGame": 11.31,
         "receptionsPerGame": 10.4,
-        "efficiencyBalance": 4.11
+        "efficiencyBalance": 4.69
       },
       "reasons": [
         "Balanced receiving profile"
       ],
       "rank": 15
+    },
+    {
+      "teamId": "20",
+      "team": "New York Jets",
+      "abbreviation": "NYJ",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 46.7,
+      "tier": "Below Average",
+      "stars": 2,
+      "metrics": {
+        "receivingYardsPerGame": 231.8,
+        "yardsPerReception": 11.7,
+        "receivingTouchdownsPerGame": 1.33,
+        "receptionsPerGame": 19.83,
+        "efficiencyBalance": 15.6
+      },
+      "breakdown": {
+        "yardsPerGame": 13.18,
+        "yardsPerReception": 16.41,
+        "touchdownsPerGame": 7.82,
+        "receptionsPerGame": 5.32,
+        "efficiencyBalance": 3.98
+      },
+      "reasons": [
+        "Balanced receiving profile"
+      ],
+      "rank": 16
     },
     {
       "teamId": "5",
@@ -463,7 +491,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 43,
+      "rating": 45.3,
       "tier": "Below Average",
       "stars": 2,
       "metrics": {
@@ -476,38 +504,9 @@
       "breakdown": {
         "yardsPerGame": 15.63,
         "yardsPerReception": 16.41,
-        "touchdownsPerGame": 2.86,
+        "touchdownsPerGame": 4.35,
         "receptionsPerGame": 6.53,
-        "efficiencyBalance": 1.58
-      },
-      "reasons": [
-        "Balanced receiving profile"
-      ],
-      "rank": 16
-    },
-    {
-      "teamId": "23",
-      "team": "Pittsburgh Steelers",
-      "abbreviation": "PIT",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-      "season": 2026,
-      "gamesPlayed": 12,
-      "rating": 38.3,
-      "tier": "Weak",
-      "stars": 1,
-      "metrics": {
-        "receivingYardsPerGame": 222.6,
-        "yardsPerReception": 10.7,
-        "receivingTouchdownsPerGame": 1.5,
-        "receptionsPerGame": 20.83,
-        "efficiencyBalance": 16.05
-      },
-      "breakdown": {
-        "yardsPerGame": 10.82,
-        "yardsPerReception": 8.59,
-        "touchdownsPerGame": 8.57,
-        "receptionsPerGame": 6.77,
-        "efficiencyBalance": 3.53
+        "efficiencyBalance": 2.4
       },
       "reasons": [
         "Balanced receiving profile"
@@ -521,7 +520,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 37.9,
+      "rating": 39.9,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -534,14 +533,72 @@
       "breakdown": {
         "yardsPerGame": 11.74,
         "yardsPerReception": 11.72,
-        "touchdownsPerGame": 5.71,
+        "touchdownsPerGame": 6.96,
         "receptionsPerGame": 6.17,
-        "efficiencyBalance": 2.56
+        "efficiencyBalance": 3.28
       },
       "reasons": [
         "Balanced receiving profile"
       ],
       "rank": 18
+    },
+    {
+      "teamId": "23",
+      "team": "Pittsburgh Steelers",
+      "abbreviation": "PIT",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 39.9,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "receivingYardsPerGame": 222.6,
+        "yardsPerReception": 10.7,
+        "receivingTouchdownsPerGame": 1.5,
+        "receptionsPerGame": 20.83,
+        "efficiencyBalance": 16.05
+      },
+      "breakdown": {
+        "yardsPerGame": 10.82,
+        "yardsPerReception": 8.59,
+        "touchdownsPerGame": 9.57,
+        "receptionsPerGame": 6.77,
+        "efficiencyBalance": 4.16
+      },
+      "reasons": [
+        "Balanced receiving profile"
+      ],
+      "rank": 19
+    },
+    {
+      "teamId": "33",
+      "team": "Baltimore Ravens",
+      "abbreviation": "BAL",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 38.1,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "receivingYardsPerGame": 225.8,
+        "yardsPerReception": 11.5,
+        "receivingTouchdownsPerGame": 1,
+        "receptionsPerGame": 19.58,
+        "efficiencyBalance": 11.5
+      },
+      "breakdown": {
+        "yardsPerGame": 11.64,
+        "yardsPerReception": 14.84,
+        "touchdownsPerGame": 4.35,
+        "receptionsPerGame": 4.96,
+        "efficiencyBalance": 2.32
+      },
+      "reasons": [
+        "Balanced receiving profile"
+      ],
+      "rank": 20
     },
     {
       "teamId": "18",
@@ -550,7 +607,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 36.2,
+      "rating": 37.8,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -563,43 +620,14 @@
       "breakdown": {
         "yardsPerGame": 12.44,
         "yardsPerReception": 0,
-        "touchdownsPerGame": 9.52,
+        "touchdownsPerGame": 10.43,
         "receptionsPerGame": 11.13,
-        "efficiencyBalance": 3.15
+        "efficiencyBalance": 3.82
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 19
-    },
-    {
-      "teamId": "22",
-      "team": "Arizona Cardinals",
-      "abbreviation": "ARI",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-      "season": 2026,
-      "gamesPlayed": 13,
-      "rating": 29.5,
-      "tier": "Weak",
-      "stars": 1,
-      "metrics": {
-        "receivingYardsPerGame": 217.1,
-        "yardsPerReception": 9.6,
-        "receivingTouchdownsPerGame": 1.46,
-        "receptionsPerGame": 22.62,
-        "efficiencyBalance": 14.04
-      },
-      "breakdown": {
-        "yardsPerGame": 9.4,
-        "yardsPerReception": 0,
-        "touchdownsPerGame": 8.14,
-        "receptionsPerGame": 9.36,
-        "efficiencyBalance": 2.63
-      },
-      "reasons": [
-        "Balanced receiving profile"
-      ],
-      "rank": 20
+      "rank": 21
     },
     {
       "teamId": "1",
@@ -608,7 +636,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 28.6,
+      "rating": 30.9,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -621,14 +649,14 @@
       "breakdown": {
         "yardsPerGame": 6.72,
         "yardsPerReception": 14.84,
-        "touchdownsPerGame": 2.86,
+        "touchdownsPerGame": 4.35,
         "receptionsPerGame": 2.66,
-        "efficiencyBalance": 1.49
+        "efficiencyBalance": 2.32
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 21
+      "rank": 22
     },
     {
       "teamId": "16",
@@ -637,7 +665,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 24.6,
+      "rating": 26.8,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -650,14 +678,14 @@
       "breakdown": {
         "yardsPerGame": 6.62,
         "yardsPerReception": 7.81,
-        "touchdownsPerGame": 3.81,
+        "touchdownsPerGame": 5.22,
         "receptionsPerGame": 4.84,
-        "efficiencyBalance": 1.48
+        "efficiencyBalance": 2.31
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 22
+      "rank": 23
     },
     {
       "teamId": "21",
@@ -666,7 +694,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 23.1,
+      "rating": 25.1,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -679,14 +707,14 @@
       "breakdown": {
         "yardsPerGame": 4.3,
         "yardsPerReception": 7.03,
-        "touchdownsPerGame": 5.71,
+        "touchdownsPerGame": 6.96,
         "receptionsPerGame": 3.87,
-        "efficiencyBalance": 2.22
+        "efficiencyBalance": 2.98
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 23
+      "rank": 24
     },
     {
       "teamId": "10",
@@ -695,7 +723,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 22,
+      "rating": 24.3,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -708,14 +736,14 @@
       "breakdown": {
         "yardsPerGame": 7.13,
         "yardsPerReception": 3.13,
-        "touchdownsPerGame": 3.81,
+        "touchdownsPerGame": 5.22,
         "receptionsPerGame": 6.77,
-        "efficiencyBalance": 1.19
+        "efficiencyBalance": 2.05
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 24
+      "rank": 25
     },
     {
       "teamId": "7",
@@ -724,7 +752,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 21.1,
+      "rating": 23.2,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -737,14 +765,14 @@
       "breakdown": {
         "yardsPerGame": 4.92,
         "yardsPerReception": 3.13,
-        "touchdownsPerGame": 5.71,
+        "touchdownsPerGame": 6.96,
         "receptionsPerGame": 5.44,
-        "efficiencyBalance": 1.94
+        "efficiencyBalance": 2.73
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 25
+      "rank": 26
     },
     {
       "teamId": "24",
@@ -753,7 +781,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 13.1,
+      "rating": 15.9,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -766,14 +794,14 @@
       "breakdown": {
         "yardsPerGame": 1.65,
         "yardsPerReception": 10.16,
-        "touchdownsPerGame": 0,
+        "touchdownsPerGame": 1.74,
         "receptionsPerGame": 1.33,
-        "efficiencyBalance": 0
+        "efficiencyBalance": 0.97
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 26
+      "rank": 27
     },
     {
       "teamId": "15",
@@ -782,7 +810,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 12.6,
+      "rating": 15.3,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -795,14 +823,14 @@
       "breakdown": {
         "yardsPerGame": 0,
         "yardsPerReception": 12.5,
-        "touchdownsPerGame": 0,
+        "touchdownsPerGame": 1.74,
         "receptionsPerGame": 0,
-        "efficiencyBalance": 0.1
+        "efficiencyBalance": 1.06
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 27
+      "rank": 28
     },
     {
       "teamId": "27",
@@ -811,7 +839,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
       "season": 2026,
       "gamesPlayed": 12,
-      "rating": 6.8,
+      "rating": 9.4,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
@@ -824,14 +852,43 @@
       "breakdown": {
         "yardsPerGame": 0,
         "yardsPerReception": 3.13,
-        "touchdownsPerGame": 0.95,
+        "touchdownsPerGame": 2.61,
         "receptionsPerGame": 2.66,
-        "efficiencyBalance": 0.07
+        "efficiencyBalance": 1.04
       },
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 28
+      "rank": 29
+    },
+    {
+      "teamId": "11",
+      "team": "Indianapolis Colts",
+      "abbreviation": "IND",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 5.9,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "receivingYardsPerGame": 181.7,
+        "yardsPerReception": 9.9,
+        "receivingTouchdownsPerGame": 0.58,
+        "receptionsPerGame": 18.42,
+        "efficiencyBalance": 5.77
+      },
+      "breakdown": {
+        "yardsPerGame": 0.28,
+        "yardsPerReception": 2.34,
+        "touchdownsPerGame": 0,
+        "receptionsPerGame": 3.27,
+        "efficiencyBalance": 0
+      },
+      "reasons": [
+        "Balanced receiving profile"
+      ],
+      "rank": 30
     }
   ]
 }
