@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:34:31.487Z",
+  "updatedAt": "2026-12-08T08:01:27.041Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -398,35 +398,6 @@
       "rank": 13
     },
     {
-      "teamId": "26",
-      "team": "Seattle Seahawks",
-      "abbreviation": "SEA",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 52.9,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "receivingYardsPerGame": 230.9,
-        "yardsPerReception": 11.8,
-        "receivingTouchdownsPerGame": 1.73,
-        "receptionsPerGame": 19.55,
-        "efficiencyBalance": 20.38
-      },
-      "breakdown": {
-        "yardsPerGame": 12.95,
-        "yardsPerReception": 17.19,
-        "touchdownsPerGame": 11.94,
-        "receptionsPerGame": 4.9,
-        "efficiencyBalance": 5.92
-      },
-      "reasons": [
-        "Balanced receiving profile"
-      ],
-      "rank": 14
-    },
-    {
       "teamId": "14",
       "team": "Los Angeles Rams",
       "abbreviation": "LAR",
@@ -449,6 +420,35 @@
         "touchdownsPerGame": 11.31,
         "receptionsPerGame": 10.4,
         "efficiencyBalance": 4.69
+      },
+      "reasons": [
+        "Balanced receiving profile"
+      ],
+      "rank": 14
+    },
+    {
+      "teamId": "26",
+      "team": "Seattle Seahawks",
+      "abbreviation": "SEA",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 48.4,
+      "tier": "Below Average",
+      "stars": 2,
+      "metrics": {
+        "receivingYardsPerGame": 223.1,
+        "yardsPerReception": 11.9,
+        "receivingTouchdownsPerGame": 1.58,
+        "receptionsPerGame": 18.75,
+        "efficiencyBalance": 18.84
+      },
+      "breakdown": {
+        "yardsPerGame": 10.94,
+        "yardsPerReception": 17.97,
+        "touchdownsPerGame": 10.43,
+        "receptionsPerGame": 3.75,
+        "efficiencyBalance": 5.29
       },
       "reasons": [
         "Balanced receiving profile"

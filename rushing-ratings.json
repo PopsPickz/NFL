@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:34:31.432Z",
+  "updatedAt": "2026-12-08T08:01:27.005Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -313,6 +313,35 @@
       "rank": 10
     },
     {
+      "teamId": "26",
+      "team": "Seattle Seahawks",
+      "abbreviation": "SEA",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+      "season": 2026,
+      "gamesPlayed": 12,
+      "rating": 55.7,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "rushingYardsPerGame": 122.2,
+        "yardsPerCarry": 4.1,
+        "rushingTouchdownsPerGame": 1,
+        "rushingFirstDownsPerGame": 6.42,
+        "rushingAttemptsPerGame": 29.92
+      },
+      "breakdown": {
+        "yardsPerGame": 18.79,
+        "yardsPerCarry": 14.47,
+        "touchdownsPerGame": 8.42,
+        "firstDownsPerGame": 6.31,
+        "rushingVolume": 7.69
+      },
+      "reasons": [
+        "High rushing volume"
+      ],
+      "rank": 11
+    },
+    {
       "teamId": "17",
       "team": "New England Patriots",
       "abbreviation": "NE",
@@ -339,7 +368,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "teamId": "29",
@@ -368,7 +397,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "teamId": "30",
@@ -397,7 +426,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "teamId": "28",
@@ -426,7 +455,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "teamId": "24",
@@ -455,7 +484,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "teamId": "19",
@@ -480,35 +509,6 @@
         "touchdownsPerGame": 8.42,
         "firstDownsPerGame": 7.17,
         "rushingVolume": 5.69
-      },
-      "reasons": [
-        "Balanced rushing profile"
-      ],
-      "rank": 16
-    },
-    {
-      "teamId": "26",
-      "team": "Seattle Seahawks",
-      "abbreviation": "SEA",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-      "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 46,
-      "tier": "Below Average",
-      "stars": 2,
-      "metrics": {
-        "rushingYardsPerGame": 114.4,
-        "yardsPerCarry": 4,
-        "rushingTouchdownsPerGame": 0.73,
-        "rushingFirstDownsPerGame": 5.91,
-        "rushingAttemptsPerGame": 28.91
-      },
-      "breakdown": {
-        "yardsPerGame": 16.09,
-        "yardsPerCarry": 13.16,
-        "touchdownsPerGame": 4.97,
-        "firstDownsPerGame": 4.98,
-        "rushingVolume": 6.76
       },
       "reasons": [
         "Balanced rushing profile"

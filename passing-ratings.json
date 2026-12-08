@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:34:31.381Z",
+  "updatedAt": "2026-12-08T08:01:26.965Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -428,25 +428,25 @@
       "abbreviation": "SEA",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
       "season": 2026,
-      "gamesPlayed": 11,
-      "rating": 52.1,
+      "gamesPlayed": 12,
+      "rating": 50.4,
       "tier": "Average",
       "stars": 3,
       "metrics": {
-        "passingYardsPerGame": 211.8,
-        "quarterbackRating": 92.9,
-        "completionPercentage": 64.6,
-        "passingTouchdownsPerGame": 1.73,
-        "yardsPerAttempt": 7.6,
-        "sacksAllowedPerGame": 2.55
+        "passingYardsPerGame": 204.8,
+        "quarterbackRating": 93.3,
+        "completionPercentage": 64.8,
+        "passingTouchdownsPerGame": 1.58,
+        "yardsPerAttempt": 7.7,
+        "sacksAllowedPerGame": 2.5
       },
       "breakdown": {
-        "yardsPerGame": 10.38,
-        "quarterbackRating": 13.5,
-        "completionPercentage": 7.92,
-        "touchdownsPerGame": 8.95,
-        "yardsPerAttempt": 6.13,
-        "protection": 5.18
+        "yardsPerGame": 8.96,
+        "quarterbackRating": 13.69,
+        "completionPercentage": 8.13,
+        "touchdownsPerGame": 7.82,
+        "yardsPerAttempt": 6.45,
+        "protection": 5.39
       },
       "reasons": [
         "Balanced passing profile"
