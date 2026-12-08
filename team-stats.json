@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:01:45.355Z",
+  "updatedAt": "2026-12-08T00:14:15.506Z",
   "scheduleSeason": 2026,
   "statsSeason": 2026,
   "teamCount": 28,
@@ -120,40 +120,40 @@
       "abbreviation": "DET",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 323,
-        "pointsPerGame": 29.4,
+        "points": 343,
+        "pointsPerGame": 28.6,
         "totalYards": 0,
-        "yardsPerGame": 419.545,
+        "yardsPerGame": 413.583,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
         "turnovers": 8
       },
       "passing": {
-        "yards": 2899,
-        "yardsPerGame": 263.5,
-        "yardsPerAttempt": 8.2,
-        "completionPercentage": 68.1,
-        "touchdowns": 21,
+        "yards": 3145,
+        "yardsPerGame": 262.1,
+        "yardsPerAttempt": 8.3,
+        "completionPercentage": 67.9,
+        "touchdowns": 22,
         "interceptions": 0,
-        "sacksAllowed": 40,
+        "sacksAllowed": 41,
         "quarterbackRating": 106.4
       },
       "rushing": {
-        "yards": 1568,
-        "yardsPerGame": 142.5,
-        "yardsPerCarry": 4.8,
-        "touchdowns": 17,
-        "attempts": 324,
-        "firstDowns": 99
+        "yards": 1658,
+        "yardsPerGame": 138.2,
+        "yardsPerCarry": 4.6,
+        "touchdowns": 18,
+        "attempts": 357,
+        "firstDowns": 107
       },
       "receiving": {
-        "yards": 3047,
-        "yardsPerGame": 277,
-        "receptions": 252,
-        "touchdowns": 21,
-        "yardsPerReception": 12.1
+        "yards": 3305,
+        "yardsPerGame": 275.4,
+        "receptions": 271,
+        "touchdowns": 22,
+        "yardsPerReception": 12.2
       },
       "defense": {
         "pointsAllowed": 0,
@@ -162,9 +162,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 40,
-        "interceptions": 7,
-        "takeaways": 10,
+        "sacks": 41,
+        "interceptions": 9,
+        "takeaways": 12,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -175,39 +175,39 @@
       "abbreviation": "ATL",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 215,
-        "pointsPerGame": 19.5,
+        "points": 227,
+        "pointsPerGame": 18.9,
         "totalYards": 0,
-        "yardsPerGame": 341.727,
+        "yardsPerGame": 336.75,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 23
+        "turnovers": 25
       },
       "passing": {
-        "yards": 2094,
-        "yardsPerGame": 190.4,
-        "yardsPerAttempt": 7,
-        "completionPercentage": 60.3,
-        "touchdowns": 11,
+        "yards": 2347,
+        "yardsPerGame": 195.6,
+        "yardsPerAttempt": 6.9,
+        "completionPercentage": 59.8,
+        "touchdowns": 12,
         "interceptions": 0,
-        "sacksAllowed": 22,
-        "quarterbackRating": 72
+        "sacksAllowed": 24,
+        "quarterbackRating": 70.9
       },
       "rushing": {
-        "yards": 1532,
-        "yardsPerGame": 139.3,
-        "yardsPerCarry": 4.8,
+        "yards": 1561,
+        "yardsPerGame": 130.1,
+        "yardsPerCarry": 4.6,
         "touchdowns": 12,
-        "attempts": 316,
-        "firstDowns": 90
+        "attempts": 336,
+        "firstDowns": 93
       },
       "receiving": {
-        "yards": 2227,
-        "yardsPerGame": 202.5,
-        "receptions": 193,
-        "touchdowns": 11,
+        "yards": 2480,
+        "yardsPerGame": 206.7,
+        "receptions": 216,
+        "touchdowns": 12,
         "yardsPerReception": 11.5
       },
       "defense": {
@@ -217,7 +217,7 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 22,
+        "sacks": 24,
         "interceptions": 4,
         "takeaways": 10,
         "thirdDownPercentageAllowed": 0,
@@ -230,40 +230,40 @@
       "abbreviation": "JAX",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 324,
-        "pointsPerGame": 29.5,
+        "points": 333,
+        "pointsPerGame": 27.8,
         "totalYards": 0,
-        "yardsPerGame": 370.909,
+        "yardsPerGame": 361.917,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 9
+        "turnovers": 13
       },
       "passing": {
-        "yards": 2699,
-        "yardsPerGame": 245.4,
-        "yardsPerAttempt": 8.4,
-        "completionPercentage": 65.3,
+        "yards": 2830,
+        "yardsPerGame": 235.8,
+        "yardsPerAttempt": 7.9,
+        "completionPercentage": 63.5,
         "touchdowns": 22,
         "interceptions": 0,
-        "sacksAllowed": 21,
-        "quarterbackRating": 104.4
+        "sacksAllowed": 22,
+        "quarterbackRating": 96.4
       },
       "rushing": {
-        "yards": 1229,
-        "yardsPerGame": 111.7,
+        "yards": 1343,
+        "yardsPerGame": 111.9,
         "yardsPerCarry": 4,
-        "touchdowns": 13,
-        "attempts": 308,
-        "firstDowns": 72
+        "touchdowns": 14,
+        "attempts": 332,
+        "firstDowns": 78
       },
       "receiving": {
-        "yards": 2851,
-        "yardsPerGame": 259.2,
-        "receptions": 222,
+        "yards": 3000,
+        "yardsPerGame": 250,
+        "receptions": 240,
         "touchdowns": 22,
-        "yardsPerReception": 12.8
+        "yardsPerReception": 12.5
       },
       "defense": {
         "pointsAllowed": 0,
@@ -272,7 +272,7 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 21,
+        "sacks": 22,
         "interceptions": 12,
         "takeaways": 17,
         "thirdDownPercentageAllowed": 0,
@@ -285,40 +285,40 @@
       "abbreviation": "CHI",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 301,
-        "pointsPerGame": 27.4,
+        "points": 328,
+        "pointsPerGame": 27.3,
         "totalYards": 0,
-        "yardsPerGame": 400.545,
+        "yardsPerGame": 394,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
         "turnovers": 20
       },
       "passing": {
-        "yards": 2646,
-        "yardsPerGame": 240.5,
-        "yardsPerAttempt": 7.5,
-        "completionPercentage": 67.5,
-        "touchdowns": 14,
+        "yards": 2874,
+        "yardsPerGame": 239.5,
+        "yardsPerAttempt": 7.4,
+        "completionPercentage": 66.1,
+        "touchdowns": 17,
         "interceptions": 0,
-        "sacksAllowed": 33,
-        "quarterbackRating": 90.9
+        "sacksAllowed": 35,
+        "quarterbackRating": 91.8
       },
       "rushing": {
-        "yards": 1570,
-        "yardsPerGame": 142.7,
-        "yardsPerCarry": 4.4,
+        "yards": 1658,
+        "yardsPerGame": 138.2,
+        "yardsPerCarry": 4.3,
         "touchdowns": 20,
-        "attempts": 360,
-        "firstDowns": 80
+        "attempts": 387,
+        "firstDowns": 83
       },
       "receiving": {
-        "yards": 2836,
-        "yardsPerGame": 257.8,
-        "receptions": 256,
-        "touchdowns": 14,
-        "yardsPerReception": 11.1
+        "yards": 3070,
+        "yardsPerGame": 255.8,
+        "receptions": 273,
+        "touchdowns": 17,
+        "yardsPerReception": 11.2
       },
       "defense": {
         "pointsAllowed": 0,
@@ -327,9 +327,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 33,
-        "interceptions": 9,
-        "takeaways": 16,
+        "sacks": 35,
+        "interceptions": 12,
+        "takeaways": 20,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -340,40 +340,40 @@
       "abbreviation": "CIN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 317,
-        "pointsPerGame": 28.8,
+        "points": 327,
+        "pointsPerGame": 27.3,
         "totalYards": 0,
-        "yardsPerGame": 377.818,
+        "yardsPerGame": 378.833,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 10
+        "turnovers": 12
       },
       "passing": {
-        "yards": 3106,
-        "yardsPerGame": 282.4,
-        "yardsPerAttempt": 8.1,
-        "completionPercentage": 73.4,
+        "yards": 3403,
+        "yardsPerGame": 283.6,
+        "yardsPerAttempt": 8,
+        "completionPercentage": 71.3,
         "touchdowns": 30,
         "interceptions": 0,
-        "sacksAllowed": 31,
-        "quarterbackRating": 115.9
+        "sacksAllowed": 33,
+        "quarterbackRating": 110.7
       },
       "rushing": {
-        "yards": 920,
-        "yardsPerGame": 83.6,
-        "yardsPerCarry": 3.8,
-        "touchdowns": 7,
-        "attempts": 245,
-        "firstDowns": 62
+        "yards": 981,
+        "yardsPerGame": 81.8,
+        "yardsPerCarry": 3.7,
+        "touchdowns": 8,
+        "attempts": 262,
+        "firstDowns": 66
       },
       "receiving": {
-        "yards": 3236,
-        "yardsPerGame": 294.2,
-        "receptions": 293,
+        "yards": 3565,
+        "yardsPerGame": 297.1,
+        "receptions": 318,
         "touchdowns": 30,
-        "yardsPerReception": 11
+        "yardsPerReception": 11.2
       },
       "defense": {
         "pointsAllowed": 0,
@@ -382,9 +382,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 31,
+        "sacks": 33,
         "interceptions": 6,
-        "takeaways": 13,
+        "takeaways": 14,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -395,40 +395,40 @@
       "abbreviation": "CLE",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 201,
-        "pointsPerGame": 18.3,
+        "points": 228,
+        "pointsPerGame": 19,
         "totalYards": 0,
-        "yardsPerGame": 339.909,
+        "yardsPerGame": 343.167,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 13
+        "turnovers": 14
       },
       "passing": {
-        "yards": 2422,
-        "yardsPerGame": 220.2,
-        "yardsPerAttempt": 7.4,
-        "completionPercentage": 64.8,
-        "touchdowns": 10,
+        "yards": 2619,
+        "yardsPerGame": 218.3,
+        "yardsPerAttempt": 7.6,
+        "completionPercentage": 64.9,
+        "touchdowns": 12,
         "interceptions": 0,
-        "sacksAllowed": 33,
-        "quarterbackRating": 91.7
+        "sacksAllowed": 38,
+        "quarterbackRating": 93.9
       },
       "rushing": {
-        "yards": 1052,
-        "yardsPerGame": 95.6,
-        "yardsPerCarry": 3.8,
-        "touchdowns": 9,
-        "attempts": 277,
-        "firstDowns": 54
+        "yards": 1222,
+        "yardsPerGame": 101.8,
+        "yardsPerCarry": 4,
+        "touchdowns": 10,
+        "attempts": 308,
+        "firstDowns": 62
       },
       "receiving": {
-        "yards": 2687,
-        "yardsPerGame": 244.3,
-        "receptions": 234,
-        "touchdowns": 10,
-        "yardsPerReception": 11.5
+        "yards": 2896,
+        "yardsPerGame": 241.3,
+        "receptions": 248,
+        "touchdowns": 12,
+        "yardsPerReception": 11.7
       },
       "defense": {
         "pointsAllowed": 0,
@@ -437,9 +437,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 33,
-        "interceptions": 7,
-        "takeaways": 13,
+        "sacks": 38,
+        "interceptions": 8,
+        "takeaways": 15,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -450,40 +450,40 @@
       "abbreviation": "WSH",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 245,
-        "pointsPerGame": 22.3,
+        "points": 265,
+        "pointsPerGame": 22.1,
         "totalYards": 0,
-        "yardsPerGame": 341.364,
+        "yardsPerGame": 342.333,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 8
+        "turnovers": 9
       },
       "passing": {
-        "yards": 2324,
-        "yardsPerGame": 211.3,
-        "yardsPerAttempt": 6.8,
-        "completionPercentage": 63.5,
+        "yards": 2544,
+        "yardsPerGame": 212,
+        "yardsPerAttempt": 6.9,
+        "completionPercentage": 62.5,
         "touchdowns": 15,
         "interceptions": 0,
-        "sacksAllowed": 22,
-        "quarterbackRating": 92.4
+        "sacksAllowed": 23,
+        "quarterbackRating": 91.5
       },
       "rushing": {
-        "yards": 1281,
-        "yardsPerGame": 116.5,
+        "yards": 1394,
+        "yardsPerGame": 116.2,
         "yardsPerCarry": 4.3,
-        "touchdowns": 8,
-        "attempts": 299,
-        "firstDowns": 68
+        "touchdowns": 10,
+        "attempts": 321,
+        "firstDowns": 74
       },
       "receiving": {
-        "yards": 2474,
-        "yardsPerGame": 224.9,
-        "receptions": 231,
+        "yards": 2714,
+        "yardsPerGame": 226.2,
+        "receptions": 245,
         "touchdowns": 15,
-        "yardsPerReception": 10.7
+        "yardsPerReception": 11.1
       },
       "defense": {
         "pointsAllowed": 0,
@@ -492,7 +492,7 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 22,
+        "sacks": 23,
         "interceptions": 10,
         "takeaways": 20,
         "thirdDownPercentageAllowed": 0,
@@ -505,40 +505,40 @@
       "abbreviation": "TEN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 217,
-        "pointsPerGame": 19.7,
+        "points": 244,
+        "pointsPerGame": 20.3,
         "totalYards": 0,
-        "yardsPerGame": 305.909,
+        "yardsPerGame": 313.833,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
         "turnovers": 14
       },
       "passing": {
-        "yards": 2067,
-        "yardsPerGame": 187.9,
-        "yardsPerAttempt": 6.3,
-        "completionPercentage": 65.4,
-        "touchdowns": 11,
+        "yards": 2342,
+        "yardsPerGame": 195.2,
+        "yardsPerAttempt": 6.6,
+        "completionPercentage": 66.1,
+        "touchdowns": 13,
         "interceptions": 0,
-        "sacksAllowed": 22,
-        "quarterbackRating": 86.1
+        "sacksAllowed": 25,
+        "quarterbackRating": 89.6
       },
       "rushing": {
-        "yards": 1150,
-        "yardsPerGame": 104.5,
-        "yardsPerCarry": 4.4,
-        "touchdowns": 10,
-        "attempts": 263,
-        "firstDowns": 70
+        "yards": 1266,
+        "yardsPerGame": 105.5,
+        "yardsPerCarry": 4.1,
+        "touchdowns": 11,
+        "attempts": 307,
+        "firstDowns": 77
       },
       "receiving": {
-        "yards": 2215,
-        "yardsPerGame": 201.4,
-        "receptions": 231,
-        "touchdowns": 11,
-        "yardsPerReception": 9.6
+        "yards": 2500,
+        "yardsPerGame": 208.3,
+        "receptions": 250,
+        "touchdowns": 13,
+        "yardsPerReception": 10
       },
       "defense": {
         "pointsAllowed": 0,
@@ -547,9 +547,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 22,
+        "sacks": 25,
         "interceptions": 9,
-        "takeaways": 12,
+        "takeaways": 13,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -560,40 +560,40 @@
       "abbreviation": "GB",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 239,
-        "pointsPerGame": 21.7,
+        "points": 272,
+        "pointsPerGame": 22.7,
         "totalYards": 0,
-        "yardsPerGame": 342.182,
+        "yardsPerGame": 349.833,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 18
+        "turnovers": 19
       },
       "passing": {
-        "yards": 2870,
-        "yardsPerGame": 260.9,
-        "yardsPerAttempt": 7.6,
-        "completionPercentage": 62.7,
-        "touchdowns": 21,
+        "yards": 3195,
+        "yardsPerGame": 266.3,
+        "yardsPerAttempt": 7.9,
+        "completionPercentage": 62.6,
+        "touchdowns": 24,
         "interceptions": 0,
-        "sacksAllowed": 30,
-        "quarterbackRating": 94.2
+        "sacksAllowed": 34,
+        "quarterbackRating": 95.9
       },
       "rushing": {
-        "yards": 725,
-        "yardsPerGame": 65.9,
+        "yards": 815,
+        "yardsPerGame": 67.9,
         "yardsPerCarry": 3.1,
         "touchdowns": 6,
-        "attempts": 233,
-        "firstDowns": 45
+        "attempts": 259,
+        "firstDowns": 48
       },
       "receiving": {
-        "yards": 3039,
-        "yardsPerGame": 276.3,
-        "receptions": 250,
-        "touchdowns": 21,
-        "yardsPerReception": 12.2
+        "yards": 3383,
+        "yardsPerGame": 281.9,
+        "receptions": 269,
+        "touchdowns": 24,
+        "yardsPerReception": 12.6
       },
       "defense": {
         "pointsAllowed": 0,
@@ -602,9 +602,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 30,
-        "interceptions": 15,
-        "takeaways": 21,
+        "sacks": 34,
+        "interceptions": 16,
+        "takeaways": 24,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -615,39 +615,39 @@
       "abbreviation": "NO",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 224,
-        "pointsPerGame": 20.4,
+        "points": 244,
+        "pointsPerGame": 20.3,
         "totalYards": 0,
-        "yardsPerGame": 331.909,
+        "yardsPerGame": 334.25,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 20
+        "turnovers": 23
       },
       "passing": {
-        "yards": 2430,
-        "yardsPerGame": 220.9,
-        "yardsPerAttempt": 6.2,
-        "completionPercentage": 64.5,
-        "touchdowns": 17,
+        "yards": 2525,
+        "yardsPerGame": 210.4,
+        "yardsPerAttempt": 6.1,
+        "completionPercentage": 63.7,
+        "touchdowns": 19,
         "interceptions": 0,
-        "sacksAllowed": 30,
-        "quarterbackRating": 86.1
+        "sacksAllowed": 32,
+        "quarterbackRating": 85.5
       },
       "rushing": {
-        "yards": 1018,
-        "yardsPerGame": 92.5,
-        "yardsPerCarry": 3.7,
+        "yards": 1264,
+        "yardsPerGame": 105.3,
+        "yardsPerCarry": 4,
         "touchdowns": 8,
-        "attempts": 274,
-        "firstDowns": 61
+        "attempts": 315,
+        "firstDowns": 75
       },
       "receiving": {
-        "yards": 2633,
-        "yardsPerGame": 239.4,
-        "receptions": 274,
-        "touchdowns": 17,
+        "yards": 2747,
+        "yardsPerGame": 228.9,
+        "receptions": 286,
+        "touchdowns": 19,
         "yardsPerReception": 9.6
       },
       "defense": {
@@ -657,9 +657,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 30,
-        "interceptions": 5,
-        "takeaways": 11,
+        "sacks": 32,
+        "interceptions": 6,
+        "takeaways": 12,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -670,40 +670,40 @@
       "abbreviation": "SF",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 336,
-        "pointsPerGame": 30.5,
+        "points": 369,
+        "pointsPerGame": 30.8,
         "totalYards": 0,
-        "yardsPerGame": 394.636,
+        "yardsPerGame": 399,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 12
+        "turnovers": 13
       },
       "passing": {
-        "yards": 2772,
-        "yardsPerGame": 252,
+        "yards": 3069,
+        "yardsPerGame": 255.8,
         "yardsPerAttempt": 8.8,
-        "completionPercentage": 69,
-        "touchdowns": 25,
+        "completionPercentage": 69.4,
+        "touchdowns": 29,
         "interceptions": 0,
-        "sacksAllowed": 26,
-        "quarterbackRating": 114
+        "sacksAllowed": 27,
+        "quarterbackRating": 116.5
       },
       "rushing": {
-        "yards": 1487,
-        "yardsPerGame": 135.2,
-        "yardsPerCarry": 4.7,
+        "yards": 1626,
+        "yardsPerGame": 135.5,
+        "yardsPerCarry": 4.8,
         "touchdowns": 16,
-        "attempts": 315,
-        "firstDowns": 90
+        "attempts": 342,
+        "firstDowns": 96
       },
       "receiving": {
-        "yards": 2854,
-        "yardsPerGame": 259.5,
-        "receptions": 225,
-        "touchdowns": 25,
-        "yardsPerReception": 12.7
+        "yards": 3162,
+        "yardsPerGame": 263.5,
+        "receptions": 250,
+        "touchdowns": 29,
+        "yardsPerReception": 12.6
       },
       "defense": {
         "pointsAllowed": 0,
@@ -712,9 +712,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 26,
-        "interceptions": 10,
-        "takeaways": 18,
+        "sacks": 27,
+        "interceptions": 12,
+        "takeaways": 20,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -725,40 +725,40 @@
       "abbreviation": "NYG",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 260,
+        "points": 283,
         "pointsPerGame": 23.6,
         "totalYards": 0,
-        "yardsPerGame": 350.909,
+        "yardsPerGame": 346.583,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 16
+        "turnovers": 18
       },
       "passing": {
-        "yards": 2457,
-        "yardsPerGame": 223.4,
+        "yards": 2683,
+        "yardsPerGame": 223.6,
         "yardsPerAttempt": 7.2,
-        "completionPercentage": 60,
-        "touchdowns": 15,
+        "completionPercentage": 59.6,
+        "touchdowns": 17,
         "interceptions": 0,
-        "sacksAllowed": 20,
-        "quarterbackRating": 86.7
+        "sacksAllowed": 23,
+        "quarterbackRating": 85.5
       },
       "rushing": {
-        "yards": 1226,
-        "yardsPerGame": 111.5,
+        "yards": 1287,
+        "yardsPerGame": 107.3,
         "yardsPerCarry": 3.9,
-        "touchdowns": 11,
-        "attempts": 312,
-        "firstDowns": 75
+        "touchdowns": 12,
+        "attempts": 333,
+        "firstDowns": 81
       },
       "receiving": {
-        "yards": 2634,
-        "yardsPerGame": 239.5,
-        "receptions": 219,
-        "touchdowns": 15,
-        "yardsPerReception": 12
+        "yards": 2872,
+        "yardsPerGame": 239.3,
+        "receptions": 238,
+        "touchdowns": 17,
+        "yardsPerReception": 12.1
       },
       "defense": {
         "pointsAllowed": 0,
@@ -767,9 +767,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 20,
+        "sacks": 23,
         "interceptions": 11,
-        "takeaways": 15,
+        "takeaways": 16,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -780,38 +780,38 @@
       "abbreviation": "LAC",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 178,
-        "pointsPerGame": 16.2,
+        "points": 190,
+        "pointsPerGame": 15.8,
         "totalYards": 0,
-        "yardsPerGame": 311.818,
+        "yardsPerGame": 307.083,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 22
+        "turnovers": 24
       },
       "passing": {
-        "yards": 1818,
-        "yardsPerGame": 165.3,
+        "yards": 1997,
+        "yardsPerGame": 166.4,
         "yardsPerAttempt": 6.5,
-        "completionPercentage": 59.5,
+        "completionPercentage": 59.6,
         "touchdowns": 9,
         "interceptions": 0,
         "sacksAllowed": 18,
-        "quarterbackRating": 72.4
+        "quarterbackRating": 70.7
       },
       "rushing": {
-        "yards": 1375,
-        "yardsPerGame": 125,
-        "yardsPerCarry": 4.3,
+        "yards": 1441,
+        "yardsPerGame": 120.1,
+        "yardsPerCarry": 4.2,
         "touchdowns": 8,
-        "attempts": 321,
-        "firstDowns": 63
+        "attempts": 343,
+        "firstDowns": 67
       },
       "receiving": {
-        "yards": 2055,
-        "yardsPerGame": 186.8,
-        "receptions": 188,
+        "yards": 2244,
+        "yardsPerGame": 187,
+        "receptions": 205,
         "touchdowns": 9,
         "yardsPerReception": 10.9
       },
@@ -823,8 +823,8 @@
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
         "sacks": 18,
-        "interceptions": 9,
-        "takeaways": 15,
+        "interceptions": 10,
+        "takeaways": 17,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -835,40 +835,40 @@
       "abbreviation": "TB",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 243,
-        "pointsPerGame": 22.1,
+        "points": 263,
+        "pointsPerGame": 21.9,
         "totalYards": 0,
-        "yardsPerGame": 335.636,
+        "yardsPerGame": 335.167,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 16
+        "turnovers": 18
       },
       "passing": {
-        "yards": 1706,
-        "yardsPerGame": 155.1,
-        "yardsPerAttempt": 6.1,
-        "completionPercentage": 61.8,
-        "touchdowns": 9,
+        "yards": 1940,
+        "yardsPerGame": 161.7,
+        "yardsPerAttempt": 6.2,
+        "completionPercentage": 62.2,
+        "touchdowns": 10,
         "interceptions": 0,
-        "sacksAllowed": 20,
-        "quarterbackRating": 73.8
+        "sacksAllowed": 22,
+        "quarterbackRating": 75.2
       },
       "rushing": {
-        "yards": 1759,
-        "yardsPerGame": 159.9,
-        "yardsPerCarry": 5.2,
-        "touchdowns": 14,
-        "attempts": 339,
-        "firstDowns": 96
+        "yards": 1855,
+        "yardsPerGame": 154.6,
+        "yardsPerCarry": 4.9,
+        "touchdowns": 15,
+        "attempts": 378,
+        "firstDowns": 102
       },
       "receiving": {
-        "yards": 1933,
-        "yardsPerGame": 175.7,
-        "receptions": 197,
-        "touchdowns": 9,
-        "yardsPerReception": 9.8
+        "yards": 2167,
+        "yardsPerGame": 180.6,
+        "receptions": 216,
+        "touchdowns": 10,
+        "yardsPerReception": 10
       },
       "defense": {
         "pointsAllowed": 0,
@@ -877,9 +877,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 20,
-        "interceptions": 16,
-        "takeaways": 22,
+        "sacks": 22,
+        "interceptions": 18,
+        "takeaways": 24,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -890,39 +890,39 @@
       "abbreviation": "MIA",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 169,
-        "pointsPerGame": 15.4,
+        "points": 179,
+        "pointsPerGame": 14.9,
         "totalYards": 0,
-        "yardsPerGame": 290.818,
+        "yardsPerGame": 284.417,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
         "turnovers": 14
       },
       "passing": {
-        "yards": 1804,
-        "yardsPerGame": 164,
+        "yards": 1929,
+        "yardsPerGame": 160.8,
         "yardsPerAttempt": 6.4,
-        "completionPercentage": 56.8,
-        "touchdowns": 8,
+        "completionPercentage": 57.1,
+        "touchdowns": 9,
         "interceptions": 0,
-        "sacksAllowed": 18,
-        "quarterbackRating": 72.5
+        "sacksAllowed": 19,
+        "quarterbackRating": 74
       },
       "rushing": {
-        "yards": 1194,
-        "yardsPerGame": 108.5,
+        "yards": 1246,
+        "yardsPerGame": 103.8,
         "yardsPerCarry": 4.2,
         "touchdowns": 8,
-        "attempts": 282,
-        "firstDowns": 63
+        "attempts": 300,
+        "firstDowns": 66
       },
       "receiving": {
-        "yards": 2005,
-        "yardsPerGame": 182.3,
-        "receptions": 179,
-        "touchdowns": 8,
+        "yards": 2167,
+        "yardsPerGame": 180.6,
+        "receptions": 194,
+        "touchdowns": 9,
         "yardsPerReception": 11.2
       },
       "defense": {
@@ -932,7 +932,7 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 18,
+        "sacks": 19,
         "interceptions": 9,
         "takeaways": 12,
         "thirdDownPercentageAllowed": 0,
@@ -945,40 +945,40 @@
       "abbreviation": "DEN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 241,
-        "pointsPerGame": 21.9,
+        "points": 282,
+        "pointsPerGame": 23.5,
         "totalYards": 0,
-        "yardsPerGame": 286.636,
+        "yardsPerGame": 296.5,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
         "turnovers": 11
       },
       "passing": {
-        "yards": 2023,
-        "yardsPerGame": 183.9,
-        "yardsPerAttempt": 5.9,
-        "completionPercentage": 59.4,
-        "touchdowns": 12,
+        "yards": 2287,
+        "yardsPerGame": 190.6,
+        "yardsPerAttempt": 6.1,
+        "completionPercentage": 61.1,
+        "touchdowns": 15,
         "interceptions": 0,
-        "sacksAllowed": 32,
-        "quarterbackRating": 79
+        "sacksAllowed": 36,
+        "quarterbackRating": 83.9
       },
       "rushing": {
-        "yards": 1029,
-        "yardsPerGame": 93.5,
+        "yards": 1162,
+        "yardsPerGame": 96.8,
         "yardsPerCarry": 3.6,
-        "touchdowns": 12,
-        "attempts": 283,
-        "firstDowns": 68
+        "touchdowns": 14,
+        "attempts": 323,
+        "firstDowns": 79
       },
       "receiving": {
-        "yards": 2124,
-        "yardsPerGame": 193.1,
-        "receptions": 215,
-        "touchdowns": 12,
-        "yardsPerReception": 9.9
+        "yards": 2396,
+        "yardsPerGame": 199.7,
+        "receptions": 239,
+        "touchdowns": 15,
+        "yardsPerReception": 10
       },
       "defense": {
         "pointsAllowed": 0,
@@ -987,7 +987,7 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 32,
+        "sacks": 36,
         "interceptions": 9,
         "takeaways": 14,
         "thirdDownPercentageAllowed": 0,
@@ -1000,39 +1000,39 @@
       "abbreviation": "PHI",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 206,
-        "pointsPerGame": 18.7,
+        "points": 244,
+        "pointsPerGame": 20.3,
         "totalYards": 0,
-        "yardsPerGame": 288,
+        "yardsPerGame": 287.5,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 11
+        "turnovers": 14
       },
       "passing": {
-        "yards": 1969,
-        "yardsPerGame": 179,
+        "yards": 2109,
+        "yardsPerGame": 175.8,
         "yardsPerAttempt": 6.2,
-        "completionPercentage": 59.4,
-        "touchdowns": 13,
+        "completionPercentage": 59,
+        "touchdowns": 15,
         "interceptions": 0,
-        "sacksAllowed": 24,
-        "quarterbackRating": 81.6
+        "sacksAllowed": 28,
+        "quarterbackRating": 80.3
       },
       "rushing": {
-        "yards": 956,
-        "yardsPerGame": 86.9,
-        "yardsPerCarry": 3.7,
-        "touchdowns": 10,
-        "attempts": 257,
-        "firstDowns": 48
+        "yards": 1083,
+        "yardsPerGame": 90.3,
+        "yardsPerCarry": 3.9,
+        "touchdowns": 12,
+        "attempts": 281,
+        "firstDowns": 56
       },
       "receiving": {
-        "yards": 2212,
-        "yardsPerGame": 201.1,
-        "receptions": 211,
-        "touchdowns": 13,
+        "yards": 2367,
+        "yardsPerGame": 197.3,
+        "receptions": 226,
+        "touchdowns": 15,
         "yardsPerReception": 10.5
       },
       "defense": {
@@ -1042,9 +1042,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 24,
-        "interceptions": 4,
-        "takeaways": 6,
+        "sacks": 28,
+        "interceptions": 5,
+        "takeaways": 9,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -1055,40 +1055,40 @@
       "abbreviation": "ARI",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
       "season": 2026,
-      "gamesPlayed": 12,
+      "gamesPlayed": 13,
       "offense": {
-        "points": 208,
-        "pointsPerGame": 17.3,
+        "points": 247,
+        "pointsPerGame": 19,
         "totalYards": 0,
-        "yardsPerGame": 307.583,
+        "yardsPerGame": 321.538,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 16
+        "turnovers": 19
       },
       "passing": {
-        "yards": 2321,
-        "yardsPerGame": 193.4,
-        "yardsPerAttempt": 5.8,
-        "completionPercentage": 63.4,
-        "touchdowns": 16,
+        "yards": 2603,
+        "yardsPerGame": 200.2,
+        "yardsPerAttempt": 6.1,
+        "completionPercentage": 64.1,
+        "touchdowns": 19,
         "interceptions": 0,
-        "sacksAllowed": 23,
-        "quarterbackRating": 78.8
+        "sacksAllowed": 24,
+        "quarterbackRating": 82.2
       },
       "rushing": {
-        "yards": 1184,
-        "yardsPerGame": 98.7,
+        "yards": 1358,
+        "yardsPerGame": 104.5,
         "yardsPerCarry": 4.1,
-        "touchdowns": 4,
-        "attempts": 292,
-        "firstDowns": 66
+        "touchdowns": 5,
+        "attempts": 331,
+        "firstDowns": 78
       },
       "receiving": {
-        "yards": 2507,
-        "yardsPerGame": 208.9,
-        "receptions": 276,
-        "touchdowns": 16,
-        "yardsPerReception": 9.1
+        "yards": 2822,
+        "yardsPerGame": 217.1,
+        "receptions": 294,
+        "touchdowns": 19,
+        "yardsPerReception": 9.6
       },
       "defense": {
         "pointsAllowed": 0,
@@ -1097,9 +1097,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 23,
-        "interceptions": 5,
-        "takeaways": 10,
+        "sacks": 24,
+        "interceptions": 7,
+        "takeaways": 13,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -1110,40 +1110,40 @@
       "abbreviation": "CAR",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 292,
-        "pointsPerGame": 26.5,
+        "points": 309,
+        "pointsPerGame": 25.8,
         "totalYards": 0,
-        "yardsPerGame": 386.455,
+        "yardsPerGame": 380.083,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
         "turnovers": 14
       },
       "passing": {
-        "yards": 2805,
-        "yardsPerGame": 255,
-        "yardsPerAttempt": 7.5,
-        "completionPercentage": 62.2,
-        "touchdowns": 20,
+        "yards": 3035,
+        "yardsPerGame": 252.9,
+        "yardsPerAttempt": 7.4,
+        "completionPercentage": 62,
+        "touchdowns": 22,
         "interceptions": 0,
-        "sacksAllowed": 23,
-        "quarterbackRating": 94.4
+        "sacksAllowed": 25,
+        "quarterbackRating": 94.7
       },
       "rushing": {
-        "yards": 1249,
-        "yardsPerGame": 113.5,
+        "yards": 1304,
+        "yardsPerGame": 108.7,
         "yardsPerCarry": 4.4,
         "touchdowns": 14,
-        "attempts": 283,
-        "firstDowns": 74
+        "attempts": 296,
+        "firstDowns": 78
       },
       "receiving": {
-        "yards": 3002,
-        "yardsPerGame": 272.9,
-        "receptions": 250,
-        "touchdowns": 20,
-        "yardsPerReception": 12
+        "yards": 3257,
+        "yardsPerGame": 271.4,
+        "receptions": 273,
+        "touchdowns": 22,
+        "yardsPerReception": 11.9
       },
       "defense": {
         "pointsAllowed": 0,
@@ -1152,9 +1152,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 23,
-        "interceptions": 9,
-        "takeaways": 18,
+        "sacks": 25,
+        "interceptions": 10,
+        "takeaways": 19,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -1165,40 +1165,40 @@
       "abbreviation": "MIN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 214,
-        "pointsPerGame": 19.5,
+        "points": 244,
+        "pointsPerGame": 20.3,
         "totalYards": 0,
-        "yardsPerGame": 295.182,
+        "yardsPerGame": 313.833,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 12
+        "turnovers": 13
       },
       "passing": {
-        "yards": 1908,
-        "yardsPerGame": 173.5,
-        "yardsPerAttempt": 6.4,
-        "completionPercentage": 62.8,
-        "touchdowns": 11,
+        "yards": 2270,
+        "yardsPerGame": 189.2,
+        "yardsPerAttempt": 6.7,
+        "completionPercentage": 63.2,
+        "touchdowns": 13,
         "interceptions": 0,
-        "sacksAllowed": 41,
-        "quarterbackRating": 82
+        "sacksAllowed": 44,
+        "quarterbackRating": 84.2
       },
       "rushing": {
-        "yards": 1153,
-        "yardsPerGame": 104.8,
+        "yards": 1290,
+        "yardsPerGame": 107.5,
         "yardsPerCarry": 4,
-        "touchdowns": 7,
-        "attempts": 290,
-        "firstDowns": 59
+        "touchdowns": 8,
+        "attempts": 322,
+        "firstDowns": 69
       },
       "receiving": {
-        "yards": 2094,
-        "yardsPerGame": 190.4,
-        "receptions": 206,
-        "touchdowns": 11,
-        "yardsPerReception": 10.2
+        "yards": 2476,
+        "yardsPerGame": 206.3,
+        "receptions": 234,
+        "touchdowns": 13,
+        "yardsPerReception": 10.6
       },
       "defense": {
         "pointsAllowed": 0,
@@ -1207,7 +1207,7 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 41,
+        "sacks": 44,
         "interceptions": 13,
         "takeaways": 21,
         "thirdDownPercentageAllowed": 0,
@@ -1220,40 +1220,40 @@
       "abbreviation": "BUF",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 326,
-        "pointsPerGame": 29.6,
+        "points": 350,
+        "pointsPerGame": 29.2,
         "totalYards": 0,
-        "yardsPerGame": 388.455,
+        "yardsPerGame": 385.5,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 18
+        "turnovers": 19
       },
       "passing": {
-        "yards": 2480,
-        "yardsPerGame": 225.5,
-        "yardsPerAttempt": 8.1,
-        "completionPercentage": 63.3,
-        "touchdowns": 14,
+        "yards": 2697,
+        "yardsPerGame": 224.8,
+        "yardsPerAttempt": 8,
+        "completionPercentage": 62.8,
+        "touchdowns": 16,
         "interceptions": 0,
-        "sacksAllowed": 24,
-        "quarterbackRating": 89
+        "sacksAllowed": 30,
+        "quarterbackRating": 88.9
       },
       "rushing": {
-        "yards": 1635,
-        "yardsPerGame": 148.6,
-        "yardsPerCarry": 4.5,
-        "touchdowns": 22,
-        "attempts": 363,
-        "firstDowns": 108
+        "yards": 1771,
+        "yardsPerGame": 147.6,
+        "yardsPerCarry": 4.6,
+        "touchdowns": 23,
+        "attempts": 389,
+        "firstDowns": 117
       },
       "receiving": {
-        "yards": 2638,
-        "yardsPerGame": 239.8,
-        "receptions": 205,
-        "touchdowns": 14,
-        "yardsPerReception": 12.9
+        "yards": 2855,
+        "yardsPerGame": 237.9,
+        "receptions": 223,
+        "touchdowns": 16,
+        "yardsPerReception": 12.8
       },
       "defense": {
         "pointsAllowed": 0,
@@ -1262,7 +1262,7 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 24,
+        "sacks": 30,
         "interceptions": 8,
         "takeaways": 15,
         "thirdDownPercentageAllowed": 0,
@@ -1275,40 +1275,40 @@
       "abbreviation": "NE",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 256,
-        "pointsPerGame": 23.3,
+        "points": 282,
+        "pointsPerGame": 23.5,
         "totalYards": 0,
-        "yardsPerGame": 359.818,
+        "yardsPerGame": 363.5,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
         "turnovers": 21
       },
       "passing": {
-        "yards": 2510,
-        "yardsPerGame": 228.2,
-        "yardsPerAttempt": 8.1,
-        "completionPercentage": 65,
-        "touchdowns": 21,
+        "yards": 2732,
+        "yardsPerGame": 227.7,
+        "yardsPerAttempt": 8.2,
+        "completionPercentage": 65.7,
+        "touchdowns": 23,
         "interceptions": 0,
         "sacksAllowed": 29,
-        "quarterbackRating": 94.6
+        "quarterbackRating": 97.5
       },
       "rushing": {
-        "yards": 1292,
-        "yardsPerGame": 117.5,
+        "yards": 1431,
+        "yardsPerGame": 119.3,
         "yardsPerCarry": 4.2,
         "touchdowns": 10,
-        "attempts": 311,
-        "firstDowns": 80
+        "attempts": 340,
+        "firstDowns": 87
       },
       "receiving": {
-        "yards": 2666,
-        "yardsPerGame": 242.4,
-        "receptions": 215,
-        "touchdowns": 21,
-        "yardsPerReception": 12.4
+        "yards": 2931,
+        "yardsPerGame": 244.3,
+        "receptions": 234,
+        "touchdowns": 23,
+        "yardsPerReception": 12.5
       },
       "defense": {
         "pointsAllowed": 0,
@@ -1318,8 +1318,8 @@
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
         "sacks": 29,
-        "interceptions": 8,
-        "takeaways": 13,
+        "interceptions": 9,
+        "takeaways": 14,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -1330,40 +1330,40 @@
       "abbreviation": "HOU",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 285,
-        "pointsPerGame": 25.9,
+        "points": 295,
+        "pointsPerGame": 24.6,
         "totalYards": 0,
-        "yardsPerGame": 366.909,
+        "yardsPerGame": 361,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 6
+        "turnovers": 7
       },
       "passing": {
-        "yards": 2854,
-        "yardsPerGame": 259.5,
-        "yardsPerAttempt": 7.7,
-        "completionPercentage": 63.5,
-        "touchdowns": 24,
+        "yards": 3083,
+        "yardsPerGame": 256.9,
+        "yardsPerAttempt": 7.5,
+        "completionPercentage": 63.6,
+        "touchdowns": 25,
         "interceptions": 0,
         "sacksAllowed": 35,
-        "quarterbackRating": 103.2
+        "quarterbackRating": 101
       },
       "rushing": {
-        "yards": 1027,
-        "yardsPerGame": 93.4,
+        "yards": 1085,
+        "yardsPerGame": 90.4,
         "yardsPerCarry": 3.6,
         "touchdowns": 6,
-        "attempts": 282,
-        "firstDowns": 58
+        "attempts": 301,
+        "firstDowns": 63
       },
       "receiving": {
-        "yards": 3009,
-        "yardsPerGame": 273.5,
-        "receptions": 249,
-        "touchdowns": 24,
-        "yardsPerReception": 12.1
+        "yards": 3247,
+        "yardsPerGame": 270.6,
+        "receptions": 274,
+        "touchdowns": 25,
+        "yardsPerReception": 11.9
       },
       "defense": {
         "pointsAllowed": 0,
@@ -1373,8 +1373,8 @@
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
         "sacks": 35,
-        "interceptions": 6,
-        "takeaways": 10,
+        "interceptions": 7,
+        "takeaways": 11,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -1385,40 +1385,40 @@
       "abbreviation": "PIT",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
       "season": 2026,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "offense": {
-        "points": 241,
-        "pointsPerGame": 21.9,
+        "points": 254,
+        "pointsPerGame": 21.2,
         "totalYards": 0,
-        "yardsPerGame": 329.091,
+        "yardsPerGame": 330.833,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 9
+        "turnovers": 10
       },
       "passing": {
-        "yards": 2116,
-        "yardsPerGame": 192.4,
-        "yardsPerAttempt": 6.3,
-        "completionPercentage": 60.4,
-        "touchdowns": 17,
+        "yards": 2402,
+        "yardsPerGame": 200.2,
+        "yardsPerAttempt": 6.5,
+        "completionPercentage": 61,
+        "touchdowns": 18,
         "interceptions": 0,
-        "sacksAllowed": 33,
-        "quarterbackRating": 86.8
+        "sacksAllowed": 34,
+        "quarterbackRating": 87.6
       },
       "rushing": {
-        "yards": 1235,
-        "yardsPerGame": 112.3,
-        "yardsPerCarry": 4.6,
+        "yards": 1299,
+        "yardsPerGame": 108.3,
+        "yardsPerCarry": 4.4,
         "touchdowns": 4,
-        "attempts": 267,
-        "firstDowns": 77
+        "attempts": 295,
+        "firstDowns": 81
       },
       "receiving": {
-        "yards": 2385,
-        "yardsPerGame": 216.8,
-        "receptions": 230,
-        "touchdowns": 17,
-        "yardsPerReception": 10.4
+        "yards": 2671,
+        "yardsPerGame": 222.6,
+        "receptions": 250,
+        "touchdowns": 18,
+        "yardsPerReception": 10.7
       },
       "defense": {
         "pointsAllowed": 0,
@@ -1427,9 +1427,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 33,
-        "interceptions": 9,
-        "takeaways": 17,
+        "sacks": 34,
+        "interceptions": 10,
+        "takeaways": 18,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
