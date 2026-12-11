@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:01:27.049Z",
+  "updatedAt": "2026-12-11T08:23:59.976Z",
   "scheduleSeason": 2026,
   "statsSeason": 2026,
   "teamCount": 30,
@@ -10,38 +10,38 @@
       "abbreviation": "MIN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
       "season": 2026,
-      "gamesPlayed": 12,
+      "gamesPlayed": 13,
       "offense": {
-        "points": 244,
-        "pointsPerGame": 20.3,
+        "points": 254,
+        "pointsPerGame": 19.5,
         "totalYards": 0,
-        "yardsPerGame": 313.833,
+        "yardsPerGame": 315.615,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 13
+        "turnovers": 16
       },
       "passing": {
-        "yards": 2270,
-        "yardsPerGame": 189.2,
+        "yards": 2522,
+        "yardsPerGame": 194,
         "yardsPerAttempt": 6.7,
         "completionPercentage": 63.2,
         "touchdowns": 13,
         "interceptions": 0,
-        "sacksAllowed": 44,
-        "quarterbackRating": 84.2
+        "sacksAllowed": 47,
+        "quarterbackRating": 82.2
       },
       "rushing": {
-        "yards": 1290,
-        "yardsPerGame": 107.5,
-        "yardsPerCarry": 4,
-        "touchdowns": 8,
-        "attempts": 322,
-        "firstDowns": 69
+        "yards": 1361,
+        "yardsPerGame": 104.7,
+        "yardsPerCarry": 3.9,
+        "touchdowns": 9,
+        "attempts": 347,
+        "firstDowns": 71
       },
       "receiving": {
-        "yards": 2476,
-        "yardsPerGame": 206.3,
-        "receptions": 234,
+        "yards": 2742,
+        "yardsPerGame": 210.9,
+        "receptions": 258,
         "touchdowns": 13,
         "yardsPerReception": 10.6
       },
@@ -52,9 +52,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 44,
-        "interceptions": 13,
-        "takeaways": 21,
+        "sacks": 47,
+        "interceptions": 15,
+        "takeaways": 23,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -65,40 +65,40 @@
       "abbreviation": "NE",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
       "season": 2026,
-      "gamesPlayed": 12,
+      "gamesPlayed": 13,
       "offense": {
-        "points": 282,
-        "pointsPerGame": 23.5,
+        "points": 291,
+        "pointsPerGame": 22.4,
         "totalYards": 0,
-        "yardsPerGame": 363.5,
+        "yardsPerGame": 352.231,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 21
+        "turnovers": 23
       },
       "passing": {
-        "yards": 2732,
-        "yardsPerGame": 227.7,
-        "yardsPerAttempt": 8.2,
-        "completionPercentage": 65.7,
+        "yards": 2871,
+        "yardsPerGame": 220.8,
+        "yardsPerAttempt": 8,
+        "completionPercentage": 64.3,
         "touchdowns": 23,
         "interceptions": 0,
-        "sacksAllowed": 29,
-        "quarterbackRating": 97.5
+        "sacksAllowed": 31,
+        "quarterbackRating": 92.4
       },
       "rushing": {
-        "yards": 1431,
-        "yardsPerGame": 119.3,
-        "yardsPerCarry": 4.2,
+        "yards": 1485,
+        "yardsPerGame": 114.2,
+        "yardsPerCarry": 4.1,
         "touchdowns": 10,
-        "attempts": 340,
-        "firstDowns": 87
+        "attempts": 363,
+        "firstDowns": 88
       },
       "receiving": {
-        "yards": 2931,
-        "yardsPerGame": 244.3,
-        "receptions": 234,
+        "yards": 3094,
+        "yardsPerGame": 238,
+        "receptions": 250,
         "touchdowns": 23,
-        "yardsPerReception": 12.5
+        "yardsPerReception": 12.4
       },
       "defense": {
         "pointsAllowed": 0,
@@ -107,9 +107,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 29,
-        "interceptions": 9,
-        "takeaways": 14,
+        "sacks": 31,
+        "interceptions": 11,
+        "takeaways": 17,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }

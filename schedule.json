@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:01:21.829Z",
+  "updatedAt": "2026-12-11T08:23:53.724Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -27,9 +27,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
         "color": "4f2683",
         "alternateColor": "ffc62f",
-        "record": "9-3",
+        "record": "10-3",
         "score": 10,
-        "winner": false
+        "winner": true
       },
       "homeTeam": {
         "id": "17",
@@ -42,7 +42,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
         "color": "002a5c",
         "alternateColor": "c60c30",
-        "record": "7-5",
+        "record": "7-6",
         "score": 9,
         "winner": false
       },
@@ -51,10 +51,10 @@
       "state": "MA",
       "network": "Prime Video",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "4:16 - 4th Quarter",
-        "shortDetail": "4:16 - 4th"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {

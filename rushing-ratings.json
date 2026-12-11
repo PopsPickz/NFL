@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:01:27.110Z",
+  "updatedAt": "2026-12-11T08:24:00.060Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -342,35 +342,6 @@
       "rank": 11
     },
     {
-      "teamId": "17",
-      "team": "New England Patriots",
-      "abbreviation": "NE",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-      "season": 2026,
-      "gamesPlayed": 12,
-      "rating": 54.6,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "rushingYardsPerGame": 119.3,
-        "yardsPerCarry": 4.2,
-        "rushingTouchdownsPerGame": 0.83,
-        "rushingFirstDownsPerGame": 7.25,
-        "rushingAttemptsPerGame": 28.33
-      },
-      "breakdown": {
-        "yardsPerGame": 17.79,
-        "yardsPerCarry": 15.79,
-        "touchdownsPerGame": 6.31,
-        "firstDownsPerGame": 8.48,
-        "rushingVolume": 6.23
-      },
-      "reasons": [
-        "Balanced rushing profile"
-      ],
-      "rank": 12
-    },
-    {
       "teamId": "29",
       "team": "Carolina Panthers",
       "abbreviation": "CAR",
@@ -397,7 +368,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 13
+      "rank": 12
     },
     {
       "teamId": "30",
@@ -426,7 +397,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 14
+      "rank": 13
     },
     {
       "teamId": "28",
@@ -451,6 +422,35 @@
         "touchdownsPerGame": 6.31,
         "firstDownsPerGame": 5.65,
         "rushingVolume": 4.77
+      },
+      "reasons": [
+        "Balanced rushing profile"
+      ],
+      "rank": 14
+    },
+    {
+      "teamId": "17",
+      "team": "New England Patriots",
+      "abbreviation": "NE",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "season": 2026,
+      "gamesPlayed": 13,
+      "rating": 49.1,
+      "tier": "Below Average",
+      "stars": 2,
+      "metrics": {
+        "rushingYardsPerGame": 114.2,
+        "yardsPerCarry": 4.1,
+        "rushingTouchdownsPerGame": 0.77,
+        "rushingFirstDownsPerGame": 6.77,
+        "rushingAttemptsPerGame": 27.92
+      },
+      "breakdown": {
+        "yardsPerGame": 16.02,
+        "yardsPerCarry": 14.47,
+        "touchdownsPerGame": 5.51,
+        "firstDownsPerGame": 7.22,
+        "rushingVolume": 5.85
       },
       "reasons": [
         "Balanced rushing profile"
@@ -603,35 +603,6 @@
       "rank": 20
     },
     {
-      "teamId": "16",
-      "team": "Minnesota Vikings",
-      "abbreviation": "MIN",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-      "season": 2026,
-      "gamesPlayed": 12,
-      "rating": 40.5,
-      "tier": "Below Average",
-      "stars": 2,
-      "metrics": {
-        "rushingYardsPerGame": 107.5,
-        "yardsPerCarry": 4,
-        "rushingTouchdownsPerGame": 0.67,
-        "rushingFirstDownsPerGame": 5.75,
-        "rushingAttemptsPerGame": 26.83
-      },
-      "breakdown": {
-        "yardsPerGame": 13.7,
-        "yardsPerCarry": 13.16,
-        "touchdownsPerGame": 4.22,
-        "firstDownsPerGame": 4.57,
-        "rushingVolume": 4.85
-      },
-      "reasons": [
-        "Balanced rushing profile"
-      ],
-      "rank": 21
-    },
-    {
       "teamId": "18",
       "team": "New Orleans Saints",
       "abbreviation": "NO",
@@ -658,7 +629,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 22
+      "rank": 21
     },
     {
       "teamId": "7",
@@ -687,7 +658,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 23
+      "rank": 22
     },
     {
       "teamId": "15",
@@ -716,7 +687,7 @@
       "reasons": [
         "Balanced rushing profile"
       ],
-      "rank": 24
+      "rank": 23
     },
     {
       "teamId": "5",
@@ -741,6 +712,35 @@
         "touchdownsPerGame": 6.31,
         "firstDownsPerGame": 3.04,
         "rushingVolume": 3.77
+      },
+      "reasons": [
+        "Balanced rushing profile"
+      ],
+      "rank": 24
+    },
+    {
+      "teamId": "16",
+      "team": "Minnesota Vikings",
+      "abbreviation": "MIN",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "season": 2026,
+      "gamesPlayed": 13,
+      "rating": 37.6,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "rushingYardsPerGame": 104.7,
+        "yardsPerCarry": 3.9,
+        "rushingTouchdownsPerGame": 0.69,
+        "rushingFirstDownsPerGame": 5.46,
+        "rushingAttemptsPerGame": 26.69
+      },
+      "breakdown": {
+        "yardsPerGame": 12.73,
+        "yardsPerCarry": 11.84,
+        "touchdownsPerGame": 4.53,
+        "firstDownsPerGame": 3.81,
+        "rushingVolume": 4.72
       },
       "reasons": [
         "Balanced rushing profile"
