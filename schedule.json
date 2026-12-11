@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:06:15.152Z",
+  "updatedAt": "2026-12-11T04:01:21.829Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -28,7 +28,7 @@
         "color": "4f2683",
         "alternateColor": "ffc62f",
         "record": "9-3",
-        "score": 0,
+        "score": 10,
         "winner": false
       },
       "homeTeam": {
@@ -43,7 +43,7 @@
         "color": "002a5c",
         "alternateColor": "c60c30",
         "record": "7-5",
-        "score": 0,
+        "score": 9,
         "winner": false
       },
       "venue": "Gillette Stadium",
@@ -51,10 +51,10 @@
       "state": "MA",
       "network": "Prime Video",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Thu, December 10th at 8:15 PM EST",
-        "shortDetail": "12/10 - 8:15 PM EST"
+        "detail": "4:16 - 4th Quarter",
+        "shortDetail": "4:16 - 4th"
       }
     },
     {
