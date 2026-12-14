@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:54:29.544Z",
+  "updatedAt": "2026-12-14T02:16:49.472Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -78,8 +78,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
         "color": "e31837",
         "alternateColor": "ffb612",
-        "record": "9-3",
-        "score": 0,
+        "record": "9-4",
+        "score": 20,
         "winner": false
       },
       "homeTeam": {
@@ -93,19 +93,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
         "color": "fb4f14",
         "alternateColor": "000000",
-        "record": "8-4",
-        "score": 0,
-        "winner": false
+        "record": "9-4",
+        "score": 30,
+        "winner": true
       },
       "venue": "Paycor Stadium",
       "city": "Cincinnati",
       "state": "OH",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -129,8 +129,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
         "color": "a71930",
         "alternateColor": "000000",
-        "record": "3-9",
-        "score": 0,
+        "record": "3-10",
+        "score": 13,
         "winner": false
       },
       "homeTeam": {
@@ -144,19 +144,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
         "color": "472a08",
         "alternateColor": "ff3c00",
-        "record": "7-5",
-        "score": 0,
-        "winner": false
+        "record": "8-5",
+        "score": 27,
+        "winner": true
       },
       "venue": "Huntington Bank Field",
       "city": "Cleveland",
       "state": "OH",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -180,8 +180,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
         "color": "4495d2",
         "alternateColor": "001532",
-        "record": "2-10",
-        "score": 0,
+        "record": "2-11",
+        "score": 24,
         "winner": false
       },
       "homeTeam": {
@@ -195,19 +195,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
         "color": "0076b6",
         "alternateColor": "bbbbbb",
-        "record": "9-3",
-        "score": 0,
-        "winner": false
+        "record": "10-3",
+        "score": 31,
+        "winner": true
       },
       "venue": "Ford Field",
       "city": "Detroit",
       "state": "MI",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -231,9 +231,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
         "color": "0b1c3a",
         "alternateColor": "e64100",
-        "record": "10-2",
-        "score": 0,
-        "winner": false
+        "record": "11-2",
+        "score": 29,
+        "winner": true
       },
       "homeTeam": {
         "id": "15",
@@ -246,8 +246,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
         "color": "008e97",
         "alternateColor": "fc4c02",
-        "record": "1-11",
-        "score": 0,
+        "record": "1-12",
+        "score": 23,
         "winner": false
       },
       "venue": "Hard Rock Stadium",
@@ -255,10 +255,10 @@
       "state": "FL",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -282,9 +282,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
         "color": "0a2343",
         "alternateColor": "fc4c02",
-        "record": "9-3",
-        "score": 0,
-        "winner": false
+        "record": "10-3",
+        "score": 24,
+        "winner": true
       },
       "homeTeam": {
         "id": "20",
@@ -297,8 +297,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
         "color": "115740",
         "alternateColor": "ffffff",
-        "record": "4-8",
-        "score": 0,
+        "record": "4-9",
+        "score": 22,
         "winner": false
       },
       "venue": "MetLife Stadium",
@@ -306,10 +306,10 @@
       "state": "NJ",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -333,9 +333,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
         "color": "003b75",
         "alternateColor": "ffffff",
-        "record": "3-9",
-        "score": 0,
-        "winner": false
+        "record": "4-9",
+        "score": 27,
+        "winner": true
       },
       "homeTeam": {
         "id": "21",
@@ -348,7 +348,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
         "color": "06424d",
         "alternateColor": "000000",
-        "record": "4-8",
+        "record": "4-9",
         "score": 0,
         "winner": false
       },
@@ -357,10 +357,10 @@
       "state": "PA",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -384,8 +384,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
         "color": "021018",
         "alternateColor": "eb0028",
-        "record": "5-7",
-        "score": 0,
+        "record": "5-8",
+        "score": 19,
         "winner": false
       },
       "homeTeam": {
@@ -399,19 +399,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
         "color": "5a1414",
         "alternateColor": "ffb612",
-        "record": "5-6-1",
-        "score": 0,
-        "winner": false
+        "record": "6-6-1",
+        "score": 22,
+        "winner": true
       },
       "venue": "Northwest Stadium",
       "city": "Landover",
       "state": "MD",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final/OT",
+        "shortDetail": "Final/OT"
       }
     },
     {
@@ -435,8 +435,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
         "color": "d3bc8d",
         "alternateColor": "000000",
-        "record": "3-9",
-        "score": 0,
+        "record": "3-10",
+        "score": 35,
         "winner": false
       },
       "homeTeam": {
@@ -450,19 +450,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
         "color": "0085ca",
         "alternateColor": "000000",
-        "record": "6-6",
-        "score": 0,
-        "winner": false
+        "record": "7-6",
+        "score": 52,
+        "winner": true
       },
       "venue": "Bank of America Stadium",
       "city": "Charlotte",
       "state": "NC",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -486,9 +486,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
         "color": "bd1c36",
         "alternateColor": "3e3a35",
-        "record": "4-8",
-        "score": 0,
-        "winner": false
+        "record": "5-8",
+        "score": 33,
+        "winner": true
       },
       "homeTeam": {
         "id": "33",
@@ -501,8 +501,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
         "color": "29126f",
         "alternateColor": "000000",
-        "record": "4-8",
-        "score": 0,
+        "record": "4-9",
+        "score": 32,
         "winner": false
       },
       "venue": "M&T Bank Stadium",
@@ -510,10 +510,10 @@
       "state": "MD",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 1:00 PM EST",
-        "shortDetail": "12/13 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -537,9 +537,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
         "color": "0080c6",
         "alternateColor": "ffc20e",
-        "record": "1-11",
-        "score": 0,
-        "winner": false
+        "record": "2-11",
+        "score": 41,
+        "winner": true
       },
       "homeTeam": {
         "id": "13",
@@ -552,8 +552,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
         "color": "000000",
         "alternateColor": "a5acaf",
-        "record": "5-7",
-        "score": 0,
+        "record": "5-8",
+        "score": 18,
         "winner": false
       },
       "venue": "Allegiant Stadium",
@@ -561,10 +561,10 @@
       "state": "NV",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 4:05 PM EST",
-        "shortDetail": "12/13 - 4:05 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -588,8 +588,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
         "color": "003594",
         "alternateColor": "ffd100",
-        "record": "7-5",
-        "score": 0,
+        "record": "7-6",
+        "score": 12,
         "winner": false
       },
       "homeTeam": {
@@ -603,19 +603,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
         "color": "aa0000",
         "alternateColor": "b3995d",
-        "record": "11-1",
-        "score": 0,
-        "winner": false
+        "record": "12-1",
+        "score": 27,
+        "winner": true
       },
       "venue": "Levi's Stadium",
       "city": "Santa Clara",
       "state": "CA",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 4:25 PM EST",
-        "shortDetail": "12/13 - 4:25 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -639,8 +639,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
         "color": "003c7f",
         "alternateColor": "c9243f",
-        "record": "7-4-1",
-        "score": 0,
+        "record": "7-5-1",
+        "score": 10,
         "winner": false
       },
       "homeTeam": {
@@ -654,19 +654,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
         "color": "002a5c",
         "alternateColor": "69be28",
-        "record": "7-5",
-        "score": 0,
-        "winner": false
+        "record": "8-5",
+        "score": 38,
+        "winner": true
       },
       "venue": "Lumen Field",
       "city": "Seattle",
       "state": "WA",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 13th at 4:25 PM EST",
-        "shortDetail": "12/13 - 4:25 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -691,7 +691,7 @@
         "color": "00338d",
         "alternateColor": "d50a0a",
         "record": "10-2",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
       "homeTeam": {
@@ -706,7 +706,7 @@
         "color": "204e32",
         "alternateColor": "ffb612",
         "record": "7-5",
-        "score": 0,
+        "score": 10,
         "winner": false
       },
       "venue": "Lambeau Field",
@@ -714,10 +714,10 @@
       "state": "WI",
       "network": "NBC",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Sun, December 13th at 8:20 PM EST",
-        "shortDetail": "12/13 - 8:20 PM EST"
+        "detail": "13:11 - 2nd Quarter",
+        "shortDetail": "13:11 - 2nd"
       }
     },
     {
