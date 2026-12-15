@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:30:26.391Z",
+  "updatedAt": "2026-12-15T08:09:52.020Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -10,7 +10,7 @@
     "yardsPerAttempt": 10,
     "sacksAllowedPerGame": 10
   },
-  "teamCount": 30,
+  "teamCount": 32,
   "teams": [
     {
       "teamId": "25",
@@ -112,6 +112,38 @@
       "rank": 3
     },
     {
+      "teamId": "6",
+      "team": "Dallas Cowboys",
+      "abbreviation": "DAL",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+      "season": 2026,
+      "gamesPlayed": 13,
+      "rating": 72.1,
+      "tier": "Strong",
+      "stars": 4,
+      "metrics": {
+        "passingYardsPerGame": 265,
+        "quarterbackRating": 99.9,
+        "completionPercentage": 65.9,
+        "passingTouchdownsPerGame": 2.15,
+        "yardsPerAttempt": 7.5,
+        "sacksAllowedPerGame": 2.54
+      },
+      "breakdown": {
+        "yardsPerGame": 22.19,
+        "quarterbackRating": 16.28,
+        "completionPercentage": 9.68,
+        "touchdownsPerGame": 12.86,
+        "yardsPerAttempt": 5.86,
+        "protection": 5.19
+      },
+      "reasons": [
+        "Top-level passing yard production",
+        "Strong passing touchdown rate"
+      ],
+      "rank": 4
+    },
+    {
       "teamId": "12",
       "team": "Kansas City Chiefs",
       "abbreviation": "KC",
@@ -140,7 +172,7 @@
       "reasons": [
         "Top-level passing yard production"
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "teamId": "9",
@@ -172,7 +204,7 @@
         "Top-level passing yard production",
         "Strong passing touchdown rate"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "teamId": "29",
@@ -204,7 +236,7 @@
         "Top-level passing yard production",
         "Strong passing touchdown rate"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "teamId": "34",
@@ -236,7 +268,7 @@
         "Top-level passing yard production",
         "Strong passing touchdown rate"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "teamId": "30",
@@ -244,30 +276,30 @@
       "abbreviation": "JAX",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "season": 2026,
-      "gamesPlayed": 12,
-      "rating": 62.8,
-      "tier": "Above Average",
+      "gamesPlayed": 13,
+      "rating": 59.4,
+      "tier": "Average",
       "stars": 3,
       "metrics": {
-        "passingYardsPerGame": 235.8,
-        "quarterbackRating": 96.4,
-        "completionPercentage": 63.5,
-        "passingTouchdownsPerGame": 1.83,
-        "yardsPerAttempt": 7.9,
-        "sacksAllowedPerGame": 1.83
+        "passingYardsPerGame": 231.2,
+        "quarterbackRating": 95,
+        "completionPercentage": 63.3,
+        "passingTouchdownsPerGame": 1.77,
+        "yardsPerAttempt": 7.8,
+        "sacksAllowedPerGame": 1.92
       },
       "breakdown": {
-        "yardsPerGame": 15.48,
-        "quarterbackRating": 14.44,
-        "completionPercentage": 7.13,
-        "touchdownsPerGame": 9.88,
-        "yardsPerAttempt": 7.24,
-        "protection": 8.58
+        "yardsPerGame": 14.42,
+        "quarterbackRating": 13.71,
+        "completionPercentage": 6.91,
+        "touchdownsPerGame": 9.28,
+        "yardsPerAttempt": 6.9,
+        "protection": 8.15
       },
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "teamId": "13",
@@ -298,7 +330,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "teamId": "26",
@@ -325,37 +357,6 @@
         "touchdownsPerGame": 10,
         "yardsPerAttempt": 7.59,
         "protection": 4.07
-      },
-      "reasons": [
-        "Creates explosive passing plays"
-      ],
-      "rank": 10
-    },
-    {
-      "teamId": "17",
-      "team": "New England Patriots",
-      "abbreviation": "NE",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-      "season": 2026,
-      "gamesPlayed": 13,
-      "rating": 55.1,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 220.8,
-        "quarterbackRating": 92.4,
-        "completionPercentage": 64.3,
-        "passingTouchdownsPerGame": 1.77,
-        "yardsPerAttempt": 8,
-        "sacksAllowedPerGame": 2.38
-      },
-      "breakdown": {
-        "yardsPerGame": 12.03,
-        "quarterbackRating": 12.34,
-        "completionPercentage": 7.98,
-        "touchdownsPerGame": 9.28,
-        "yardsPerAttempt": 7.59,
-        "protection": 5.92
       },
       "reasons": [
         "Creates explosive passing plays"
@@ -394,6 +395,37 @@
       "rank": 12
     },
     {
+      "teamId": "17",
+      "team": "New England Patriots",
+      "abbreviation": "NE",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "season": 2026,
+      "gamesPlayed": 13,
+      "rating": 55.1,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 220.8,
+        "quarterbackRating": 92.4,
+        "completionPercentage": 64.3,
+        "passingTouchdownsPerGame": 1.77,
+        "yardsPerAttempt": 8,
+        "sacksAllowedPerGame": 2.38
+      },
+      "breakdown": {
+        "yardsPerGame": 12.03,
+        "quarterbackRating": 12.34,
+        "completionPercentage": 7.98,
+        "touchdownsPerGame": 9.28,
+        "yardsPerAttempt": 7.59,
+        "protection": 5.92
+      },
+      "reasons": [
+        "Creates explosive passing plays"
+      ],
+      "rank": 13
+    },
+    {
       "teamId": "14",
       "team": "Los Angeles Rams",
       "abbreviation": "LAR",
@@ -422,7 +454,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "teamId": "3",
@@ -453,7 +485,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "teamId": "20",
@@ -484,7 +516,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "teamId": "5",
@@ -515,7 +547,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "teamId": "33",
@@ -546,7 +578,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "teamId": "10",
@@ -577,7 +609,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "teamId": "18",
@@ -608,7 +640,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 19
+      "rank": 20
     },
     {
       "teamId": "28",
@@ -639,7 +671,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 20
+      "rank": 21
     },
     {
       "teamId": "19",
@@ -670,7 +702,38 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 21
+      "rank": 22
+    },
+    {
+      "teamId": "22",
+      "team": "Arizona Cardinals",
+      "abbreviation": "ARI",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "season": 2026,
+      "gamesPlayed": 13,
+      "rating": 38,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "passingYardsPerGame": 200.2,
+        "quarterbackRating": 82.2,
+        "completionPercentage": 64.1,
+        "passingTouchdownsPerGame": 1.46,
+        "yardsPerAttempt": 6.1,
+        "sacksAllowedPerGame": 1.85
+      },
+      "breakdown": {
+        "yardsPerGame": 7.29,
+        "quarterbackRating": 6.99,
+        "completionPercentage": 7.77,
+        "touchdownsPerGame": 6.43,
+        "yardsPerAttempt": 1.03,
+        "protection": 8.52
+      },
+      "reasons": [
+        "Good quarterback protection"
+      ],
+      "rank": 23
     },
     {
       "teamId": "23",
@@ -678,30 +741,30 @@
       "abbreviation": "PIT",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
       "season": 2026,
-      "gamesPlayed": 12,
-      "rating": 34.6,
+      "gamesPlayed": 13,
+      "rating": 34.7,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "passingYardsPerGame": 200.2,
-        "quarterbackRating": 87.6,
-        "completionPercentage": 61,
-        "passingTouchdownsPerGame": 1.5,
-        "yardsPerAttempt": 6.5,
-        "sacksAllowedPerGame": 2.83
+        "passingYardsPerGame": 201.2,
+        "quarterbackRating": 86.6,
+        "completionPercentage": 61.1,
+        "passingTouchdownsPerGame": 1.39,
+        "yardsPerAttempt": 6.6,
+        "sacksAllowedPerGame": 2.62
       },
       "breakdown": {
-        "yardsPerGame": 7.29,
-        "quarterbackRating": 9.82,
-        "completionPercentage": 4.47,
-        "touchdownsPerGame": 6.79,
-        "yardsPerAttempt": 2.41,
-        "protection": 3.77
+        "yardsPerGame": 7.52,
+        "quarterbackRating": 9.3,
+        "completionPercentage": 4.57,
+        "touchdownsPerGame": 5.72,
+        "yardsPerAttempt": 2.76,
+        "protection": 4.81
       },
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 22
+      "rank": 24
     },
     {
       "teamId": "7",
@@ -732,7 +795,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 23
+      "rank": 25
     },
     {
       "teamId": "27",
@@ -763,7 +826,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 24
+      "rank": 26
     },
     {
       "teamId": "1",
@@ -794,7 +857,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 25
+      "rank": 27
     },
     {
       "teamId": "16",
@@ -825,7 +888,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 26
+      "rank": 28
     },
     {
       "teamId": "24",
@@ -856,7 +919,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 27
+      "rank": 29
     },
     {
       "teamId": "21",
@@ -887,7 +950,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 28
+      "rank": 30
     },
     {
       "teamId": "15",
@@ -918,7 +981,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 29
+      "rank": 31
     },
     {
       "teamId": "11",
@@ -949,7 +1012,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 30
+      "rank": 32
     }
   ]
 }
