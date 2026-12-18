@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:00:08.821Z",
+  "updatedAt": "2026-12-18T01:57:28.852Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -28,7 +28,7 @@
         "color": "aa0000",
         "alternateColor": "b3995d",
         "record": "12-1",
-        "score": 0,
+        "score": 14,
         "winner": false
       },
       "homeTeam": {
@@ -43,7 +43,7 @@
         "color": "0080c6",
         "alternateColor": "ffc20e",
         "record": "2-11",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
       "venue": "SoFi Stadium",
@@ -51,10 +51,10 @@
       "state": "CA",
       "network": "Prime Video",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Thu, December 17th at 8:15 PM EST",
-        "shortDetail": "12/17 - 8:15 PM EST"
+        "detail": "14:52 - 2nd Quarter",
+        "shortDetail": "14:52 - 2nd"
       }
     },
     {
