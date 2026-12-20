@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:42:17.883Z",
+  "updatedAt": "2026-12-20T15:55:14.970Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -300,6 +300,68 @@
       "rank": 9
     },
     {
+      "teamId": "2",
+      "team": "Buffalo Bills",
+      "abbreviation": "BUF",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+      "season": 2026,
+      "gamesPlayed": 14,
+      "rating": 57.7,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 230.6,
+        "quarterbackRating": 94.9,
+        "completionPercentage": 64.3,
+        "passingTouchdownsPerGame": 1.71,
+        "yardsPerAttempt": 8.2,
+        "sacksAllowedPerGame": 2.5
+      },
+      "breakdown": {
+        "yardsPerGame": 14.28,
+        "quarterbackRating": 13.54,
+        "completionPercentage": 7.98,
+        "touchdownsPerGame": 8.54,
+        "yardsPerAttempt": 8,
+        "protection": 5.37
+      },
+      "reasons": [
+        "Creates explosive passing plays"
+      ],
+      "rank": 10
+    },
+    {
+      "teamId": "3",
+      "team": "Chicago Bears",
+      "abbreviation": "CHI",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+      "season": 2026,
+      "gamesPlayed": 14,
+      "rating": 56.4,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 245.3,
+        "quarterbackRating": 93.7,
+        "completionPercentage": 65.8,
+        "passingTouchdownsPerGame": 1.43,
+        "yardsPerAttempt": 7.8,
+        "sacksAllowedPerGame": 2.86
+      },
+      "breakdown": {
+        "yardsPerGame": 17.66,
+        "quarterbackRating": 12.92,
+        "completionPercentage": 9.57,
+        "touchdownsPerGame": 5.96,
+        "yardsPerAttempt": 6.67,
+        "protection": 3.65
+      },
+      "reasons": [
+        "Balanced passing profile"
+      ],
+      "rank": 11
+    },
+    {
       "teamId": "13",
       "team": "Las Vegas Raiders",
       "abbreviation": "LV",
@@ -328,7 +390,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 10
+      "rank": 12
     },
     {
       "teamId": "26",
@@ -359,38 +421,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 11
-    },
-    {
-      "teamId": "2",
-      "team": "Buffalo Bills",
-      "abbreviation": "BUF",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-      "season": 2026,
-      "gamesPlayed": 13,
-      "rating": 54.5,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 227.2,
-        "quarterbackRating": 92.4,
-        "completionPercentage": 64.5,
-        "passingTouchdownsPerGame": 1.54,
-        "yardsPerAttempt": 8,
-        "sacksAllowedPerGame": 2.31
-      },
-      "breakdown": {
-        "yardsPerGame": 13.5,
-        "quarterbackRating": 12.24,
-        "completionPercentage": 8.19,
-        "touchdownsPerGame": 6.95,
-        "yardsPerAttempt": 7.33,
-        "protection": 6.29
-      },
-      "reasons": [
-        "Balanced passing profile"
-      ],
-      "rank": 12
+      "rank": 13
     },
     {
       "teamId": "17",
@@ -421,7 +452,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "teamId": "14",
@@ -451,37 +482,6 @@
       },
       "reasons": [
         "Good quarterback protection"
-      ],
-      "rank": 14
-    },
-    {
-      "teamId": "3",
-      "team": "Chicago Bears",
-      "abbreviation": "CHI",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-      "season": 2026,
-      "gamesPlayed": 13,
-      "rating": 52.4,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 237.2,
-        "quarterbackRating": 91.8,
-        "completionPercentage": 65.3,
-        "passingTouchdownsPerGame": 1.46,
-        "yardsPerAttempt": 7.5,
-        "sacksAllowedPerGame": 2.85
-      },
-      "breakdown": {
-        "yardsPerGame": 15.8,
-        "quarterbackRating": 11.93,
-        "completionPercentage": 9.04,
-        "touchdownsPerGame": 6.26,
-        "yardsPerAttempt": 5.67,
-        "protection": 3.7
-      },
-      "reasons": [
-        "Balanced passing profile"
       ],
       "rank": 15
     },
