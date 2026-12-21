@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:29:56.042Z",
+  "updatedAt": "2026-12-21T01:52:06.974Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -180,7 +180,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
         "color": "008e97",
         "alternateColor": "fc4c02",
-        "record": "1-12",
+        "record": "1-13",
         "score": 7,
         "winner": false
       },
@@ -195,19 +195,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
         "color": "204e32",
         "alternateColor": "ffb612",
-        "record": "7-6",
-        "score": 21,
-        "winner": false
+        "record": "8-6",
+        "score": 28,
+        "winner": true
       },
       "venue": "Lambeau Field",
       "city": "Green Bay",
       "state": "WI",
       "network": "Fox",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "11:20 - 4th Quarter",
-        "shortDetail": "11:20 - 4th"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -231,7 +231,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
         "color": "003b75",
         "alternateColor": "ffffff",
-        "record": "4-9",
+        "record": "4-10",
         "score": 14,
         "winner": false
       },
@@ -246,19 +246,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
         "color": "4495d2",
         "alternateColor": "001532",
-        "record": "2-11",
+        "record": "3-11",
         "score": 20,
-        "winner": false
+        "winner": true
       },
       "venue": "Nissan Stadium",
       "city": "Nashville",
       "state": "TN",
       "network": "CBS",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "15:00 - 4th Quarter",
-        "shortDetail": "15:00 - 4th"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -282,8 +282,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
         "color": "472a08",
         "alternateColor": "ff3c00",
-        "record": "8-5",
-        "score": 10,
+        "record": "8-6",
+        "score": 13,
         "winner": false
       },
       "homeTeam": {
@@ -297,19 +297,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
         "color": "003c7f",
         "alternateColor": "c9243f",
-        "record": "7-5-1",
-        "score": 14,
-        "winner": false
+        "record": "8-5-1",
+        "score": 21,
+        "winner": true
       },
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "state": "NJ",
       "network": "CBS",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "8:56 - 4th Quarter",
-        "shortDetail": "8:56 - 4th"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -333,8 +333,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
         "color": "29126f",
         "alternateColor": "000000",
-        "record": "4-9",
-        "score": 7,
+        "record": "4-9-1",
+        "score": 13,
         "winner": false
       },
       "homeTeam": {
@@ -348,8 +348,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
         "color": "000000",
         "alternateColor": "ffb612",
-        "record": "8-5",
-        "score": 10,
+        "record": "8-5-1",
+        "score": 13,
         "winner": false
       },
       "venue": "Acrisure Stadium",
@@ -357,10 +357,10 @@
       "state": "PA",
       "network": "CBS",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "12:54 - 4th Quarter",
-        "shortDetail": "12:54 - 4th"
+        "state": "post",
+        "completed": true,
+        "detail": "Final/OT",
+        "shortDetail": "Final/OT"
       }
     },
     {
@@ -384,9 +384,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
         "color": "d3bc8d",
         "alternateColor": "000000",
-        "record": "3-10",
-        "score": 25,
-        "winner": false
+        "record": "4-10",
+        "score": 32,
+        "winner": true
       },
       "homeTeam": {
         "id": "27",
@@ -399,8 +399,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
         "color": "bd1c36",
         "alternateColor": "3e3a35",
-        "record": "5-8",
-        "score": 17,
+        "record": "5-9",
+        "score": 20,
         "winner": false
       },
       "venue": "Raymond James Stadium",
@@ -408,10 +408,10 @@
       "state": "FL",
       "network": "Fox",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "0:06 - 3rd Quarter",
-        "shortDetail": "0:06 - 3rd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -435,9 +435,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
         "color": "a71930",
         "alternateColor": "000000",
-        "record": "3-10",
-        "score": 14,
-        "winner": false
+        "record": "4-10",
+        "score": 22,
+        "winner": true
       },
       "homeTeam": {
         "id": "28",
@@ -450,7 +450,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
         "color": "5a1414",
         "alternateColor": "ffb612",
-        "record": "6-6-1",
+        "record": "6-7-1",
         "score": 21,
         "winner": false
       },
@@ -459,10 +459,10 @@
       "state": "MD",
       "network": "Fox",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "8:44 - 4th Quarter",
-        "shortDetail": "8:44 - 4th"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -486,8 +486,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
         "color": "fb4f14",
         "alternateColor": "000000",
-        "record": "9-4",
-        "score": 13,
+        "record": "9-5",
+        "score": 20,
         "winner": false
       },
       "homeTeam": {
@@ -501,19 +501,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
         "color": "0085ca",
         "alternateColor": "000000",
-        "record": "7-6",
-        "score": 38,
-        "winner": false
+        "record": "8-6",
+        "score": 45,
+        "winner": true
       },
       "venue": "Bank of America Stadium",
       "city": "Charlotte",
       "state": "NC",
       "network": "Fox",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "0:35 - 3rd Quarter",
-        "shortDetail": "0:35 - 3rd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -537,9 +537,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
         "color": "007487",
         "alternateColor": "d7a22a",
-        "record": "9-4",
+        "record": "10-4",
         "score": 16,
-        "winner": false
+        "winner": true
       },
       "homeTeam": {
         "id": "34",
@@ -552,7 +552,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
         "color": "021018",
         "alternateColor": "eb0028",
-        "record": "5-8",
+        "record": "5-9",
         "score": 10,
         "winner": false
       },
@@ -561,10 +561,10 @@
       "state": "TX",
       "network": "CBS",
       "status": {
-        "state": "in",
-        "completed": false,
-        "detail": "1:13 - 3rd Quarter",
-        "shortDetail": "1:13 - 3rd"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -588,9 +588,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
         "color": "115740",
         "alternateColor": "ffffff",
-        "record": "4-9",
-        "score": 0,
-        "winner": false
+        "record": "5-9",
+        "score": 35,
+        "winner": true
       },
       "homeTeam": {
         "id": "22",
@@ -603,8 +603,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
         "color": "a40227",
         "alternateColor": "ffffff",
-        "record": "4-9",
-        "score": 0,
+        "record": "4-10",
+        "score": 14,
         "winner": false
       },
       "venue": "State Farm Stadium",
@@ -612,10 +612,10 @@
       "state": "AZ",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 20th at 4:05 PM EST",
-        "shortDetail": "12/20 - 4:05 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -639,9 +639,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
         "color": "0a2343",
         "alternateColor": "fc4c02",
-        "record": "10-3",
-        "score": 0,
-        "winner": false
+        "record": "11-3",
+        "score": 31,
+        "winner": true
       },
       "homeTeam": {
         "id": "13",
@@ -654,8 +654,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
         "color": "000000",
         "alternateColor": "a5acaf",
-        "record": "5-8",
-        "score": 0,
+        "record": "5-9",
+        "score": 30,
         "winner": false
       },
       "venue": "Allegiant Stadium",
@@ -663,10 +663,10 @@
       "state": "NV",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 20th at 4:25 PM EST",
-        "shortDetail": "12/20 - 4:25 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -690,8 +690,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
         "color": "002a5c",
         "alternateColor": "b0b7bc",
-        "record": "5-8",
-        "score": 0,
+        "record": "5-9",
+        "score": 23,
         "winner": false
       },
       "homeTeam": {
@@ -705,19 +705,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
         "color": "003594",
         "alternateColor": "ffd100",
-        "record": "7-6",
-        "score": 0,
-        "winner": false
+        "record": "8-6",
+        "score": 30,
+        "winner": true
       },
       "venue": "SoFi Stadium",
       "city": "Inglewood",
       "state": "CA",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 20th at 4:25 PM EST",
-        "shortDetail": "12/20 - 4:25 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -742,7 +742,7 @@
         "color": "0076b6",
         "alternateColor": "bbbbbb",
         "record": "10-3",
-        "score": 0,
+        "score": 3,
         "winner": false
       },
       "homeTeam": {
@@ -757,7 +757,7 @@
         "color": "4f2683",
         "alternateColor": "ffc62f",
         "record": "10-3",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
       "venue": "U.S. Bank Stadium",
@@ -765,10 +765,10 @@
       "state": "MN",
       "network": "NBC",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Sun, December 20th at 8:20 PM EST",
-        "shortDetail": "12/20 - 8:20 PM EST"
+        "detail": "15:00 - 2nd Quarter",
+        "shortDetail": "15:00 - 2nd"
       }
     },
     {
