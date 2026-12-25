@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:54:37.374Z",
+  "updatedAt": "2026-12-25T17:27:27.328Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -196,36 +196,6 @@
       "rank": 6
     },
     {
-      "teamId": "34",
-      "team": "Houston Texans",
-      "abbreviation": "HOU",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 68.4,
-      "tier": "Above Average",
-      "stars": 3,
-      "metrics": {
-        "receivingYardsPerGame": 267.6,
-        "yardsPerReception": 11.2,
-        "receivingTouchdownsPerGame": 1.93,
-        "receptionsPerGame": 23.86,
-        "efficiencyBalance": 21.61
-      },
-      "breakdown": {
-        "yardsPerGame": 23.96,
-        "yardsPerReception": 12.07,
-        "touchdownsPerGame": 14.17,
-        "receptionsPerGame": 11.98,
-        "efficiencyBalance": 6.19
-      },
-      "reasons": [
-        "High receiving yard production",
-        "High-volume receiving attack"
-      ],
-      "rank": 7
-    },
-    {
       "teamId": "13",
       "team": "Las Vegas Raiders",
       "abbreviation": "LV",
@@ -252,7 +222,7 @@
       "reasons": [
         "Balanced receiving profile"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "teamId": "2",
@@ -281,7 +251,7 @@
       "reasons": [
         "Strong big-play receiving efficiency"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "teamId": "12",
@@ -306,6 +276,35 @@
         "touchdownsPerGame": 11.66,
         "receptionsPerGame": 8.39,
         "efficiencyBalance": 5.6
+      },
+      "reasons": [
+        "Balanced receiving profile"
+      ],
+      "rank": 9
+    },
+    {
+      "teamId": "34",
+      "team": "Houston Texans",
+      "abbreviation": "HOU",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 62.9,
+      "tier": "Above Average",
+      "stars": 3,
+      "metrics": {
+        "receivingYardsPerGame": 257.3,
+        "yardsPerReception": 11,
+        "receivingTouchdownsPerGame": 1.93,
+        "receptionsPerGame": 23.33,
+        "efficiencyBalance": 21.26
+      },
+      "breakdown": {
+        "yardsPerGame": 21.11,
+        "yardsPerReception": 10.34,
+        "touchdownsPerGame": 14.22,
+        "receptionsPerGame": 11.16,
+        "efficiencyBalance": 6.04
       },
       "reasons": [
         "Balanced receiving profile"
@@ -840,23 +839,23 @@
       "abbreviation": "PHI",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 21,
+      "gamesPlayed": 15,
+      "rating": 16.9,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "receivingYardsPerGame": 195.5,
-        "yardsPerReception": 10.5,
-        "receivingTouchdownsPerGame": 1.14,
-        "receptionsPerGame": 18.64,
-        "efficiencyBalance": 12
+        "receivingYardsPerGame": 190.4,
+        "yardsPerReception": 10.4,
+        "receivingTouchdownsPerGame": 1.07,
+        "receptionsPerGame": 18.33,
+        "efficiencyBalance": 11.1
       },
       "breakdown": {
-        "yardsPerGame": 3.99,
-        "yardsPerReception": 6.03,
-        "touchdownsPerGame": 5,
-        "receptionsPerGame": 3.81,
-        "efficiencyBalance": 2.12
+        "yardsPerGame": 2.58,
+        "yardsPerReception": 5.17,
+        "touchdownsPerGame": 4.12,
+        "receptionsPerGame": 3.32,
+        "efficiencyBalance": 1.74
       },
       "reasons": [
         "Balanced receiving profile"

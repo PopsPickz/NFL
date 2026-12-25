@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:54:37.318Z",
+  "updatedAt": "2026-12-25T17:27:27.245Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -239,37 +239,6 @@
       "rank": 7
     },
     {
-      "teamId": "34",
-      "team": "Houston Texans",
-      "abbreviation": "HOU",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 60.8,
-      "tier": "Above Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 253.9,
-        "quarterbackRating": 95.3,
-        "completionPercentage": 63.4,
-        "passingTouchdownsPerGame": 1.93,
-        "yardsPerAttempt": 7.1,
-        "sacksAllowedPerGame": 2.79
-      },
-      "breakdown": {
-        "yardsPerGame": 19.98,
-        "quarterbackRating": 13.77,
-        "completionPercentage": 7.56,
-        "touchdownsPerGame": 10.63,
-        "yardsPerAttempt": 4.52,
-        "protection": 4.33
-      },
-      "reasons": [
-        "Top-level passing yard production"
-      ],
-      "rank": 8
-    },
-    {
       "teamId": "2",
       "team": "Buffalo Bills",
       "abbreviation": "BUF",
@@ -298,7 +267,7 @@
       "reasons": [
         "Creates explosive passing plays"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "teamId": "13",
@@ -329,7 +298,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 10
+      "rank": 9
     },
     {
       "teamId": "3",
@@ -356,6 +325,37 @@
         "touchdownsPerGame": 6.25,
         "yardsPerAttempt": 6.77,
         "protection": 4
+      },
+      "reasons": [
+        "Balanced passing profile"
+      ],
+      "rank": 10
+    },
+    {
+      "teamId": "34",
+      "team": "Houston Texans",
+      "abbreviation": "HOU",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 57.8,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 244.6,
+        "quarterbackRating": 95,
+        "completionPercentage": 63.1,
+        "passingTouchdownsPerGame": 1.93,
+        "yardsPerAttempt": 7,
+        "sacksAllowedPerGame": 2.8
+      },
+      "breakdown": {
+        "yardsPerGame": 17.88,
+        "quarterbackRating": 13.62,
+        "completionPercentage": 7.21,
+        "touchdownsPerGame": 10.66,
+        "yardsPerAttempt": 4.19,
+        "protection": 4.27
       },
       "reasons": [
         "Balanced passing profile"
@@ -928,25 +928,25 @@
       "abbreviation": "PHI",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
       "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 22.4,
+      "gamesPlayed": 15,
+      "rating": 20.2,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "passingYardsPerGame": 173.7,
-        "quarterbackRating": 79.3,
-        "completionPercentage": 59.5,
-        "passingTouchdownsPerGame": 1.14,
-        "yardsPerAttempt": 6.2,
-        "sacksAllowedPerGame": 2.29
+        "passingYardsPerGame": 168.9,
+        "quarterbackRating": 78.6,
+        "completionPercentage": 59.1,
+        "passingTouchdownsPerGame": 1.07,
+        "yardsPerAttempt": 6.1,
+        "sacksAllowedPerGame": 2.13
       },
       "breakdown": {
-        "yardsPerGame": 1.85,
-        "quarterbackRating": 5.46,
-        "completionPercentage": 3.02,
-        "touchdownsPerGame": 3.75,
-        "yardsPerAttempt": 1.61,
-        "protection": 6.66
+        "yardsPerGame": 0.77,
+        "quarterbackRating": 5.09,
+        "completionPercentage": 2.56,
+        "touchdownsPerGame": 3.09,
+        "yardsPerAttempt": 1.29,
+        "protection": 7.38
       },
       "reasons": [
         "Balanced passing profile"
