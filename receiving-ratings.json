@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:27:27.328Z",
+  "updatedAt": "2026-12-25T21:53:00.821Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -110,23 +110,23 @@
       "abbreviation": "GB",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 82,
+      "gamesPlayed": 15,
+      "rating": 81.9,
       "tier": "Excellent",
       "stars": 4,
       "metrics": {
-        "receivingYardsPerGame": 277.9,
+        "receivingYardsPerGame": 278,
         "yardsPerReception": 12.3,
         "receivingTouchdownsPerGame": 2.07,
-        "receptionsPerGame": 22.57,
-        "efficiencyBalance": 25.47
+        "receptionsPerGame": 22.53,
+        "efficiencyBalance": 25.42
       },
       "breakdown": {
-        "yardsPerGame": 26.81,
+        "yardsPerGame": 26.84,
         "yardsPerReception": 21.55,
-        "touchdownsPerGame": 15.83,
-        "receptionsPerGame": 9.96,
-        "efficiencyBalance": 7.83
+        "touchdownsPerGame": 15.78,
+        "receptionsPerGame": 9.9,
+        "efficiencyBalance": 7.81
       },
       "reasons": [
         "High receiving yard production",
@@ -312,35 +312,6 @@
       "rank": 10
     },
     {
-      "teamId": "3",
-      "team": "Chicago Bears",
-      "abbreviation": "CHI",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 62,
-      "tier": "Above Average",
-      "stars": 3,
-      "metrics": {
-        "receivingYardsPerGame": 263.1,
-        "yardsPerReception": 11.8,
-        "receivingTouchdownsPerGame": 1.43,
-        "receptionsPerGame": 22.29,
-        "efficiencyBalance": 16.86
-      },
-      "breakdown": {
-        "yardsPerGame": 22.71,
-        "yardsPerReception": 17.24,
-        "touchdownsPerGame": 8.34,
-        "receptionsPerGame": 9.52,
-        "efficiencyBalance": 4.18
-      },
-      "reasons": [
-        "High receiving yard production"
-      ],
-      "rank": 11
-    },
-    {
       "teamId": "17",
       "team": "New England Patriots",
       "abbreviation": "NE",
@@ -366,6 +337,35 @@
       },
       "reasons": [
         "Strong big-play receiving efficiency"
+      ],
+      "rank": 11
+    },
+    {
+      "teamId": "3",
+      "team": "Chicago Bears",
+      "abbreviation": "CHI",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 56.5,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "receivingYardsPerGame": 253.5,
+        "yardsPerReception": 11.6,
+        "receivingTouchdownsPerGame": 1.4,
+        "receptionsPerGame": 21.93,
+        "efficiencyBalance": 16.24
+      },
+      "breakdown": {
+        "yardsPerGame": 20.06,
+        "yardsPerReception": 15.52,
+        "touchdownsPerGame": 8,
+        "receptionsPerGame": 8.96,
+        "efficiencyBalance": 3.92
+      },
+      "reasons": [
+        "Balanced receiving profile"
       ],
       "rank": 12
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:27:20.970Z",
+  "updatedAt": "2026-12-25T21:52:52.496Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -78,8 +78,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
         "color": "204e32",
         "alternateColor": "ffb612",
-        "record": "8-6",
-        "score": 0,
+        "record": "8-7",
+        "score": 19,
         "winner": false
       },
       "homeTeam": {
@@ -93,19 +93,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
         "color": "0b1c3a",
         "alternateColor": "e64100",
-        "record": "11-3",
-        "score": 0,
-        "winner": false
+        "record": "12-3",
+        "score": 21,
+        "winner": true
       },
       "venue": "Soldier Field",
       "city": "Chicago",
       "state": "IL",
       "network": "Netflix",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Fri, December 25th at 1:00 PM EST",
-        "shortDetail": "12/25 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -145,7 +145,7 @@
         "color": "0a2343",
         "alternateColor": "fc4c02",
         "record": "11-3",
-        "score": 0,
+        "score": 3,
         "winner": false
       },
       "venue": "Empower Field at Mile High",
@@ -153,10 +153,10 @@
       "state": "CO",
       "network": "Netflix",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Fri, December 25th at 4:30 PM EST",
-        "shortDetail": "12/25 - 4:30 PM EST"
+        "detail": "8:50 - 1st Quarter",
+        "shortDetail": "8:50 - 1st"
       }
     },
     {

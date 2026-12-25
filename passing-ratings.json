@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:27:27.245Z",
+  "updatedAt": "2026-12-25T21:53:00.734Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -181,25 +181,25 @@
       "abbreviation": "GB",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
       "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 68.9,
+      "gamesPlayed": 15,
+      "rating": 67.5,
       "tier": "Above Average",
       "stars": 3,
       "metrics": {
         "passingYardsPerGame": 263.9,
-        "quarterbackRating": 98.8,
-        "completionPercentage": 63.6,
+        "quarterbackRating": 97.2,
+        "completionPercentage": 63.2,
         "passingTouchdownsPerGame": 2.07,
         "yardsPerAttempt": 7.8,
-        "sacksAllowedPerGame": 2.71
+        "sacksAllowedPerGame": 2.73
       },
       "breakdown": {
         "yardsPerGame": 22.24,
-        "quarterbackRating": 15.59,
-        "completionPercentage": 7.79,
-        "touchdownsPerGame": 11.87,
+        "quarterbackRating": 14.76,
+        "completionPercentage": 7.33,
+        "touchdownsPerGame": 11.83,
         "yardsPerAttempt": 6.77,
-        "protection": 4.67
+        "protection": 4.58
       },
       "reasons": [
         "Top-level passing yard production",
@@ -301,37 +301,6 @@
       "rank": 9
     },
     {
-      "teamId": "3",
-      "team": "Chicago Bears",
-      "abbreviation": "CHI",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 58.4,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 245.3,
-        "quarterbackRating": 93.7,
-        "completionPercentage": 65.8,
-        "passingTouchdownsPerGame": 1.43,
-        "yardsPerAttempt": 7.8,
-        "sacksAllowedPerGame": 2.86
-      },
-      "breakdown": {
-        "yardsPerGame": 18.04,
-        "quarterbackRating": 12.94,
-        "completionPercentage": 10.35,
-        "touchdownsPerGame": 6.25,
-        "yardsPerAttempt": 6.77,
-        "protection": 4
-      },
-      "reasons": [
-        "Balanced passing profile"
-      ],
-      "rank": 10
-    },
-    {
       "teamId": "34",
       "team": "Houston Texans",
       "abbreviation": "HOU",
@@ -360,7 +329,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "teamId": "26",
@@ -391,7 +360,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 12
+      "rank": 11
     },
     {
       "teamId": "14",
@@ -423,7 +392,7 @@
         "High completion percentage",
         "Good quarterback protection"
       ],
-      "rank": 13
+      "rank": 12
     },
     {
       "teamId": "17",
@@ -454,7 +423,7 @@
       "reasons": [
         "Balanced passing profile"
       ],
-      "rank": 14
+      "rank": 13
     },
     {
       "teamId": "20",
@@ -481,6 +450,37 @@
         "touchdownsPerGame": 6.25,
         "yardsPerAttempt": 6.77,
         "protection": 4.33
+      },
+      "reasons": [
+        "Balanced passing profile"
+      ],
+      "rank": 14
+    },
+    {
+      "teamId": "3",
+      "team": "Chicago Bears",
+      "abbreviation": "CHI",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 55,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 236.1,
+        "quarterbackRating": 93.1,
+        "completionPercentage": 65.5,
+        "passingTouchdownsPerGame": 1.4,
+        "yardsPerAttempt": 7.6,
+        "sacksAllowedPerGame": 2.8
+      },
+      "breakdown": {
+        "yardsPerGame": 15.96,
+        "quarterbackRating": 12.63,
+        "completionPercentage": 10,
+        "touchdownsPerGame": 6,
+        "yardsPerAttempt": 6.13,
+        "protection": 4.27
       },
       "reasons": [
         "Balanced passing profile"
