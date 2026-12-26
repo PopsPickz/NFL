@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:46:44.669Z",
+  "updatedAt": "2026-12-26T16:44:28.800Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -74,37 +74,6 @@
       "rank": 2
     },
     {
-      "teamId": "14",
-      "team": "Los Angeles Rams",
-      "abbreviation": "LAR",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 85.8,
-      "tier": "Excellent",
-      "stars": 4,
-      "metrics": {
-        "rushingYardsPerGame": 144.4,
-        "yardsPerCarry": 4.8,
-        "rushingTouchdownsPerGame": 1.14,
-        "rushingFirstDownsPerGame": 8.5,
-        "rushingAttemptsPerGame": 29.79
-      },
-      "breakdown": {
-        "yardsPerGame": 28.65,
-        "yardsPerCarry": 25,
-        "touchdownsPerGame": 11.42,
-        "firstDownsPerGame": 12.91,
-        "rushingVolume": 7.8
-      },
-      "reasons": [
-        "High rushing yard production",
-        "Strong rushing efficiency",
-        "Consistently moves the chains"
-      ],
-      "rank": 3
-    },
-    {
       "teamId": "8",
       "team": "Detroit Lions",
       "abbreviation": "DET",
@@ -132,6 +101,37 @@
         "High rushing yard production",
         "Strong rushing efficiency",
         "Strong rushing touchdown rate"
+      ],
+      "rank": 3
+    },
+    {
+      "teamId": "14",
+      "team": "Los Angeles Rams",
+      "abbreviation": "LAR",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 81.7,
+      "tier": "Excellent",
+      "stars": 4,
+      "metrics": {
+        "rushingYardsPerGame": 139.4,
+        "yardsPerCarry": 4.8,
+        "rushingTouchdownsPerGame": 1.13,
+        "rushingFirstDownsPerGame": 8.2,
+        "rushingAttemptsPerGame": 29
+      },
+      "breakdown": {
+        "yardsPerGame": 26.54,
+        "yardsPerCarry": 25,
+        "touchdownsPerGame": 11.28,
+        "firstDownsPerGame": 11.91,
+        "rushingVolume": 6.96
+      },
+      "reasons": [
+        "High rushing yard production",
+        "Strong rushing efficiency",
+        "Consistently moves the chains"
       ],
       "rank": 4
     },
@@ -406,23 +406,23 @@
       "abbreviation": "SEA",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
       "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 54.5,
+      "gamesPlayed": 15,
+      "rating": 54.4,
       "tier": "Average",
       "stars": 3,
       "metrics": {
-        "rushingYardsPerGame": 123.6,
-        "yardsPerCarry": 4.2,
-        "rushingTouchdownsPerGame": 0.86,
-        "rushingFirstDownsPerGame": 6.21,
-        "rushingAttemptsPerGame": 29.71
+        "rushingYardsPerGame": 124.7,
+        "yardsPerCarry": 4.1,
+        "rushingTouchdownsPerGame": 0.87,
+        "rushingFirstDownsPerGame": 6.4,
+        "rushingAttemptsPerGame": 30.2
       },
       "breakdown": {
-        "yardsPerGame": 19.86,
-        "yardsPerCarry": 14.29,
-        "touchdownsPerGame": 7.27,
-        "firstDownsPerGame": 5.34,
-        "rushingVolume": 7.72
+        "yardsPerGame": 20.32,
+        "yardsPerCarry": 12.5,
+        "touchdownsPerGame": 7.41,
+        "firstDownsPerGame": 5.96,
+        "rushingVolume": 8.23
       },
       "reasons": [
         "High rushing volume"
