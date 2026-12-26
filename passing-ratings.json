@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:53:00.734Z",
+  "updatedAt": "2026-12-26T02:46:44.638Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -244,25 +244,25 @@
       "abbreviation": "BUF",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 59.4,
-      "tier": "Average",
+      "gamesPlayed": 15,
+      "rating": 62.4,
+      "tier": "Above Average",
       "stars": 3,
       "metrics": {
-        "passingYardsPerGame": 230.6,
-        "quarterbackRating": 94.9,
-        "completionPercentage": 64.3,
-        "passingTouchdownsPerGame": 1.71,
-        "yardsPerAttempt": 8.2,
-        "sacksAllowedPerGame": 2.5
+        "passingYardsPerGame": 233.9,
+        "quarterbackRating": 96.5,
+        "completionPercentage": 64.5,
+        "passingTouchdownsPerGame": 1.8,
+        "yardsPerAttempt": 8.1,
+        "sacksAllowedPerGame": 2.33
       },
       "breakdown": {
-        "yardsPerGame": 14.72,
-        "quarterbackRating": 13.57,
-        "completionPercentage": 8.6,
-        "touchdownsPerGame": 8.75,
-        "yardsPerAttempt": 8.06,
-        "protection": 5.66
+        "yardsPerGame": 15.46,
+        "quarterbackRating": 14.4,
+        "completionPercentage": 8.84,
+        "touchdownsPerGame": 9.5,
+        "yardsPerAttempt": 7.74,
+        "protection": 6.44
       },
       "reasons": [
         "Creates explosive passing plays"
@@ -742,25 +742,25 @@
       "abbreviation": "DEN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
       "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 36.1,
+      "gamesPlayed": 15,
+      "rating": 37.1,
       "tier": "Weak",
       "stars": 1,
       "metrics": {
-        "passingYardsPerGame": 207.7,
-        "quarterbackRating": 85.6,
-        "completionPercentage": 62.3,
-        "passingTouchdownsPerGame": 1.36,
+        "passingYardsPerGame": 214.6,
+        "quarterbackRating": 85.8,
+        "completionPercentage": 62.2,
+        "passingTouchdownsPerGame": 1.33,
         "yardsPerAttempt": 6.5,
-        "sacksAllowedPerGame": 3
+        "sacksAllowedPerGame": 3.07
       },
       "breakdown": {
-        "yardsPerGame": 9.54,
-        "quarterbackRating": 8.73,
-        "completionPercentage": 6.28,
-        "touchdownsPerGame": 5.62,
+        "yardsPerGame": 11.1,
+        "quarterbackRating": 8.84,
+        "completionPercentage": 6.16,
+        "touchdownsPerGame": 5.41,
         "yardsPerAttempt": 2.58,
-        "protection": 3.33
+        "protection": 3.02
       },
       "reasons": [
         "Balanced passing profile"

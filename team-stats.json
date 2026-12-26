@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:53:00.691Z",
+  "updatedAt": "2026-12-26T02:46:44.605Z",
   "scheduleSeason": 2026,
   "statsSeason": 2026,
   "teamCount": 32,
@@ -230,40 +230,40 @@
       "abbreviation": "BUF",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
       "season": 2026,
-      "gamesPlayed": 14,
+      "gamesPlayed": 15,
       "offense": {
-        "points": 424,
-        "pointsPerGame": 30.3,
+        "points": 448,
+        "pointsPerGame": 29.9,
         "totalYards": 0,
-        "yardsPerGame": 391.857,
+        "yardsPerGame": 390.6,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 22
+        "turnovers": 24
       },
       "passing": {
-        "yards": 3228,
-        "yardsPerGame": 230.6,
-        "yardsPerAttempt": 8.2,
-        "completionPercentage": 64.3,
-        "touchdowns": 24,
+        "yards": 3508,
+        "yardsPerGame": 233.9,
+        "yardsPerAttempt": 8.1,
+        "completionPercentage": 64.5,
+        "touchdowns": 27,
         "interceptions": 0,
         "sacksAllowed": 35,
-        "quarterbackRating": 94.9
+        "quarterbackRating": 96.5
       },
       "rushing": {
-        "yards": 2079,
-        "yardsPerGame": 148.5,
-        "yardsPerCarry": 4.7,
+        "yards": 2161,
+        "yardsPerGame": 144.1,
+        "yardsPerCarry": 4.6,
         "touchdowns": 25,
-        "attempts": 446,
-        "firstDowns": 133
+        "attempts": 468,
+        "firstDowns": 137
       },
       "receiving": {
-        "yards": 3407,
-        "yardsPerGame": 243.4,
-        "receptions": 268,
-        "touchdowns": 24,
-        "yardsPerReception": 12.7
+        "yards": 3698,
+        "yardsPerGame": 246.5,
+        "receptions": 294,
+        "touchdowns": 27,
+        "yardsPerReception": 12.6
       },
       "defense": {
         "pointsAllowed": 0,
@@ -274,7 +274,7 @@
         "rushingYardsAllowed": 0,
         "sacks": 35,
         "interceptions": 8,
-        "takeaways": 15,
+        "takeaways": 16,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -285,39 +285,39 @@
       "abbreviation": "DEN",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
       "season": 2026,
-      "gamesPlayed": 14,
+      "gamesPlayed": 15,
       "offense": {
-        "points": 337,
-        "pointsPerGame": 24.1,
+        "points": 357,
+        "pointsPerGame": 23.8,
         "totalYards": 0,
-        "yardsPerGame": 309.286,
+        "yardsPerGame": 313.8,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 14
+        "turnovers": 15
       },
       "passing": {
-        "yards": 2908,
-        "yardsPerGame": 207.7,
+        "yards": 3219,
+        "yardsPerGame": 214.6,
         "yardsPerAttempt": 6.5,
-        "completionPercentage": 62.3,
-        "touchdowns": 19,
+        "completionPercentage": 62.2,
+        "touchdowns": 20,
         "interceptions": 0,
-        "sacksAllowed": 42,
-        "quarterbackRating": 85.6
+        "sacksAllowed": 46,
+        "quarterbackRating": 85.8
       },
       "rushing": {
-        "yards": 1294,
-        "yardsPerGame": 92.4,
+        "yards": 1360,
+        "yardsPerGame": 90.7,
         "yardsPerCarry": 3.5,
         "touchdowns": 16,
-        "attempts": 365,
-        "firstDowns": 89
+        "attempts": 385,
+        "firstDowns": 94
       },
       "receiving": {
-        "yards": 3036,
-        "yardsPerGame": 216.9,
-        "receptions": 293,
-        "touchdowns": 19,
+        "yards": 3347,
+        "yardsPerGame": 223.1,
+        "receptions": 321,
+        "touchdowns": 20,
         "yardsPerReception": 10.4
       },
       "defense": {
@@ -327,9 +327,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 42,
+        "sacks": 46,
         "interceptions": 10,
-        "takeaways": 15,
+        "takeaways": 17,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
