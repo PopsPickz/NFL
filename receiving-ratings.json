@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:17:08.683Z",
+  "updatedAt": "2026-12-27T17:13:38.951Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -632,6 +632,35 @@
       "rank": 21
     },
     {
+      "teamId": "28",
+      "team": "Washington Commanders",
+      "abbreviation": "WSH",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 36.8,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "receivingYardsPerGame": 215.1,
+        "yardsPerReception": 11.3,
+        "receivingTouchdownsPerGame": 1.27,
+        "receptionsPerGame": 19.07,
+        "efficiencyBalance": 14.32
+      },
+      "breakdown": {
+        "yardsPerGame": 9.82,
+        "yardsPerReception": 12.96,
+        "touchdownsPerGame": 6.3,
+        "receptionsPerGame": 4.73,
+        "efficiencyBalance": 3.02
+      },
+      "reasons": [
+        "Balanced receiving profile"
+      ],
+      "rank": 22
+    },
+    {
       "teamId": "7",
       "team": "Denver Broncos",
       "abbreviation": "DEN",
@@ -654,35 +683,6 @@
         "touchdownsPerGame": 7.08,
         "receptionsPerGame": 8.59,
         "efficiencyBalance": 2.83
-      },
-      "reasons": [
-        "Balanced receiving profile"
-      ],
-      "rank": 22
-    },
-    {
-      "teamId": "28",
-      "team": "Washington Commanders",
-      "abbreviation": "WSH",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 34.9,
-      "tier": "Weak",
-      "stars": 1,
-      "metrics": {
-        "receivingYardsPerGame": 214.9,
-        "yardsPerReception": 11,
-        "receivingTouchdownsPerGame": 1.29,
-        "receptionsPerGame": 19.5,
-        "efficiencyBalance": 14.15
-      },
-      "breakdown": {
-        "yardsPerGame": 9.76,
-        "yardsPerReception": 10.19,
-        "touchdownsPerGame": 6.52,
-        "receptionsPerGame": 5.44,
-        "efficiencyBalance": 2.95
       },
       "reasons": [
         "Balanced receiving profile"
@@ -748,35 +748,6 @@
       "rank": 25
     },
     {
-      "teamId": "16",
-      "team": "Minnesota Vikings",
-      "abbreviation": "MIN",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 27.9,
-      "tier": "Weak",
-      "stars": 1,
-      "metrics": {
-        "receivingYardsPerGame": 214.6,
-        "yardsPerReception": 10.3,
-        "receivingTouchdownsPerGame": 1.14,
-        "receptionsPerGame": 20.93,
-        "efficiencyBalance": 11.77
-      },
-      "breakdown": {
-        "yardsPerGame": 9.67,
-        "yardsPerReception": 3.7,
-        "touchdownsPerGame": 4.83,
-        "receptionsPerGame": 7.81,
-        "efficiencyBalance": 1.93
-      },
-      "reasons": [
-        "Balanced receiving profile"
-      ],
-      "rank": 26
-    },
-    {
       "teamId": "10",
       "team": "Tennessee Titans",
       "abbreviation": "TEN",
@@ -799,6 +770,35 @@
         "touchdownsPerGame": 5.67,
         "receptionsPerGame": 9.11,
         "efficiencyBalance": 2.04
+      },
+      "reasons": [
+        "Balanced receiving profile"
+      ],
+      "rank": 26
+    },
+    {
+      "teamId": "16",
+      "team": "Minnesota Vikings",
+      "abbreviation": "MIN",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 25.8,
+      "tier": "Weak",
+      "stars": 1,
+      "metrics": {
+        "receivingYardsPerGame": 215.7,
+        "yardsPerReception": 10.1,
+        "receivingTouchdownsPerGame": 1.07,
+        "receptionsPerGame": 21.33,
+        "efficiencyBalance": 10.78
+      },
+      "breakdown": {
+        "yardsPerGame": 10.01,
+        "yardsPerReception": 1.85,
+        "touchdownsPerGame": 3.94,
+        "receptionsPerGame": 8.48,
+        "efficiencyBalance": 1.51
       },
       "reasons": [
         "Balanced receiving profile"
