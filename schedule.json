@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:13:31.102Z",
+  "updatedAt": "2026-12-27T21:18:46.438Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -333,9 +333,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
         "color": "bd1c36",
         "alternateColor": "3e3a35",
-        "record": "5-9",
-        "score": 0,
-        "winner": false
+        "record": "6-9",
+        "score": 26,
+        "winner": true
       },
       "homeTeam": {
         "id": "1",
@@ -348,8 +348,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
         "color": "a71930",
         "alternateColor": "000000",
-        "record": "4-10",
-        "score": 0,
+        "record": "4-11",
+        "score": 9,
         "winner": false
       },
       "venue": "Mercedes-Benz Stadium",
@@ -357,10 +357,10 @@
       "state": "GA",
       "network": "CBS",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 27th at 1:00 PM EST",
-        "shortDetail": "12/27 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -384,9 +384,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
         "color": "0080c6",
         "alternateColor": "ffc20e",
-        "record": "2-12",
-        "score": 0,
-        "winner": false
+        "record": "3-12",
+        "score": 22,
+        "winner": true
       },
       "homeTeam": {
         "id": "15",
@@ -399,8 +399,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
         "color": "008e97",
         "alternateColor": "fc4c02",
-        "record": "1-13",
-        "score": 0,
+        "record": "1-14",
+        "score": 20,
         "winner": false
       },
       "venue": "Hard Rock Stadium",
@@ -408,10 +408,10 @@
       "state": "FL",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 27th at 1:00 PM EST",
-        "shortDetail": "12/27 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -435,8 +435,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
         "color": "a40227",
         "alternateColor": "ffffff",
-        "record": "4-10",
-        "score": 0,
+        "record": "4-11",
+        "score": 16,
         "winner": false
       },
       "homeTeam": {
@@ -450,70 +450,19 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
         "color": "d3bc8d",
         "alternateColor": "000000",
-        "record": "4-10",
-        "score": 0,
-        "winner": false
+        "record": "5-10",
+        "score": 41,
+        "winner": true
       },
       "venue": "Caesars Superdome",
       "city": "New Orleans",
       "state": "LA",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 27th at 1:00 PM EST",
-        "shortDetail": "12/27 - 1:00 PM EST"
-      }
-    },
-    {
-      "id": "401873151",
-      "uid": "s:20~l:28~e:401873151",
-      "name": "New England Patriots at New York Jets",
-      "shortName": "NE @ NYJ",
-      "date": "2026-12-27T18:00Z",
-      "week": 16,
-      "season": 2026,
-      "seasonType": 2,
-      "seasonSlug": "regular-season",
-      "awayTeam": {
-        "id": "17",
-        "uid": "s:20~l:28~t:17",
-        "name": "New England Patriots",
-        "shortDisplayName": "Patriots",
-        "abbreviation": "NE",
-        "location": "New England",
-        "nickname": "Patriots",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-        "color": "002a5c",
-        "alternateColor": "c60c30",
-        "record": "8-6",
-        "score": 0,
-        "winner": false
-      },
-      "homeTeam": {
-        "id": "20",
-        "uid": "s:20~l:28~t:20",
-        "name": "New York Jets",
-        "shortDisplayName": "Jets",
-        "abbreviation": "NYJ",
-        "location": "New York",
-        "nickname": "Jets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-        "color": "115740",
-        "alternateColor": "ffffff",
-        "record": "5-9",
-        "score": 0,
-        "winner": false
-      },
-      "venue": "MetLife Stadium",
-      "city": "East Rutherford",
-      "state": "NJ",
-      "network": "CBS",
-      "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 27th at 1:00 PM EST",
-        "shortDetail": "12/27 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -537,9 +486,9 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
         "color": "0085ca",
         "alternateColor": "000000",
-        "record": "8-6",
-        "score": 0,
-        "winner": false
+        "record": "9-6",
+        "score": 16,
+        "winner": true
       },
       "homeTeam": {
         "id": "23",
@@ -552,8 +501,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
         "color": "000000",
         "alternateColor": "ffb612",
-        "record": "8-5-1",
-        "score": 0,
+        "record": "8-6-1",
+        "score": 6,
         "winner": false
       },
       "venue": "Acrisure Stadium",
@@ -561,10 +510,10 @@
       "state": "PA",
       "network": "Fox",
       "status": {
-        "state": "pre",
-        "completed": false,
-        "detail": "Sun, December 27th at 1:00 PM EST",
-        "shortDetail": "12/27 - 1:00 PM EST"
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -589,7 +538,7 @@
         "color": "472a08",
         "alternateColor": "ff3c00",
         "record": "8-6",
-        "score": 0,
+        "score": 20,
         "winner": false
       },
       "homeTeam": {
@@ -604,7 +553,7 @@
         "color": "29126f",
         "alternateColor": "000000",
         "record": "4-9-1",
-        "score": 0,
+        "score": 20,
         "winner": false
       },
       "venue": "M&T Bank Stadium",
@@ -612,10 +561,61 @@
       "state": "MD",
       "network": "CBS",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Sun, December 27th at 1:00 PM EST",
-        "shortDetail": "12/27 - 1:00 PM EST"
+        "detail": "6:15 - OT",
+        "shortDetail": "6:15 - OT"
+      }
+    },
+    {
+      "id": "401873151",
+      "uid": "s:20~l:28~e:401873151",
+      "name": "New England Patriots at New York Jets",
+      "shortName": "NE @ NYJ",
+      "date": "2026-12-27T18:00Z",
+      "week": 16,
+      "season": 2026,
+      "seasonType": 2,
+      "seasonSlug": "regular-season",
+      "awayTeam": {
+        "id": "17",
+        "uid": "s:20~l:28~t:17",
+        "name": "New England Patriots",
+        "shortDisplayName": "Patriots",
+        "abbreviation": "NE",
+        "location": "New England",
+        "nickname": "Patriots",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "color": "002a5c",
+        "alternateColor": "c60c30",
+        "record": "8-7",
+        "score": 0,
+        "winner": false
+      },
+      "homeTeam": {
+        "id": "20",
+        "uid": "s:20~l:28~t:20",
+        "name": "New York Jets",
+        "shortDisplayName": "Jets",
+        "abbreviation": "NYJ",
+        "location": "New York",
+        "nickname": "Jets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+        "color": "115740",
+        "alternateColor": "ffffff",
+        "record": "6-9",
+        "score": 34,
+        "winner": true
+      },
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "state": "NJ",
+      "network": "CBS",
+      "status": {
+        "state": "post",
+        "completed": true,
+        "detail": "Final",
+        "shortDetail": "Final"
       }
     },
     {
@@ -663,10 +663,10 @@
       "state": "NV",
       "network": "Fox",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Sun, December 27th at 4:05 PM EST",
-        "shortDetail": "12/27 - 4:05 PM EST"
+        "detail": "9:11 - 1st Quarter",
+        "shortDetail": "9:11 - 1st"
       }
     },
     {

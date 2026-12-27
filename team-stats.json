@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:13:38.844Z",
+  "updatedAt": "2026-12-27T21:18:53.549Z",
   "scheduleSeason": 2026,
   "statsSeason": 2026,
   "teamCount": 32,
@@ -995,116 +995,6 @@
       }
     },
     {
-      "teamId": "17",
-      "name": "New England Patriots",
-      "abbreviation": "NE",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "offense": {
-        "points": 314,
-        "pointsPerGame": 22.4,
-        "totalYards": 0,
-        "yardsPerGame": 353.643,
-        "thirdDownPercentage": 0,
-        "redZonePercentage": 0,
-        "turnovers": 24
-      },
-      "passing": {
-        "yards": 3090,
-        "yardsPerGame": 220.7,
-        "yardsPerAttempt": 7.9,
-        "completionPercentage": 64.2,
-        "touchdowns": 25,
-        "interceptions": 0,
-        "sacksAllowed": 33,
-        "quarterbackRating": 93.3
-      },
-      "rushing": {
-        "yards": 1602,
-        "yardsPerGame": 114.4,
-        "yardsPerCarry": 4,
-        "touchdowns": 10,
-        "attempts": 396,
-        "firstDowns": 94
-      },
-      "receiving": {
-        "yards": 3349,
-        "yardsPerGame": 239.2,
-        "receptions": 273,
-        "touchdowns": 25,
-        "yardsPerReception": 12.3
-      },
-      "defense": {
-        "pointsAllowed": 0,
-        "pointsAllowedPerGame": 0,
-        "totalYardsAllowed": 0,
-        "yardsAllowedPerGame": 0,
-        "passingYardsAllowed": 0,
-        "rushingYardsAllowed": 0,
-        "sacks": 33,
-        "interceptions": 11,
-        "takeaways": 17,
-        "thirdDownPercentageAllowed": 0,
-        "redZonePercentageAllowed": 0
-      }
-    },
-    {
-      "teamId": "20",
-      "name": "New York Jets",
-      "abbreviation": "NYJ",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "offense": {
-        "points": 301,
-        "pointsPerGame": 21.5,
-        "totalYards": 0,
-        "yardsPerGame": 343.429,
-        "thirdDownPercentage": 0,
-        "redZonePercentage": 0,
-        "turnovers": 13
-      },
-      "passing": {
-        "yards": 2973,
-        "yardsPerGame": 212.4,
-        "yardsPerAttempt": 7.8,
-        "completionPercentage": 66.3,
-        "touchdowns": 20,
-        "interceptions": 0,
-        "sacksAllowed": 39,
-        "quarterbackRating": 100.7
-      },
-      "rushing": {
-        "yards": 1552,
-        "yardsPerGame": 110.9,
-        "yardsPerCarry": 4,
-        "touchdowns": 7,
-        "attempts": 390,
-        "firstDowns": 104
-      },
-      "receiving": {
-        "yards": 3256,
-        "yardsPerGame": 232.6,
-        "receptions": 278,
-        "touchdowns": 20,
-        "yardsPerReception": 11.7
-      },
-      "defense": {
-        "pointsAllowed": 0,
-        "pointsAllowedPerGame": 0,
-        "totalYardsAllowed": 0,
-        "yardsAllowedPerGame": 0,
-        "passingYardsAllowed": 0,
-        "rushingYardsAllowed": 0,
-        "sacks": 39,
-        "interceptions": 7,
-        "takeaways": 18,
-        "thirdDownPercentageAllowed": 0,
-        "redZonePercentageAllowed": 0
-      }
-    },
-    {
       "teamId": "29",
       "name": "Carolina Panthers",
       "abbreviation": "CAR",
@@ -1320,6 +1210,116 @@
         "sacks": 37,
         "interceptions": 5,
         "takeaways": 13,
+        "thirdDownPercentageAllowed": 0,
+        "redZonePercentageAllowed": 0
+      }
+    },
+    {
+      "teamId": "17",
+      "name": "New England Patriots",
+      "abbreviation": "NE",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "season": 2026,
+      "gamesPlayed": 14,
+      "offense": {
+        "points": 314,
+        "pointsPerGame": 22.4,
+        "totalYards": 0,
+        "yardsPerGame": 353.643,
+        "thirdDownPercentage": 0,
+        "redZonePercentage": 0,
+        "turnovers": 24
+      },
+      "passing": {
+        "yards": 3090,
+        "yardsPerGame": 220.7,
+        "yardsPerAttempt": 7.9,
+        "completionPercentage": 64.2,
+        "touchdowns": 25,
+        "interceptions": 0,
+        "sacksAllowed": 33,
+        "quarterbackRating": 93.3
+      },
+      "rushing": {
+        "yards": 1602,
+        "yardsPerGame": 114.4,
+        "yardsPerCarry": 4,
+        "touchdowns": 10,
+        "attempts": 396,
+        "firstDowns": 94
+      },
+      "receiving": {
+        "yards": 3349,
+        "yardsPerGame": 239.2,
+        "receptions": 273,
+        "touchdowns": 25,
+        "yardsPerReception": 12.3
+      },
+      "defense": {
+        "pointsAllowed": 0,
+        "pointsAllowedPerGame": 0,
+        "totalYardsAllowed": 0,
+        "yardsAllowedPerGame": 0,
+        "passingYardsAllowed": 0,
+        "rushingYardsAllowed": 0,
+        "sacks": 33,
+        "interceptions": 11,
+        "takeaways": 17,
+        "thirdDownPercentageAllowed": 0,
+        "redZonePercentageAllowed": 0
+      }
+    },
+    {
+      "teamId": "20",
+      "name": "New York Jets",
+      "abbreviation": "NYJ",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+      "season": 2026,
+      "gamesPlayed": 14,
+      "offense": {
+        "points": 301,
+        "pointsPerGame": 21.5,
+        "totalYards": 0,
+        "yardsPerGame": 343.429,
+        "thirdDownPercentage": 0,
+        "redZonePercentage": 0,
+        "turnovers": 13
+      },
+      "passing": {
+        "yards": 2973,
+        "yardsPerGame": 212.4,
+        "yardsPerAttempt": 7.8,
+        "completionPercentage": 66.3,
+        "touchdowns": 20,
+        "interceptions": 0,
+        "sacksAllowed": 39,
+        "quarterbackRating": 100.7
+      },
+      "rushing": {
+        "yards": 1552,
+        "yardsPerGame": 110.9,
+        "yardsPerCarry": 4,
+        "touchdowns": 7,
+        "attempts": 390,
+        "firstDowns": 104
+      },
+      "receiving": {
+        "yards": 3256,
+        "yardsPerGame": 232.6,
+        "receptions": 278,
+        "touchdowns": 20,
+        "yardsPerReception": 11.7
+      },
+      "defense": {
+        "pointsAllowed": 0,
+        "pointsAllowedPerGame": 0,
+        "totalYardsAllowed": 0,
+        "yardsAllowedPerGame": 0,
+        "passingYardsAllowed": 0,
+        "rushingYardsAllowed": 0,
+        "sacks": 39,
+        "interceptions": 7,
+        "takeaways": 18,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
