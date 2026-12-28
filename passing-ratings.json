@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:41:51.202Z",
+  "updatedAt": "2026-12-28T21:17:13.289Z",
   "statsSeason": 2026,
   "formulaVersion": "1.0",
   "weights": {
@@ -112,6 +112,38 @@
       "rank": 3
     },
     {
+      "teamId": "6",
+      "team": "Dallas Cowboys",
+      "abbreviation": "DAL",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 74.9,
+      "tier": "Strong",
+      "stars": 4,
+      "metrics": {
+        "passingYardsPerGame": 258.9,
+        "quarterbackRating": 98.2,
+        "completionPercentage": 65.4,
+        "passingTouchdownsPerGame": 2.07,
+        "yardsPerAttempt": 7.4,
+        "sacksAllowedPerGame": 2.33
+      },
+      "breakdown": {
+        "yardsPerGame": 23.4,
+        "quarterbackRating": 17.34,
+        "completionPercentage": 9.66,
+        "touchdownsPerGame": 12,
+        "yardsPerAttempt": 5.71,
+        "protection": 6.75
+      },
+      "reasons": [
+        "Top-level passing yard production",
+        "Strong passing touchdown rate"
+      ],
+      "rank": 4
+    },
+    {
       "teamId": "29",
       "team": "Carolina Panthers",
       "abbreviation": "CAR",
@@ -141,38 +173,6 @@
         "Top-level passing yard production",
         "Strong passing touchdown rate",
         "Good quarterback protection"
-      ],
-      "rank": 4
-    },
-    {
-      "teamId": "6",
-      "team": "Dallas Cowboys",
-      "abbreviation": "DAL",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 74.8,
-      "tier": "Strong",
-      "stars": 4,
-      "metrics": {
-        "passingYardsPerGame": 257.6,
-        "quarterbackRating": 99,
-        "completionPercentage": 65.6,
-        "passingTouchdownsPerGame": 2,
-        "yardsPerAttempt": 7.5,
-        "sacksAllowedPerGame": 2.36
-      },
-      "breakdown": {
-        "yardsPerGame": 23.07,
-        "quarterbackRating": 17.77,
-        "completionPercentage": 9.89,
-        "touchdownsPerGame": 11.4,
-        "yardsPerAttempt": 6.07,
-        "protection": 6.63
-      },
-      "reasons": [
-        "Top-level passing yard production",
-        "Strong passing touchdown rate"
       ],
       "rank": 5
     },
@@ -429,37 +429,6 @@
       "rank": 13
     },
     {
-      "teamId": "30",
-      "team": "Jacksonville Jaguars",
-      "abbreviation": "JAX",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-      "season": 2026,
-      "gamesPlayed": 14,
-      "rating": 57,
-      "tier": "Average",
-      "stars": 3,
-      "metrics": {
-        "passingYardsPerGame": 219.8,
-        "quarterbackRating": 92,
-        "completionPercentage": 62.5,
-        "passingTouchdownsPerGame": 1.64,
-        "yardsPerAttempt": 7.6,
-        "sacksAllowedPerGame": 1.93
-      },
-      "breakdown": {
-        "yardsPerGame": 13.31,
-        "quarterbackRating": 13.97,
-        "completionPercentage": 6.36,
-        "touchdownsPerGame": 8.19,
-        "yardsPerAttempt": 6.43,
-        "protection": 8.72
-      },
-      "reasons": [
-        "Good quarterback protection"
-      ],
-      "rank": 14
-    },
-    {
       "teamId": "14",
       "team": "Los Angeles Rams",
       "abbreviation": "LAR",
@@ -488,7 +457,7 @@
       "reasons": [
         "Good quarterback protection"
       ],
-      "rank": 15
+      "rank": 14
     },
     {
       "teamId": "17",
@@ -518,6 +487,37 @@
       },
       "reasons": [
         "Balanced passing profile"
+      ],
+      "rank": 15
+    },
+    {
+      "teamId": "30",
+      "team": "Jacksonville Jaguars",
+      "abbreviation": "JAX",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+      "season": 2026,
+      "gamesPlayed": 15,
+      "rating": 54,
+      "tier": "Average",
+      "stars": 3,
+      "metrics": {
+        "passingYardsPerGame": 213.3,
+        "quarterbackRating": 91.3,
+        "completionPercentage": 61.8,
+        "passingTouchdownsPerGame": 1.67,
+        "yardsPerAttempt": 7.5,
+        "sacksAllowedPerGame": 1.93
+      },
+      "breakdown": {
+        "yardsPerGame": 11.64,
+        "quarterbackRating": 13.59,
+        "completionPercentage": 5.57,
+        "touchdownsPerGame": 8.4,
+        "yardsPerAttempt": 6.07,
+        "protection": 8.7
+      },
+      "reasons": [
+        "Good quarterback protection"
       ],
       "rank": 16
     },

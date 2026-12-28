@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:41:51.157Z",
+  "updatedAt": "2026-12-28T21:17:13.243Z",
   "scheduleSeason": 2026,
   "statsSeason": 2026,
   "teamCount": 32,
@@ -1550,39 +1550,39 @@
       "abbreviation": "JAX",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
       "season": 2026,
-      "gamesPlayed": 14,
+      "gamesPlayed": 15,
       "offense": {
-        "points": 376,
-        "pointsPerGame": 26.9,
+        "points": 406,
+        "pointsPerGame": 27.1,
         "totalYards": 0,
-        "yardsPerGame": 349.071,
+        "yardsPerGame": 347,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 16
+        "turnovers": 17
       },
       "passing": {
-        "yards": 3077,
-        "yardsPerGame": 219.8,
-        "yardsPerAttempt": 7.6,
-        "completionPercentage": 62.5,
-        "touchdowns": 23,
+        "yards": 3200,
+        "yardsPerGame": 213.3,
+        "yardsPerAttempt": 7.5,
+        "completionPercentage": 61.8,
+        "touchdowns": 25,
         "interceptions": 0,
-        "sacksAllowed": 27,
-        "quarterbackRating": 92
+        "sacksAllowed": 29,
+        "quarterbackRating": 91.3
       },
       "rushing": {
-        "yards": 1632,
-        "yardsPerGame": 116.6,
+        "yards": 1809,
+        "yardsPerGame": 120.6,
         "yardsPerCarry": 4,
-        "touchdowns": 17,
-        "attempts": 412,
-        "firstDowns": 96
+        "touchdowns": 18,
+        "attempts": 447,
+        "firstDowns": 107
       },
       "receiving": {
-        "yards": 3255,
-        "yardsPerGame": 232.5,
-        "receptions": 268,
-        "touchdowns": 23,
+        "yards": 3396,
+        "yardsPerGame": 226.4,
+        "receptions": 280,
+        "touchdowns": 25,
         "yardsPerReception": 12.1
       },
       "defense": {
@@ -1592,9 +1592,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 27,
-        "interceptions": 15,
-        "takeaways": 21,
+        "sacks": 29,
+        "interceptions": 17,
+        "takeaways": 23,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
@@ -1605,39 +1605,39 @@
       "abbreviation": "DAL",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
       "season": 2026,
-      "gamesPlayed": 14,
+      "gamesPlayed": 15,
       "offense": {
-        "points": 408,
-        "pointsPerGame": 29.1,
+        "points": 432,
+        "pointsPerGame": 28.8,
         "totalYards": 0,
-        "yardsPerGame": 375.643,
+        "yardsPerGame": 374.933,
         "thirdDownPercentage": 0,
         "redZonePercentage": 0,
-        "turnovers": 16
+        "turnovers": 18
       },
       "passing": {
-        "yards": 3606,
-        "yardsPerGame": 257.6,
-        "yardsPerAttempt": 7.5,
-        "completionPercentage": 65.6,
-        "touchdowns": 28,
+        "yards": 3883,
+        "yardsPerGame": 258.9,
+        "yardsPerAttempt": 7.4,
+        "completionPercentage": 65.4,
+        "touchdowns": 31,
         "interceptions": 0,
-        "sacksAllowed": 33,
-        "quarterbackRating": 99
+        "sacksAllowed": 35,
+        "quarterbackRating": 98.2
       },
       "rushing": {
-        "yards": 1525,
-        "yardsPerGame": 108.9,
-        "yardsPerCarry": 4.1,
+        "yards": 1603,
+        "yardsPerGame": 106.9,
+        "yardsPerCarry": 4,
         "touchdowns": 20,
-        "attempts": 375,
-        "firstDowns": 93
+        "attempts": 396,
+        "firstDowns": 98
       },
       "receiving": {
-        "yards": 3734,
-        "yardsPerGame": 266.7,
-        "receptions": 328,
-        "touchdowns": 28,
+        "yards": 4021,
+        "yardsPerGame": 268.1,
+        "receptions": 354,
+        "touchdowns": 31,
         "yardsPerReception": 11.4
       },
       "defense": {
@@ -1647,9 +1647,9 @@
         "yardsAllowedPerGame": 0,
         "passingYardsAllowed": 0,
         "rushingYardsAllowed": 0,
-        "sacks": 33,
-        "interceptions": 5,
-        "takeaways": 10,
+        "sacks": 35,
+        "interceptions": 6,
+        "takeaways": 11,
         "thirdDownPercentageAllowed": 0,
         "redZonePercentageAllowed": 0
       }
