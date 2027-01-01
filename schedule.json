@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:32:14.905Z",
+  "updatedAt": "2027-01-01T03:32:46.892Z",
   "season": 2026,
   "seasonType": 2,
   "seasonSlug": "regular-season",
@@ -28,7 +28,7 @@
         "color": "29126f",
         "alternateColor": "000000",
         "record": "5-9-1",
-        "score": 0,
+        "score": 24,
         "winner": false
       },
       "homeTeam": {
@@ -43,7 +43,7 @@
         "color": "fb4f14",
         "alternateColor": "000000",
         "record": "10-5",
-        "score": 0,
+        "score": 23,
         "winner": false
       },
       "venue": "Paycor Stadium",
@@ -51,10 +51,10 @@
       "state": "OH",
       "network": "Prime Video",
       "status": {
-        "state": "pre",
+        "state": "in",
         "completed": false,
-        "detail": "Thu, December 31st at 8:15 PM EST",
-        "shortDetail": "12/31 - 8:15 PM EST"
+        "detail": "End of 3rd Quarter",
+        "shortDetail": "End of 3rd"
       }
     }
   ]
